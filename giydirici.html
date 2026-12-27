@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giydirici — XML ile katmanlı deneme</title>
+<style>
+:root{
+  --bg:#0b0d12; --bg2:#11141c; --bg3:#161a25; --line:#232838;
+  --ink:#e8eaf0; --ink2:#9aa2b8; --ink3:#6b7389;
+  --acc:#e0a8c0; --acc2:#7fd4c1; --acc3:#f0c674; --warn:#e07a7a;
+  --mono:ui-monospace,"Cascadia Mono","JetBrains Mono",Consolas,monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 "Inter","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none} a:hover{text-decoration:underline}
+code,.mono{font-family:var(--mono);font-size:.88em}
+header{padding:22px 26px 16px;border-bottom:1px solid var(--line);background:linear-gradient(170deg,#141824,#0b0d12)}
+header h1{margin:0;font-size:20px;font-weight:650;letter-spacing:-.01em}
+header h1 span{color:var(--acc)}
+header p{margin:6px 0 0;color:var(--ink2);font-size:13.5px;max-width:980px}
+main{display:grid;grid-template-columns:minmax(360px,1fr) 420px;gap:18px;padding:18px 26px 60px;align-items:start}
+@media(max-width:1000px){main{grid-template-columns:1fr}}
+.kart{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:14px}
+.kart h2{margin:0 0 10px;font-size:14px;font-weight:620}
+.kart h2 small{color:var(--ink3);font-weight:400;font-size:12px;margin-left:6px}
+#sahneKutu{display:flex;justify-content:center;background:
+  repeating-conic-gradient(#171b26 0% 25%, #12151e 0% 50%) 50%/18px 18px;
+  border:1px solid var(--line);border-radius:8px;padding:10px;overflow:auto}
+canvas{cursor:grab;touch-action:none;box-shadow:0 2px 18px #0008}
+canvas.tut{cursor:grabbing}
+.satir{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0}
+input[type=text],input[type=number],select{background:var(--bg3);border:1px solid var(--line);color:var(--ink);border-radius:7px;padding:7px 10px;font:inherit;font-size:13px;outline:none}
+input[type=text]{flex:1;min-width:150px} input[type=number]{width:84px}
+input:focus,select:focus{border-color:var(--acc)}
+button{background:var(--bg3);border:1px solid var(--line);color:var(--ink);border-radius:7px;padding:7px 12px;font:inherit;font-size:13px;cursor:pointer}
+button:hover{border-color:var(--acc);color:#fff}
+button.bas{background:#2a1f28;border-color:#4a3042;color:var(--acc)}
+button.kucuk{padding:3px 7px;font-size:12px}
+.katlar{display:flex;flex-direction:column;gap:6px;margin-top:4px;max-height:330px;overflow:auto}
+.kat{display:flex;gap:9px;align-items:center;background:var(--bg3);border:1px solid var(--line);border-radius:8px;padding:7px 9px;cursor:pointer}
+.kat.sec{border-color:var(--acc);background:#1d1823}
+.kat img{width:34px;height:34px;object-fit:contain;background:#0e111a;border-radius:5px;flex:none}
+.kat .ad{flex:1;min-width:0;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kat .ad small{display:block;color:var(--ink3);font-size:11px;font-family:var(--mono)}
+.kat .dug{display:flex;gap:3px}
+.ayar{display:grid;grid-template-columns:70px 1fr 62px;gap:7px 10px;align-items:center;font-size:12.5px;color:var(--ink2);margin-top:10px}
+.ayar input[type=range]{width:100%}
+textarea{width:100%;min-height:180px;background:#0e111a;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:10px;font-family:var(--mono);font-size:11.5px;resize:vertical;outline:none}
+textarea:focus{border-color:var(--acc)}
+.not{background:#1a1420;border:1px solid #33253a;border-radius:8px;padding:10px 12px;font-size:12.5px;color:var(--ink2);margin:10px 0}
+.not b{color:var(--acc)}
+.not.uyari{background:#1f1517;border-color:#45262a} .not.uyari b{color:var(--warn)}
+.not.iyi{background:#131f1c;border-color:#24413a} .not.iyi b{color:var(--acc2)}
+.bos{color:var(--ink3);font-size:12.5px;padding:14px;text-align:center}
+.sek{display:flex;gap:2px;border-bottom:1px solid var(--line);margin:-4px -4px 10px}
+.sek button{background:none;border:0;border-bottom:2px solid transparent;border-radius:0;color:var(--ink2);padding:9px 11px}
+.sek button.on{color:var(--ink);border-bottom-color:var(--acc)}
+.gizli{display:none}
+footer{color:var(--ink3);font-size:12px;padding:0 26px 40px;max-width:1100px;line-height:1.6}
+</style>
+</head>
+<body>
+<header>
+  <h1>Giydirici — <span>XML ile katmanlı deneme</span></h1>
+  <p>
+    Kendi karakterinin görüntüsünü taban al, beğendiğin saçı/kıyafeti üstüne bindir, yerini ayarla.
+    Düzen bir <b>XML</b>'de tutulur: dışa ver, sakla, geri yükle. Her şey bu bilgisayarda kalır —
+    Stardoll hesabına hiçbir şey yazılmaz, yazılamaz da.
+  </p>
+</header>
+
+<main>
+  <div>
+    <div class="kart">
+      <h2>Sahne <small id="olcuNot"></small></h2>
+      <div id="sahneKutu"><canvas id="tuval" width="400" height="500"></canvas></div>
+      <div class="satir">
+        <label style="color:var(--ink2);font-size:12.5px">Sahne</label>
+        <input type="number" id="sahneG" value="400" min="80" max="2000"> ×
+        <input type="number" id="sahneY" value="500" min="80" max="2000">
+        <button id="disaPng">PNG indir</button>
+        <button id="temizle">Hepsini sil</button>
+      </div>
+      <div id="tuvalNot"></div>
+    </div>
+  </div>
+
+  <div>
+    <div class="kart">
+      <div class="sek">
+        <button data-s="ekle" class="on">Katman ekle</button>
+        <button data-s="xml">XML</button>
+      </div>
+
+      <div id="s-ekle">
+        <div class="satir">
+          <input type="text" id="adres" placeholder="Stardoll görsel adresi ya da karakter numarası…">
+          <button class="bas" id="adresEkle">Ekle</button>
+        </div>
+        <div class="satir">
+          <button class="kucuk" id="dosyaSec">Bilgisayardan dosya seç</button>
+          <input type="file" id="dosya" accept="image/*" multiple class="gizli">
+          <span style="color:var(--ink3);font-size:12px">…ya da görseli sahnenin üstüne sürükle</span>
+        </div>
+        <div class="not">
+          <b>Ne verebilirsin:</b> karakter numarası (<code>1642</code> → 76 px önizlemesi),
+          <code>ssl.sdcdn.com/customitems/130/…png</code> (kullanıcı tasarımı, 130×157 saydam),
+          <code>cms/doll_avatars/76/…png</code>, ya da kendi ekran görüntün.
+          En iyi sonuç kendi görüntünle çıkar — CDN önizlemeleri küçük.
+        </div>
+        <h2 style="margin-top:14px">Katmanlar <small>alttan üste</small></h2>
+        <div class="katlar" id="katListe"></div>
+        <div id="ayarKutu"></div>
+      </div>
+
+      <div id="s-xml" class="gizli">
+        <div class="satir">
+          <button class="bas" id="xmlUret">XML üret</button>
+          <button id="xmlYukle">XML'i uygula</button>
+          <button id="xmlIndir">Dosyaya indir</button>
+        </div>
+        <textarea id="xml" spellcheck="false" placeholder="Buraya giydirme XML'i yapıştırıp “XML'i uygula” diyebilirsin."></textarea>
+        <div class="not">
+          <b>Biçim:</b> kök <code>&lt;giydirme&gt;</code>, altında sırayla <code>&lt;kat&gt;</code>.
+          Belgedeki sıra çizim sırası: ilk kat en altta. Öznitelikler —
+          <code>ad</code>, <code>kaynak</code>, <code>x</code>, <code>y</code>, <code>olcek</code>,
+          <code>dondurme</code> (derece), <code>saydamlik</code> (0–1), <code>ayna</code>,
+          <code>gorunur</code>. Bilgisayarından eklediğin görseller XML'e gömülür,
+          dosya tek başına taşınabilir.
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer id="alt"></footer>
+
+<script>
+const $ = s => document.querySelector(s);
+const SUNUCUDA = location.protocol === "http:" || location.protocol === "https:";
+const IZIN = /^https:\/\/(ssl\.sdcdn\.com|www\.stardoll\.com)\//;
+const esc = s => String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+let katlar = [];       // {ad, kaynak, img, x, y, olcek, dondurme, saydamlik, ayna, gorunur, yerel}
+let secili = -1;
+let kirli  = false;    // tuval dış kaynakla kirlendi mi (PNG dışa aktarılamaz)
+
+const tuval = $("#tuval"), ctx = tuval.getContext("2d");
+
+/* ---------------------------------------------------------------- çizim */
+function ciz(){
+  ctx.clearRect(0,0,tuval.width,tuval.height);
+  katlar.forEach((k,i)=>{
+    if(!k.gorunur || !k.img) return;
+    const w = k.img.naturalWidth * k.olcek, h = k.img.naturalHeight * k.olcek;
+    ctx.save();
+    ctx.globalAlpha = k.saydamlik;
+    ctx.translate(k.x + w/2, k.y + h/2);
+    ctx.rotate(k.dondurme * Math.PI/180);
+    if(k.ayna) ctx.scale(-1,1);
+    ctx.imageSmoothingQuality = "high";
+    ctx.drawImage(k.img, -w/2, -h/2, w, h);
+    ctx.restore();
+    if(i===secili){
+      ctx.save();
+      ctx.strokeStyle="#e0a8c0"; ctx.lineWidth=1; ctx.setLineDash([4,3]);
+      ctx.strokeRect(k.x+.5, k.y+.5, w-1, h-1);
+      ctx.restore();
+    }
+  });
+  $("#olcuNot").textContent = tuval.width + " × " + tuval.height + " px · " + katlar.length + " katman";
+}
+
+/* ---------------------------------------------------------------- katman listesi */
+function listele(){
+  const h = $("#katListe");
+  if(!katlar.length){ h.innerHTML = '<div class="bos">Henüz katman yok. Yukarıdan ekle ya da bir görseli sürükle.</div>'; ayarCiz(); return; }
+  h.innerHTML = "";
+  katlar.slice().reverse().forEach((k)=>{
+    const i = katlar.indexOf(k);
+    const d = document.createElement("div");
+    d.className = "kat" + (i===secili ? " sec" : "");
+    d.innerHTML =
+      `<img src="${esc(k.img ? k.img.src : "")}" alt="">
+       <div class="ad">${esc(k.ad)}<small>${k.img ? k.img.naturalWidth+"×"+k.img.naturalHeight : "yükleniyor"} · ×${k.olcek.toFixed(2)}</small></div>
+       <div class="dug">
+         <button class="kucuk" data-i="${i}" data-e="gor" title="göster/gizle">${k.gorunur?"●":"○"}</button>
+         <button class="kucuk" data-i="${i}" data-e="yukari" title="üste">↑</button>
+         <button class="kucuk" data-i="${i}" data-e="asagi" title="alta">↓</button>
+         <button class="kucuk" data-i="${i}" data-e="sil" title="sil">✕</button>
+       </div>`;
+    d.onclick = e => {
+      const b = e.target.closest("button");
+      if(!b){ secili = i; listele(); ciz(); return; }
+      const j = +b.dataset.i;
+      if(b.dataset.e==="gor")    katlar[j].gorunur = !katlar[j].gorunur;
+      if(b.dataset.e==="sil")  { katlar.splice(j,1); if(secili>=katlar.length) secili = katlar.length-1; }
+      if(b.dataset.e==="yukari" && j < katlar.length-1){ katlar.splice(j+1,0,katlar.splice(j,1)[0]); secili=j+1; }
+      if(b.dataset.e==="asagi"  && j > 0){ katlar.splice(j-1,0,katlar.splice(j,1)[0]); secili=j-1; }
+      listele(); ciz();
+    };
+    h.appendChild(d);
+  });
+  ayarCiz();
+}
+
+function ayarCiz(){
+  const h = $("#ayarKutu");
+  const k = katlar[secili];
+  if(!k){ h.innerHTML=""; return; }
+  h.innerHTML =
+   `<h2 style="margin-top:14px">Seçili: ${esc(k.ad)}</h2>
+    <div class="ayar">
+      <label>Yatay</label><input type="range" id="a-x" min="-300" max="${tuval.width}" value="${k.x}"><span id="v-x">${k.x|0}</span>
+      <label>Dikey</label><input type="range" id="a-y" min="-300" max="${tuval.height}" value="${k.y}"><span id="v-y">${k.y|0}</span>
+      <label>Ölçek</label><input type="range" id="a-o" min="0.1" max="6" step="0.01" value="${k.olcek}"><span id="v-o">×${k.olcek.toFixed(2)}</span>
+      <label>Döndür</label><input type="range" id="a-d" min="-180" max="180" value="${k.dondurme}"><span id="v-d">${k.dondurme}°</span>
+      <label>Saydam</label><input type="range" id="a-s" min="0" max="1" step="0.01" value="${k.saydamlik}"><span id="v-s">${k.saydamlik.toFixed(2)}</span>
+    </div>
+    <div class="satir">
+      <button class="kucuk" id="a-ayna">${k.ayna?"Aynayı kaldır":"Aynala (sağ/sol)"}</button>
+      <button class="kucuk" id="a-ortala">Yatayda ortala</button>
+      <button class="kucuk" id="a-sifirla">Konumu sıfırla</button>
+    </div>`;
+  const bagla = (id, alan, bicim) => {
+    const e = document.getElementById(id);
+    e.oninput = () => {
+      k[alan] = parseFloat(e.value);
+      document.getElementById("v-"+id.split("-")[1]).textContent = bicim(k[alan]);
+      ciz();
+    };
+  };
+  bagla("a-x","x",v=>v|0); bagla("a-y","y",v=>v|0);
+  bagla("a-o","olcek",v=>"×"+v.toFixed(2));
+  bagla("a-d","dondurme",v=>v+"°");
+  bagla("a-s","saydamlik",v=>v.toFixed(2));
+  $("#a-ayna").onclick = ()=>{ k.ayna = !k.ayna; ayarCiz(); ciz(); };
+  $("#a-ortala").onclick = ()=>{ if(k.img){ k.x = (tuval.width - k.img.naturalWidth*k.olcek)/2; ayarCiz(); ciz(); } };
+  $("#a-sifirla").onclick = ()=>{ k.x=0; k.y=0; k.dondurme=0; k.olcek=1; ayarCiz(); ciz(); };
+}
+
+/* ---------------------------------------------------------------- görsel yükleme */
+function resimAdresi(ham){
+  const t = ham.trim();
+  if(/^\d+$/.test(t)) return "https://ssl.sdcdn.com/cms/doll_avatars/76/" + t + ".png";
+  return t;
+}
+function getir(url){
+  // Dış kaynağı vekilden alırsak tuval kirlenmez, PNG dışa aktarılabilir.
+  if(SUNUCUDA && IZIN.test(url)) return "/api/resim?url=" + encodeURIComponent(url);
+  return url;
+}
+function katEkle(ad, kaynak, src, yerel){
+  return new Promise(res=>{
+    const img = new Image();
+    if(!yerel && !src.startsWith("/api/")) img.crossOrigin = "anonymous";
+    img.onload = ()=>{
+      katlar.push({ad, kaynak, img, x:0, y:0, olcek:1, dondurme:0, saydamlik:1,
+                   ayna:false, gorunur:true, yerel:!!yerel});
+      secili = katlar.length-1;
+      if(!yerel && !src.startsWith("/api/")) kirli = true;
+      notGuncelle(); listele(); ciz(); res(true);
+    };
+    img.onerror = ()=>{ res(false); };
+    img.src = src;
+  });
+}
+function notGuncelle(){
+  const h = $("#tuvalNot");
+  if(!SUNUCUDA)
+    h.innerHTML = '<div class="not uyari"><b>Dosyadan açıldı.</b> Stardoll görselleri görünür ama '+
+      'tarayıcı güvenlik kuralı yüzünden <b>PNG indirilemez</b>. İndirmek istersen: '+
+      '<code>python arac/sunucu.py</code> çalıştır, sonra <code>http://127.0.0.1:8787/giydirici.html</code> aç.</div>';
+  else if(kirli)
+    h.innerHTML = '<div class="not uyari"><b>Bir katman vekilsiz yüklendi</b>, PNG indirme engellenebilir. '+
+      'O katmanı silip yeniden ekle.</div>';
+  else h.innerHTML = '<div class="not iyi"><b>Sunucudan açıldı.</b> Görseller vekilden geliyor, PNG indirilebilir.</div>';
+}
+
+/* ---------------------------------------------------------------- olaylar */
+$("#adresEkle").onclick = async ()=>{
+  const ham = $("#adres").value.trim();
+  if(!ham) return;
+  const url = resimAdresi(ham);
+  const ad  = url.split("/").pop().split("?")[0];
+  const ok  = await katEkle(ad, url, getir(url), false);
+  if(ok) $("#adres").value = "";
+  else alert("Görsel yüklenemedi:\n" + url +
+    (SUNUCUDA ? "\n\nAdres doğru mu? Vekil yalnız ssl.sdcdn.com ve www.stardoll.com geçirir."
+              : "\n\nDosyadan açtığın için dış görsel engellenmiş olabilir; sunucuyu çalıştır."));
+};
+$("#adres").onkeydown = e => { if(e.key==="Enter") $("#adresEkle").click(); };
+$("#dosyaSec").onclick = ()=> $("#dosya").click();
+$("#dosya").onchange = e => yerelEkle(e.target.files);
+
+function yerelEkle(dosyalar){
+  [...dosyalar].filter(f=>f.type.startsWith("image/")).forEach(f=>{
+    const fr = new FileReader();
+    fr.onload = ()=> katEkle(f.name, "gomulu", fr.result, true);
+    fr.readAsDataURL(f);
+  });
+}
+["dragover","drop"].forEach(t=>{
+  $("#sahneKutu").addEventListener(t, e=>{
+    e.preventDefault();
+    if(t==="drop") yerelEkle(e.dataTransfer.files);
+  });
+});
+
+/* sürükle-taşı */
+let surukle = null;
+tuval.addEventListener("pointerdown", e=>{
+  const r = tuval.getBoundingClientRect();
+  const px = (e.clientX-r.left) * tuval.width / r.width;
+  const py = (e.clientY-r.top)  * tuval.height / r.height;
+  for(let i=katlar.length-1;i>=0;i--){
+    const k = katlar[i];
+    if(!k.gorunur || !k.img) continue;
+    const w = k.img.naturalWidth*k.olcek, h = k.img.naturalHeight*k.olcek;
+    if(px>=k.x && px<=k.x+w && py>=k.y && py<=k.y+h){
+      secili = i; surukle = {dx:px-k.x, dy:py-k.y};
+      tuval.setPointerCapture(e.pointerId); tuval.classList.add("tut");
+      listele(); ciz(); return;
+    }
+  }
+  secili = -1; listele(); ciz();
+});
+tuval.addEventListener("pointermove", e=>{
+  if(!surukle || secili<0) return;
+  const r = tuval.getBoundingClientRect();
+  katlar[secili].x = (e.clientX-r.left)*tuval.width/r.width  - surukle.dx;
+  katlar[secili].y = (e.clientY-r.top) *tuval.height/r.height - surukle.dy;
+  ciz();
+});
+["pointerup","pointercancel"].forEach(t=>tuval.addEventListener(t, ()=>{
+  if(surukle){ surukle=null; tuval.classList.remove("tut"); ayarCiz(); }
+}));
+tuval.addEventListener("wheel", e=>{
+  if(secili<0) return;
+  e.preventDefault();
+  const k = katlar[secili];
+  k.olcek = Math.min(6, Math.max(0.1, k.olcek * (e.deltaY<0 ? 1.06 : 1/1.06)));
+  ayarCiz(); ciz();
+}, {passive:false});
+
+/* sahne ölçüsü */
+["#sahneG","#sahneY"].forEach(s=>$(s).onchange = ()=>{
+  tuval.width  = Math.max(80, Math.min(2000, +$("#sahneG").value||400));
+  tuval.height = Math.max(80, Math.min(2000, +$("#sahneY").value||500));
+  ayarCiz(); ciz();
+});
+$("#temizle").onclick = ()=>{
+  if(katlar.length && !confirm("Bütün katmanlar silinecek. Emin misin?")) return;
+  katlar = []; secili = -1; kirli = false; notGuncelle(); listele(); ciz();
+};
+$("#disaPng").onclick = ()=>{
+  const yedek = secili; secili = -1; ciz();          // seçim çerçevesi çıktıya girmesin
+  try{
+    tuval.toBlob(b=>{
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(b); a.download = "giydirme.png"; a.click();
+      setTimeout(()=>URL.revokeObjectURL(a.href), 4000);
+    }, "image/png");
+  }catch(err){
+    alert("PNG dışa aktarılamadı — tuval dış kaynakla kirlenmiş.\n\n" +
+          "Çözüm: python arac/sunucu.py çalıştırıp sayfayı http://127.0.0.1:8787/giydirici.html üzerinden aç.");
+  }
+  secili = yedek; ciz();
+};
+
+/* ---------------------------------------------------------------- sekmeler */
+document.querySelectorAll(".sek button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll(".sek button").forEach(x=>x.classList.toggle("on", x===b));
+  $("#s-ekle").classList.toggle("gizli", b.dataset.s!=="ekle");
+  $("#s-xml").classList.toggle("gizli",  b.dataset.s!=="xml");
+});
+
+/* ---------------------------------------------------------------- XML */
+function xmlUret(){
+  const L = [];
+  L.push('<?xml version="1.0" encoding="UTF-8"?>');
+  L.push('<!-- giydirici · katman sırası = çizim sırası, ilk kat en altta -->');
+  L.push(`<giydirme surum="1" sahneGenislik="${tuval.width}" sahneYukseklik="${tuval.height}" katSayisi="${katlar.length}">`);
+  katlar.forEach(k=>{
+    const kaynak = k.yerel ? k.img.src : k.kaynak;   // yerel dosya XML'e gömülür
+    L.push('  <kat' +
+      ` ad="${esc(k.ad)}"` +
+      ` x="${Math.round(k.x)}" y="${Math.round(k.y)}"` +
+      ` olcek="${k.olcek.toFixed(3)}" dondurme="${Math.round(k.dondurme)}"` +
+      ` saydamlik="${k.saydamlik.toFixed(2)}"` +
+      ` ayna="${k.ayna?"evet":"hayir"}" gorunur="${k.gorunur?"evet":"hayir"}"` +
+      ` tur="${k.yerel?"gomulu":"adres"}">`);
+    L.push('    <kaynak>' + esc(kaynak) + '</kaynak>');
+    L.push('  </kat>');
+  });
+  L.push('</giydirme>');
+  return L.join("\n");
+}
+$("#xmlUret").onclick = ()=>{ $("#xml").value = xmlUret(); };
+$("#xmlIndir").onclick = ()=>{
+  const b = new Blob([$("#xml").value || xmlUret()], {type:"application/xml"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(b); a.download = "giydirme.xml"; a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href), 4000);
+};
+$("#xmlYukle").onclick = async ()=>{
+  const metin = $("#xml").value.trim();
+  if(!metin) return alert("Önce XML yapıştır.");
+  const d = new DOMParser().parseFromString(metin, "application/xml");
+  const h = d.querySelector("parsererror");
+  if(h) return alert("XML okunamadı:\n\n" + h.textContent.slice(0,300));
+  const kok = d.documentElement;
+  if(kok.tagName !== "giydirme") return alert('Kök öğe <giydirme> olmalı, "' + kok.tagName + '" geldi.');
+  tuval.width  = +kok.getAttribute("sahneGenislik") || 400;
+  tuval.height = +kok.getAttribute("sahneYukseklik") || 500;
+  $("#sahneG").value = tuval.width; $("#sahneY").value = tuval.height;
+  katlar = []; secili = -1; kirli = false;
+  let atlanan = 0;
+  for(const e of d.querySelectorAll("giydirme > kat")){
+    const kaynak = (e.querySelector("kaynak")?.textContent || "").trim();
+    if(!kaynak){ atlanan++; continue; }
+    const yerel = kaynak.startsWith("data:");
+    const ok = await katEkle(e.getAttribute("ad") || "kat", kaynak,
+                             yerel ? kaynak : getir(kaynak), yerel);
+    if(!ok){ atlanan++; continue; }
+    const k = katlar[katlar.length-1];
+    k.x         = parseFloat(e.getAttribute("x")) || 0;
+    k.y         = parseFloat(e.getAttribute("y")) || 0;
+    k.olcek     = parseFloat(e.getAttribute("olcek")) || 1;
+    k.dondurme  = parseFloat(e.getAttribute("dondurme")) || 0;
+    k.saydamlik = e.hasAttribute("saydamlik") ? parseFloat(e.getAttribute("saydamlik")) : 1;
+    k.ayna      = e.getAttribute("ayna") === "evet";
+    k.gorunur   = e.getAttribute("gorunur") !== "hayir";
+  }
+  secili = katlar.length ? katlar.length-1 : -1;
+  notGuncelle(); listele(); ciz();
+  if(atlanan) alert(atlanan + " katman yüklenemedi (kaynak boş ya da görsel açılmadı).");
+};
+
+/* ---------------------------------------------------------------- açılış */
+$("#alt").innerHTML =
+  "Bu sayfa yalnız yerelde çalışır; Stardoll'a hiçbir şey göndermez. Görseller yalnız " +
+  "<code>ssl.sdcdn.com</code> ve <code>www.stardoll.com</code> adreslerinden, " +
+  "<code>arac/sunucu.py</code> içindeki vekille çekilir. " +
+  "Telif Stardoll'a ve tasarımı yapan kullanıcılara aittir — bu araç kendi denemen için. " +
+  "Döküme dön: <a href=\"index.html\">index.html</a>";
+notGuncelle(); listele(); ciz();
+</script>
+</body>
+</html>

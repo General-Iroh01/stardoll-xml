@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- karakter-bot · 2026-12-27 · girdi: https://www.stardoll.com/tr/dolls/1642/Kate_Middleton.html -->
+<stardollKarakterler girdi="https://www.stardoll.com/tr/dolls/1642/Kate_Middleton.html" kaynak="sayfa: https://www.stardoll.com/tr/dolls/1642/Kate_Middleton.html" cekilis="2026-12-27" sayi="1">
+  <kodlar aciklama="Bu belgedeki her öğe ve özniteliğin ne anlama geldiği">
+    <alan yol="karakter/@id">Karakter numarası; hem avatar hem SWF dosyasının adı bu</alan>
+    <alan yol="karakter/@ad">Karakterin görünen adı</alan>
+    <alan yol="kaynak/sayfa">Botun okuduğu Stardoll sayfası</alan>
+    <alan yol="kaynak/swf">Dizayn dosyası — gövde, kıyafet ve askıların tamamı burada</alan>
+    <alan yol="kaynak/avatar">76 px önizleme PNG&#x27;si (tek yayınlanan boyut)</alan>
+    <alan yol="sahne/@genislikPx">SWF sahnesinin piksel genişliği</alan>
+    <alan yol="sahne/@yukseklikPx">SWF sahnesinin piksel yüksekliği</alan>
+    <alan yol="sahne/@fps">Kare hızı (kare/saniye)</alan>
+    <alan yol="sahne/@swfSurum">SWF biçim sürümü</alan>
+    <alan yol="sahne/@bayt">İndirilen sıkıştırılmış dosya boyutu</alan>
+    <alan yol="sahne/@acilmisBayt">Zlib açıldıktan sonraki boyut</alan>
+    <alan yol="etiket/@kod">SWF etiket numarası — dosyanın içindeki ham kod</alan>
+    <alan yol="etiket/@ad">O numaranın resmî adı</alan>
+    <alan yol="etiket/@adet">Dosyada kaç kez geçtiği</alan>
+    <alan yol="etiket/@ne">O kodun ne işe yaradığı</alan>
+    <alan yol="nesne/@derinlik">Katman sırası; büyük sayı üstte çizilir</alan>
+    <alan yol="nesne/@sembolId">Hangi sembolün yerleştirildiği (DefineSprite numarası)</alan>
+    <alan yol="nesne/@xPx">Sahnedeki yatay konum, piksel (SWF içinde twip; 1 px = 20 twip)</alan>
+    <alan yol="nesne/@yPx">Sahnedeki dikey konum, piksel</alan>
+    <alan yol="govde/@parcaSayisi">Gövde sembolünün doğrudan alt parçası (baş, saç, kol gibi katmanlar)</alan>
+    <alan yol="kiyafet/@altParca">O kıyafetin kaç alt sembolden kurulduğu — kabaca karmaşıklık</alan>
+    <alan yol="parca/@ad">Tasarımcının Flash&#x27;ta verdiği ad; çoğu İsveççe</alan>
+    <alan yol="parca/@turkce">Adın Türkçeye çevrilmiş hâli</alan>
+    <alan yol="parca/@otomatik">evet ise adı insan vermedi, Flash üretti (Symbol 12 gibi)</alan>
+  </kodlar>
+  <swfEtiketKodlari aciklama="SWF dosyasının içindeki ham etiket numaraları ve karşılıkları">
+    <kod sayi="0" ad="End">Dosya sonu işareti</kod>
+    <kod sayi="1" ad="ShowFrame">Bir kareyi ekrana bas</kod>
+    <kod sayi="2" ad="DefineShape">Vektör şekil tanımı (en eski sürüm)</kod>
+    <kod sayi="4" ad="PlaceObject">Sahneye nesne koy (eski biçim)</kod>
+    <kod sayi="9" ad="SetBackgroundColor">Sahne arka plan rengi</kod>
+    <kod sayi="11" ad="DefineText">Metin tanımı — burada telif yazısı</kod>
+    <kod sayi="20" ad="DefineBitsLossless">Kayıpsız bitmap (bu dosyalarda yok)</kod>
+    <kod sayi="21" ad="DefineBitsJPEG2">JPEG bitmap (bu dosyalarda yok)</kod>
+    <kod sayi="22" ad="DefineShape2">Vektör şekil tanımı, 2. sürüm</kod>
+    <kod sayi="24" ad="Protect">Düzenlemeye karşı koruma bayrağı</kod>
+    <kod sayi="26" ad="PlaceObject2">Sahneye nesne koy — ad, derinlik, konum burada</kod>
+    <kod sayi="32" ad="DefineShape3">Vektör şekil tanımı, saydamlık destekli</kod>
+    <kod sayi="36" ad="DefineBitsLossless2">Kayıpsız bitmap, saydamlıklı (yok)</kod>
+    <kod sayi="39" ad="DefineSprite">Sembol (hareketli parça) tanımı — kıyafetler bunlar</kod>
+    <kod sayi="43" ad="FrameLabel">Kare etiketi</kod>
+    <kod sayi="56" ad="ExportAssets">Dışa aktarılan sembol adları</kod>
+    <kod sayi="69" ad="FileAttributes">Dosya özellikleri (ActionScript sürümü vb.)</kod>
+    <kod sayi="70" ad="PlaceObject3">Sahneye nesne koy, 3. sürüm</kod>
+    <kod sayi="73" ad="DefineFontAlignZones">Yazı tipi hizalama bölgeleri</kod>
+    <kod sayi="74" ad="CSMTextSettings">Metin yumuşatma ayarı</kod>
+    <kod sayi="75" ad="DefineFont3">Yazı tipi tanımı</kod>
+    <kod sayi="76" ad="SymbolClass">Sembol ↔ ActionScript sınıfı eşlemesi</kod>
+    <kod sayi="82" ad="DoABC">ActionScript 3 kodu</kod>
+    <kod sayi="83" ad="DefineShape4">Vektör şekil tanımı, en yeni sürüm</kod>
+    <kod sayi="86" ad="DefineSceneAndFrameLabelData">Sahne ve kare etiketi verisi</kod>
+    <kod sayi="88" ad="DefineFontName">Yazı tipinin okunur adı</kod>
+  </swfEtiketKodlari>
+  <karakter id="1642" ad="Kate Middleton" durum="tamam">
+    <kaynak>
+      <swf>https://ssl.sdcdn.com/cms/dolls/1642.swf</swf>
+      <avatar>https://ssl.sdcdn.com/cms/doll_avatars/76/1642.png</avatar>
+    </kaynak>
+    <sahne genislikPx="550.0" yukseklikPx="400.0" fps="12.0" swfSurum="9" bayt="269942" acilmisBayt="361572" sikistirma="CWS"/>
+    <etiketler aciklama="dosyada geçen SWF etiketleri, çoktan aza">
+      <etiket kod="39" ad="DefineSprite" adet="1750" ne="Sembol (hareketli parça) tanımı — kıyafetler bunlar"/>
+      <etiket kod="2" ad="DefineShape" adet="1618" ne="Vektör şekil tanımı (en eski sürüm)"/>
+      <etiket kod="22" ad="DefineShape2" adet="142" ne="Vektör şekil tanımı, 2. sürüm"/>
+      <etiket kod="26" ad="PlaceObject2" adet="65" ne="Sahneye nesne koy — ad, derinlik, konum burada"/>
+      <etiket kod="32" ad="DefineShape3" adet="13" ne="Vektör şekil tanımı, saydamlık destekli"/>
+      <etiket kod="83" ad="DefineShape4" adet="9" ne="Vektör şekil tanımı, en yeni sürüm"/>
+      <etiket kod="69" ad="FileAttributes" adet="1" ne="Dosya özellikleri (ActionScript sürümü vb.)"/>
+      <etiket kod="9" ad="SetBackgroundColor" adet="1" ne="Sahne arka plan rengi"/>
+      <etiket kod="24" ad="Protect" adet="1" ne="Düzenlemeye karşı koruma bayrağı"/>
+      <etiket kod="86" ad="DefineSceneAndFrameLabelData" adet="1" ne="Sahne ve kare etiketi verisi"/>
+      <etiket kod="75" ad="DefineFont3" adet="1" ne="Yazı tipi tanımı"/>
+      <etiket kod="73" ad="DefineFontAlignZones" adet="1" ne="Yazı tipi hizalama bölgeleri"/>
+      <etiket kod="88" ad="DefineFontName" adet="1" ne="Yazı tipinin okunur adı"/>
+      <etiket kod="11" ad="DefineText" adet="1" ne="Metin tanımı — burada telif yazısı"/>
+      <etiket kod="74" ad="CSMTextSettings" adet="1" ne="Metin yumuşatma ayarı"/>
+      <etiket kod="82" ad="DoABC" adet="1" ne="ActionScript 3 kodu"/>
+      <etiket kod="76" ad="SymbolClass" adet="1" ne="Sembol ↔ ActionScript sınıfı eşlemesi"/>
+      <etiket kod="1" ad="ShowFrame" adet="1" ne="Bir kareyi ekrana bas"/>
+      <etiket kod="0" ad="End" adet="1" ne="Dosya sonu işareti"/>
+    </etiketler>
+    <govde sembolId="26" parcaSayisi="7" xPx="361.35" yPx="53.65" ne="Çizilmiş karakterin kendisi"/>
+    <sayim kiyafet="14" aski="21" baskiKanadi="22" vektorSekil="1782" sembol="1750" kokYerlesim="65"/>
+    <yerlesim aciklama="sahneye konan her nesne; derinlik = katman sırası">
+      <nesne ad="copy_mc" derinlik="1" sembolId="7" xPx="303.0" yPx="390.45" ne="Telif yazısı"/>
+      <nesne ad="doll" derinlik="3" sembolId="26" xPx="361.35" yPx="53.65" ne="Karakterin kendisi — çizilmiş gövde, giydirilen taban"/>
+      <nesne ad="flapItem" derinlik="176" sembolId="32" xPx="388.4" yPx="72.5" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="(adsız)" derinlik="187" sembolId="33" xPx="0.0" yPx="-197.0" ne="Adsız yerleşim — çoğu arka plan/çerçeve parçası"/>
+      <nesne ad="hanger" derinlik="188" sembolId="4" xPx="1.6" yPx="1.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="item" derinlik="193" sembolId="39" xPx="8.75" yPx="350.65" ne="Giyilebilir parça — rafta duran bir kıyafet"/>
+      <nesne ad="item" derinlik="288" sembolId="59" xPx="28.0" yPx="348.9" ne="Giyilebilir parça — rafta duran bir kıyafet"/>
+      <nesne ad="item" derinlik="323" sembolId="98" xPx="84.9" yPx="344.15" ne="Giyilebilir parça — rafta duran bir kıyafet"/>
+      <nesne ad="item" derinlik="373" sembolId="104" xPx="56.5" yPx="352.95" ne="Giyilebilir parça — rafta duran bir kıyafet"/>
+      <nesne ad="item" derinlik="397" sembolId="106" xPx="110.25" yPx="355.15" ne="Giyilebilir parça — rafta duran bir kıyafet"/>
+      <nesne ad="item" derinlik="483" sembolId="199" xPx="133.05" yPx="355.05" ne="Giyilebilir parça — rafta duran bir kıyafet"/>
+      <nesne ad="item" derinlik="1064" sembolId="383" xPx="185.55" yPx="256.65" ne="Giyilebilir parça — rafta duran bir kıyafet"/>
+      <nesne ad="flapItem" derinlik="1252" sembolId="634" xPx="-96.75" yPx="20.15" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="hanger" derinlik="2362" sembolId="4" xPx="30.6" yPx="1.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="flapItem" derinlik="2367" sembolId="836" xPx="-66.4" yPx="29.35" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="hanger" derinlik="2892" sembolId="4" xPx="60.6" yPx="1.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="flapItem" derinlik="2897" sembolId="1251" xPx="-32.5" yPx="30.2" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="hanger" derinlik="3348" sembolId="4" xPx="91.6" yPx="1.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="flapItem" derinlik="3353" sembolId="1504" xPx="50.1" yPx="29.4" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="hanger" derinlik="3844" sembolId="4" xPx="124.6" yPx="1.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="flapItem" derinlik="3849" sembolId="1634" xPx="79.75" yPx="30.55" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="hanger" derinlik="3995" sembolId="4" xPx="153.6" yPx="1.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="flapItem" derinlik="4000" sembolId="2141" xPx="96.15" yPx="23.35" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="(adsız)" derinlik="4672" sembolId="33" xPx="0.0" yPx="-135.0" ne="Adsız yerleşim — çoğu arka plan/çerçeve parçası"/>
+      <nesne ad="hanger" derinlik="4673" sembolId="4" xPx="1.6" yPx="63.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="flapItem" derinlik="4678" sembolId="2179" xPx="-21.1" yPx="91.0" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="hanger" derinlik="4715" sembolId="4" xPx="41.6" yPx="63.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="flapItem" derinlik="4720" sembolId="2273" xPx="12.6" yPx="90.55" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="hanger" derinlik="4817" sembolId="4" xPx="80.6" yPx="63.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="flapItem" derinlik="4822" sembolId="2323" xPx="51.6" yPx="93.3" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="hanger" derinlik="4871" sembolId="4" xPx="118.6" yPx="63.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="flapItem" derinlik="4876" sembolId="2325" xPx="90.3" yPx="93.65" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="hanger" derinlik="4979" sembolId="4" xPx="156.6" yPx="63.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="flapItem" derinlik="4984" sembolId="2604" xPx="131.35" yPx="61.75" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="(adsız)" derinlik="5220" sembolId="33" xPx="0.0" yPx="-68.0" ne="Adsız yerleşim — çoğu arka plan/çerçeve parçası"/>
+      <nesne ad="hanger" derinlik="5221" sembolId="4" xPx="1.6" yPx="130.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="flapItem" derinlik="5226" sembolId="2739" xPx="-7.0" yPx="159.45" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="hanger" derinlik="5367" sembolId="4" xPx="41.6" yPx="130.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="flapItem" derinlik="5372" sembolId="2741" xPx="25.15" yPx="158.35" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="hanger" derinlik="5409" sembolId="4" xPx="80.6" yPx="130.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="flapItem" derinlik="5414" sembolId="2816" xPx="68.05" yPx="160.05" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="hanger" derinlik="5519" sembolId="4" xPx="118.6" yPx="130.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="flapItem" derinlik="5524" sembolId="2922" xPx="111.9" yPx="153.85" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="hanger" derinlik="5637" sembolId="4" xPx="156.6" yPx="130.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="flapItem" derinlik="5642" sembolId="2924" xPx="164.05" yPx="153.95" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="(adsız)" derinlik="5653" sembolId="33" xPx="0.0" yPx="0.0" ne="Adsız yerleşim — çoğu arka plan/çerçeve parçası"/>
+      <nesne ad="hanger" derinlik="5654" sembolId="4" xPx="1.6" yPx="198.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="flapItem" derinlik="5659" sembolId="2973" xPx="-5.1" yPx="217.35" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="hanger" derinlik="5840" sembolId="4" xPx="41.6" yPx="198.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="flapItem" derinlik="5845" sembolId="2999" xPx="36.1" yPx="215.15" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="hanger" derinlik="5974" sembolId="4" xPx="80.6" yPx="198.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="flapItem" derinlik="5979" sembolId="3001" xPx="71.85" yPx="218.85" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="hanger" derinlik="6022" sembolId="4" xPx="118.6" yPx="198.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="flapItem" derinlik="6027" sembolId="3009" xPx="98.55" yPx="214.25" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="hanger" derinlik="6216" sembolId="4" xPx="156.6" yPx="198.0" ne="Askı grafiği — kıyafetin asılı durduğu çengel"/>
+      <nesne ad="flapItem" derinlik="6221" sembolId="3015" xPx="138.85" yPx="215.3" ne="Baskı kanadı — kâğıt bebek çıktısında kesilip katlanan tırnak"/>
+      <nesne ad="(adsız)" derinlik="6354" sembolId="3016" xPx="0.0" yPx="0.0" ne="Adsız yerleşim — çoğu arka plan/çerçeve parçası"/>
+      <nesne ad="doll" derinlik="6355" sembolId="3018" xPx="400.6" yPx="12.25" ne="Karakterin kendisi — çizilmiş gövde, giydirilen taban"/>
+      <nesne ad="item" derinlik="6370" sembolId="3128" xPx="168.3" yPx="269.5" ne="Giyilebilir parça — rafta duran bir kıyafet"/>
+      <nesne ad="item" derinlik="6482" sembolId="3387" xPx="188.05" yPx="273.7" ne="Giyilebilir parça — rafta duran bir kıyafet"/>
+      <nesne ad="item" derinlik="7302" sembolId="3436" xPx="240.45" yPx="211.9" ne="Giyilebilir parça — rafta duran bir kıyafet"/>
+      <nesne ad="item" derinlik="7474" sembolId="3472" xPx="147.95" yPx="216.95" ne="Giyilebilir parça — rafta duran bir kıyafet"/>
+      <nesne ad="item" derinlik="7628" sembolId="3482" xPx="249.85" yPx="176.5" ne="Giyilebilir parça — rafta duran bir kıyafet"/>
+      <nesne ad="item" derinlik="7859" sembolId="3496" xPx="243.35" yPx="166.25" ne="Giyilebilir parça — rafta duran bir kıyafet"/>
+      <nesne ad="item" derinlik="7957" sembolId="3534" xPx="232.55" yPx="177.35" ne="Giyilebilir parça — rafta duran bir kıyafet"/>
+    </yerlesim>
+    <kiyafetler sayi="14">
+      <kiyafet sembolId="39" xPx="8.75" yPx="350.65" altParca="3"/>
+      <kiyafet sembolId="59" xPx="28.0" yPx="348.9" altParca="5"/>
+      <kiyafet sembolId="98" xPx="84.9" yPx="344.15" altParca="4"/>
+      <kiyafet sembolId="104" xPx="56.5" yPx="352.95" altParca="1"/>
+      <kiyafet sembolId="106" xPx="110.25" yPx="355.15" altParca="1"/>
+      <kiyafet sembolId="199" xPx="133.05" yPx="355.05" altParca="7"/>
+      <kiyafet sembolId="383" xPx="185.55" yPx="256.65" altParca="1"/>
+      <kiyafet sembolId="3128" xPx="168.3" yPx="269.5" altParca="1"/>
+      <kiyafet sembolId="3387" xPx="188.05" yPx="273.7" altParca="5"/>
+      <kiyafet sembolId="3436" xPx="240.45" yPx="211.9" altParca="4"/>
+      <kiyafet sembolId="3472" xPx="147.95" yPx="216.95" altParca="7"/>
+      <kiyafet sembolId="3482" xPx="249.85" yPx="176.5" altParca="2"/>
+      <kiyafet sembolId="3496" xPx="243.35" yPx="166.25" altParca="1"/>
+      <kiyafet sembolId="3534" xPx="232.55" yPx="177.35" altParca="15"/>
+    </kiyafetler>
+    <parcalar toplam="29" anlamli="29" dil="sv">
+      <parca ad="arm" turkce="kol" otomatik="hayir">arm = kol</parca>
+      <parca ad="bling_rad_front" turkce="parıltı + sıra + ön" otomatik="hayir">bling = parıltı | rad = sıra | front = ön</parca>
+      <parca ad="blå_bit" turkce="mavi + parça" otomatik="hayir">blå = mavi | bit = parça</parca>
+      <parca ad="blå_skära" turkce="mavi + hilal" otomatik="hayir">blå = mavi | skära = hilal</parca>
+      <parca ad="fjärilskropp" turkce="kelebek gövdesi" otomatik="hayir">fjärilskropp = kelebek gövdesi</parca>
+      <parca ad="fjärilsvinge" turkce="kelebek kanadı" otomatik="hayir">fjärilsvinge = kelebek kanadı</parca>
+      <parca ad="flor_kryss" turkce="tül + çapraz" otomatik="hayir">flor = tül | kryss = çapraz</parca>
+      <parca ad="front_ros_mörk" turkce="ön + gül + koyu" otomatik="hayir">front = ön | ros = gül | mörk = koyu</parca>
+      <parca ad="front_ros_röd" turkce="ön + gül + kırmızı" otomatik="hayir">front = ön | ros = gül | röd = kırmızı</parca>
+      <parca ad="färg_bringa" turkce="renk + göğüs / ön" otomatik="hayir">färg = renk | bringa = göğüs / ön</parca>
+      <parca ad="grå_beige_arm" turkce="gri + bej + kol" otomatik="hayir">grå = gri | beige = bej | arm = kol</parca>
+      <parca ad="grå_vit_brilliant" turkce="gri + beyaz + pırlanta" otomatik="hayir">grå = gri | vit = beyaz | brilliant = pırlanta</parca>
+      <parca ad="grön_dekor" turkce="yeşil + süs / dekor" otomatik="hayir">grön = yeşil | dekor = süs / dekor</parca>
+      <parca ad="kjol_puff" turkce="etek + puf / kabarık" otomatik="hayir">kjol = etek | puff = puf / kabarık</parca>
+      <parca ad="krino_under" turkce="kabarık jüpon (krinolin) + alt" otomatik="hayir">krino = kabarık jüpon (krinolin) | under = alt</parca>
+      <parca ad="krino_vågrät" turkce="kabarık jüpon (krinolin) + yatay" otomatik="hayir">krino = kabarık jüpon (krinolin) | vågrät = yatay</parca>
+      <parca ad="krono_över" turkce="taç + üst" otomatik="hayir">krono = taç | över = üst</parca>
+      <parca ad="mönster_snirkel_e" turkce="desen + kıvrım + (tek harfli etiket)" otomatik="hayir">mönster = desen | snirkel = kıvrım | e = (tek harfli etiket)</parca>
+      <parca ad="pälspuff" turkce="kürk puf" otomatik="hayir">pälspuff = kürk puf</parca>
+      <parca ad="rosa_bananform" turkce="pembe + muz biçimi" otomatik="hayir">rosa = pembe | bananform = muz biçimi</parca>
+      <parca ad="rosa_dekor" turkce="pembe + süs / dekor" otomatik="hayir">rosa = pembe | dekor = süs / dekor</parca>
+      <parca ad="rosa_rak" turkce="pembe + düz" otomatik="hayir">rosa = pembe | rak = düz</parca>
+      <parca ad="röd_tårform" turkce="kırmızı + damla biçimi" otomatik="hayir">röd = kırmızı | tårform = damla biçimi</parca>
+      <parca ad="sido_ros_mörk" turkce="yan + gül + koyu" otomatik="hayir">sido = yan | ros = gül | mörk = koyu</parca>
+      <parca ad="sidoros_ros" turkce="yan gül + gül" otomatik="hayir">sidoros = yan gül | ros = gül</parca>
+      <parca ad="star_3" turkce="yıldız" otomatik="hayir">star = yıldız | 3 (sıra no)</parca>
+      <parca ad="teese_arm" turkce="Dita von Teese (karakter adı) + kol" otomatik="hayir">teese = Dita von Teese (karakter adı) | arm = kol</parca>
+      <parca ad="undre_bling_rad" turkce="alt + parıltı + sıra" otomatik="hayir">undre = alt | bling = parıltı | rad = sıra</parca>
+      <parca ad="övre_bling_rad" turkce="üst + parıltı + sıra" otomatik="hayir">övre = üst | bling = parıltı | rad = sıra</parca>
+    </parcalar>
+  </karakter>
+</stardollKarakterler>

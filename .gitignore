@@ -1,0 +1,12 @@
+# indirilen SWF onbellegi — kendi kendine dolar
+onbellek-swf/
+
+# python
+__pycache__/
+*.pyc
+
+# windows / editor
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

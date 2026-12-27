@@ -1,0 +1,24 @@
+User-agent: *
+Disallow: /*/splash/
+Disallow: /*/clubs/home.php
+Disallow: /*/account/
+Disallow: /*/signup/games/
+
+User-agent: grapeshot
+Disallow: / 
+
+User-agent: Amazonbot
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: ClaudeBot
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Baiduspider-render
+Disallow: /
+
+User-agent: Baiduspider
+Disallow: /
+
+# Sitemap files for Polish
+Sitemap: https://www.stardoll.com/pl/sitemaps/sitemap_pl.xml

@@ -1,0 +1,4 @@
+# Bu depo bayt bayt yeniden üretilebilirlik iddiasında: kur.py + goml.py aynı
+# çıktıyı veriyor ve ham/ içindeki indirmeler dokunulmamış hâlleriyle duruyor.
+# Git satır sonlarını değiştirirse ikisi de bozulur, o yüzden hiçbir dönüşüm yok.
+* -text

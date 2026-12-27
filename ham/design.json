@@ -1,0 +1,9159 @@
+{
+ "15": {
+  "dollId": "15",
+  "swfBytes": 239753,
+  "rawBytes": 261546,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 79,
+  "spriteCount": 60,
+  "rootPlacements": 97,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 3,
+   "item": 16,
+   "(isimsiz)": 4,
+   "hanger": 37,
+   "flapItem": 36
+  },
+  "itemCount": 16,
+  "hangerCount": 37,
+  "flapCount": 36,
+  "baseDollSpriteId": 11,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 365.65,
+   "y": 53.7
+  },
+  "partNames": [
+   "Mc123",
+   "Mc321"
+  ],
+  "partNameCount": 2,
+  "items": [
+   {
+    "cid": 14,
+    "x": 28.85,
+    "y": 302.85,
+    "sub": 1
+   },
+   {
+    "cid": 17,
+    "x": 119.6,
+    "y": 250.3,
+    "sub": 1
+   },
+   {
+    "cid": 19,
+    "x": 220.05,
+    "y": 245.8,
+    "sub": 1
+   },
+   {
+    "cid": 22,
+    "x": 175.5,
+    "y": 273.25,
+    "sub": 1
+   },
+   {
+    "cid": 25,
+    "x": 146.25,
+    "y": 250.45,
+    "sub": 1
+   },
+   {
+    "cid": 28,
+    "x": 72.25,
+    "y": 243.05,
+    "sub": 1
+   },
+   {
+    "cid": 31,
+    "x": 196.75,
+    "y": 247.35,
+    "sub": 1
+   },
+   {
+    "cid": 35,
+    "x": 49.4,
+    "y": 301.45,
+    "sub": 1
+   },
+   {
+    "cid": 37,
+    "x": 0.25,
+    "y": 303.95,
+    "sub": 1
+   },
+   {
+    "cid": 171,
+    "x": 209.3,
+    "y": -0.1,
+    "sub": 4
+   },
+   {
+    "cid": 174,
+    "x": 167.5,
+    "y": 218.55,
+    "sub": 1
+   },
+   {
+    "cid": 177,
+    "x": 184.3,
+    "y": 223.55,
+    "sub": 1
+   },
+   {
+    "cid": 187,
+    "x": 359.35,
+    "y": -22.85,
+    "sub": 1
+   },
+   {
+    "cid": 189,
+    "x": 158.85,
+    "y": 225.75,
+    "sub": 1
+   },
+   {
+    "cid": 191,
+    "x": 174.1,
+    "y": 221.7,
+    "sub": 1
+   },
+   {
+    "cid": 193,
+    "x": 200.05,
+    "y": 222.85,
+    "sub": 1
+   }
+  ]
+ },
+ "19": {
+  "dollId": "19",
+  "swfBytes": 214175,
+  "rawBytes": 224721,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 56,
+  "spriteCount": 47,
+  "rootPlacements": 85,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 1,
+   "(isimsiz)": 4,
+   "hanger": 36,
+   "item": 7,
+   "flapItem": 36
+  },
+  "itemCount": 7,
+  "hangerCount": 36,
+  "flapCount": 36,
+  "baseDollSpriteId": 9,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 36.6,
+   "y": 5.1
+  },
+  "partNames": [],
+  "partNameCount": 0,
+  "items": [
+   {
+    "cid": 13,
+    "x": 334.35,
+    "y": 347.65,
+    "sub": 1
+   },
+   {
+    "cid": 16,
+    "x": 315.7,
+    "y": 346.45,
+    "sub": 1
+   },
+   {
+    "cid": 18,
+    "x": 355.15,
+    "y": 347.75,
+    "sub": 1
+   },
+   {
+    "cid": 134,
+    "x": 356.3,
+    "y": 260.45,
+    "sub": 1
+   },
+   {
+    "cid": 137,
+    "x": 355.45,
+    "y": 228.25,
+    "sub": 1
+   },
+   {
+    "cid": 139,
+    "x": 319.95,
+    "y": 219.35,
+    "sub": 1
+   },
+   {
+    "cid": 141,
+    "x": 298.5,
+    "y": 224.9,
+    "sub": 1
+   }
+  ]
+ },
+ "20": {
+  "dollId": "20",
+  "swfBytes": 365130,
+  "rawBytes": 373685,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 58,
+  "spriteCount": 54,
+  "rootPlacements": 88,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 3,
+   "hanger": 33,
+   "item": 11,
+   "flapItem": 38
+  },
+  "itemCount": 11,
+  "hangerCount": 33,
+  "flapCount": 38,
+  "baseDollSpriteId": 10,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 354.6,
+   "y": 6.55
+  },
+  "partNames": [],
+  "partNameCount": 0,
+  "items": [
+   {
+    "cid": 13,
+    "x": 1.7,
+    "y": 349.3,
+    "sub": 1
+   },
+   {
+    "cid": 130,
+    "x": -0.05,
+    "y": 333.3,
+    "sub": 1
+   },
+   {
+    "cid": 133,
+    "x": 0.35,
+    "y": 307.55,
+    "sub": 1
+   },
+   {
+    "cid": 135,
+    "x": 124.65,
+    "y": 360.6,
+    "sub": 1
+   },
+   {
+    "cid": 137,
+    "x": 124.6,
+    "y": 350.05,
+    "sub": 1
+   },
+   {
+    "cid": 139,
+    "x": 27.35,
+    "y": 320.05,
+    "sub": 1
+   },
+   {
+    "cid": 142,
+    "x": 44.0,
+    "y": 333.15,
+    "sub": 1
+   },
+   {
+    "cid": 144,
+    "x": 119.0,
+    "y": 212.85,
+    "sub": 1
+   },
+   {
+    "cid": 146,
+    "x": 131.6,
+    "y": 211.25,
+    "sub": 1
+   },
+   {
+    "cid": 148,
+    "x": 147.5,
+    "y": 211.2,
+    "sub": 1
+   },
+   {
+    "cid": 150,
+    "x": 158.9,
+    "y": 212.85,
+    "sub": 1
+   }
+  ]
+ },
+ "54": {
+  "dollId": "54",
+  "swfBytes": 93221,
+  "rawBytes": 104157,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 34,
+  "spriteCount": 32,
+  "rootPlacements": 56,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 1,
+   "(isimsiz)": 3,
+   "hanger": 23,
+   "item": 5,
+   "flapItem": 23
+  },
+  "itemCount": 5,
+  "hangerCount": 23,
+  "flapCount": 23,
+  "baseDollSpriteId": 9,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 54.85,
+   "y": 13.25
+  },
+  "partNames": [],
+  "partNameCount": 0,
+  "items": [
+   {
+    "cid": 13,
+    "x": 404.5,
+    "y": 334.95,
+    "sub": 1
+   },
+   {
+    "cid": 15,
+    "x": 419.3,
+    "y": 296.7,
+    "sub": 1
+   },
+   {
+    "cid": 17,
+    "x": 389.75,
+    "y": 334.95,
+    "sub": 1
+   },
+   {
+    "cid": 20,
+    "x": 439.05,
+    "y": 296.65,
+    "sub": 1
+   },
+   {
+    "cid": 23,
+    "x": 374.95,
+    "y": 334.95,
+    "sub": 1
+   }
+  ]
+ },
+ "69": {
+  "dollId": "69",
+  "swfBytes": 149603,
+  "rawBytes": 160907,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 57,
+  "spriteCount": 50,
+  "rootPlacements": 88,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 1,
+   "(isimsiz)": 4,
+   "hanger": 36,
+   "item": 11,
+   "flapItem": 35
+  },
+  "itemCount": 11,
+  "hangerCount": 36,
+  "flapCount": 35,
+  "baseDollSpriteId": 9,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 358.45,
+   "y": 14.4
+  },
+  "partNames": [],
+  "partNameCount": 0,
+  "items": [
+   {
+    "cid": 13,
+    "x": 4.75,
+    "y": 345.65,
+    "sub": 1
+   },
+   {
+    "cid": 116,
+    "x": 156.2,
+    "y": 376.4,
+    "sub": 1
+   },
+   {
+    "cid": 119,
+    "x": 156.7,
+    "y": 360.3,
+    "sub": 1
+   },
+   {
+    "cid": 131,
+    "x": 107.85,
+    "y": 215.45,
+    "sub": 1
+   },
+   {
+    "cid": 133,
+    "x": 126.05,
+    "y": 216.8,
+    "sub": 1
+   },
+   {
+    "cid": 135,
+    "x": 122.15,
+    "y": 201.95,
+    "sub": 1
+   },
+   {
+    "cid": 137,
+    "x": 155.6,
+    "y": 214.6,
+    "sub": 1
+   },
+   {
+    "cid": 139,
+    "x": 214.5,
+    "y": 207.1,
+    "sub": 1
+   },
+   {
+    "cid": 141,
+    "x": 62.75,
+    "y": 346.0,
+    "sub": 1
+   },
+   {
+    "cid": 143,
+    "x": 78.8,
+    "y": 346.0,
+    "sub": 1
+   },
+   {
+    "cid": 145,
+    "x": 99.9,
+    "y": 346.7,
+    "sub": 1
+   }
+  ]
+ },
+ "81": {
+  "dollId": "81",
+  "swfBytes": 174607,
+  "rawBytes": 184974,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 75,
+  "spriteCount": 58,
+  "rootPlacements": 93,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "item": 17,
+   "(isimsiz)": 4,
+   "hanger": 35,
+   "flapItem": 34
+  },
+  "itemCount": 17,
+  "hangerCount": 35,
+  "flapCount": 34,
+  "baseDollSpriteId": 9,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 62.65,
+   "y": 53.85
+  },
+  "partNames": [
+   "Mc321",
+   "mc123"
+  ],
+  "partNameCount": 2,
+  "items": [
+   {
+    "cid": 12,
+    "x": 268.25,
+    "y": 365.25,
+    "sub": 1
+   },
+   {
+    "cid": 15,
+    "x": 453.5,
+    "y": 367.6,
+    "sub": 1
+   },
+   {
+    "cid": 18,
+    "x": 433.55,
+    "y": 369.4,
+    "sub": 1
+   },
+   {
+    "cid": 21,
+    "x": 467.25,
+    "y": 296.45,
+    "sub": 1
+   },
+   {
+    "cid": 122,
+    "x": 339.75,
+    "y": 127.55,
+    "sub": 2
+   },
+   {
+    "cid": 125,
+    "x": 282.75,
+    "y": 130.55,
+    "sub": 2
+   },
+   {
+    "cid": 128,
+    "x": 400.7,
+    "y": 130.1,
+    "sub": 1
+   },
+   {
+    "cid": 139,
+    "x": 314.95,
+    "y": 212.9,
+    "sub": 1
+   },
+   {
+    "cid": 141,
+    "x": 299.9,
+    "y": 219.65,
+    "sub": 1
+   },
+   {
+    "cid": 143,
+    "x": 281.35,
+    "y": 217.0,
+    "sub": 1
+   },
+   {
+    "cid": 151,
+    "x": 68.1,
+    "y": -30.4,
+    "sub": 1
+   },
+   {
+    "cid": 153,
+    "x": 290.8,
+    "y": 216.15,
+    "sub": 1
+   },
+   {
+    "cid": 155,
+    "x": 285.35,
+    "y": 201.55,
+    "sub": 1
+   },
+   {
+    "cid": 158,
+    "x": 353.7,
+    "y": 384.2,
+    "sub": 2
+   },
+   {
+    "cid": 161,
+    "x": 370.85,
+    "y": 372.7,
+    "sub": 2
+   },
+   {
+    "cid": 163,
+    "x": 327.45,
+    "y": 371.65,
+    "sub": 1
+   },
+   {
+    "cid": 165,
+    "x": 336.45,
+    "y": 378.65,
+    "sub": 1
+   }
+  ]
+ },
+ "107": {
+  "dollId": "107",
+  "swfBytes": 336059,
+  "rawBytes": 347939,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 60,
+  "spriteCount": 57,
+  "rootPlacements": 96,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 3,
+   "(isimsiz)": 3,
+   "hanger": 41,
+   "item": 10,
+   "flapItem": 38
+  },
+  "itemCount": 10,
+  "hangerCount": 41,
+  "flapCount": 38,
+  "baseDollSpriteId": 17,
+  "baseDollParts": 6,
+  "basePos": {
+   "x": 357.4,
+   "y": 12.0
+  },
+  "partNames": [
+   "MC",
+   "MC4",
+   "hou3"
+  ],
+  "partNameCount": 3,
+  "items": [
+   {
+    "cid": 20,
+    "x": -1.45,
+    "y": 24.15,
+    "sub": 1
+   },
+   {
+    "cid": 23,
+    "x": 2.95,
+    "y": 348.2,
+    "sub": 1
+   },
+   {
+    "cid": 26,
+    "x": 21.3,
+    "y": 356.4,
+    "sub": 1
+   },
+   {
+    "cid": 104,
+    "x": 207.3,
+    "y": 341.25,
+    "sub": 1
+   },
+   {
+    "cid": 106,
+    "x": 208.75,
+    "y": 354.55,
+    "sub": 1
+   },
+   {
+    "cid": 108,
+    "x": 204.35,
+    "y": 362.65,
+    "sub": 1
+   },
+   {
+    "cid": 142,
+    "x": 182.6,
+    "y": 152.0,
+    "sub": 1
+   },
+   {
+    "cid": 145,
+    "x": 204.25,
+    "y": 148.4,
+    "sub": 1
+   },
+   {
+    "cid": 147,
+    "x": 195.05,
+    "y": 145.9,
+    "sub": 1
+   },
+   {
+    "cid": 149,
+    "x": 209.5,
+    "y": 137.8,
+    "sub": 1
+   }
+  ]
+ },
+ "135": {
+  "dollId": "135",
+  "swfBytes": 94697,
+  "rawBytes": 109634,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 53,
+  "spriteCount": 51,
+  "rootPlacements": 90,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 1,
+   "(isimsiz)": 3,
+   "hanger": 38,
+   "item": 12,
+   "flapItem": 35
+  },
+  "itemCount": 12,
+  "hangerCount": 38,
+  "flapCount": 35,
+  "baseDollSpriteId": 11,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 56.7,
+   "y": 7.85
+  },
+  "partNames": [],
+  "partNameCount": 0,
+  "items": [
+   {
+    "cid": 14,
+    "x": 454.8,
+    "y": 280.6,
+    "sub": 1
+   },
+   {
+    "cid": 17,
+    "x": 439.55,
+    "y": 280.4,
+    "sub": 1
+   },
+   {
+    "cid": 19,
+    "x": 433.75,
+    "y": 345.55,
+    "sub": 1
+   },
+   {
+    "cid": 21,
+    "x": 418.45,
+    "y": 346.05,
+    "sub": 1
+   },
+   {
+    "cid": 23,
+    "x": 288.55,
+    "y": 174.15,
+    "sub": 1
+   },
+   {
+    "cid": 122,
+    "x": 300.6,
+    "y": 151.2,
+    "sub": 1
+   },
+   {
+    "cid": 125,
+    "x": 271.2,
+    "y": 150.2,
+    "sub": 1
+   },
+   {
+    "cid": 127,
+    "x": 268.05,
+    "y": 151.45,
+    "sub": 1
+   },
+   {
+    "cid": 129,
+    "x": 266.6,
+    "y": 152.0,
+    "sub": 1
+   },
+   {
+    "cid": 132,
+    "x": 349.85,
+    "y": 361.3,
+    "sub": 1
+   },
+   {
+    "cid": 135,
+    "x": 355.65,
+    "y": 371.7,
+    "sub": 1
+   },
+   {
+    "cid": 137,
+    "x": 354.7,
+    "y": 348.5,
+    "sub": 1
+   }
+  ]
+ },
+ "211": {
+  "dollId": "211",
+  "swfBytes": 293631,
+  "rawBytes": 336382,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 85,
+  "spriteCount": 46,
+  "rootPlacements": 77,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 4,
+   "(isimsiz)": 4,
+   "hanger": 32,
+   "item": 5,
+   "flapItem": 31
+  },
+  "itemCount": 5,
+  "hangerCount": 32,
+  "flapCount": 31,
+  "baseDollSpriteId": 10,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 354.4,
+   "y": 49.7
+  },
+  "partNames": [
+   "Mc123",
+   "Mc321",
+   "Mc456"
+  ],
+  "partNameCount": 3,
+  "items": [
+   {
+    "cid": 13,
+    "x": 18.05,
+    "y": 347.45,
+    "sub": 1
+   },
+   {
+    "cid": 17,
+    "x": 137.55,
+    "y": 348.85,
+    "sub": 2
+   },
+   {
+    "cid": 120,
+    "x": 134.15,
+    "y": 341.2,
+    "sub": 3
+   },
+   {
+    "cid": 134,
+    "x": 154.7,
+    "y": 217.7,
+    "sub": 1
+   },
+   {
+    "cid": 136,
+    "x": 139.15,
+    "y": 212.1,
+    "sub": 1
+   }
+  ]
+ },
+ "215": {
+  "dollId": "215",
+  "swfBytes": 221491,
+  "rawBytes": 238685,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 87,
+  "spriteCount": 59,
+  "rootPlacements": 96,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 4,
+   "hanger": 40,
+   "item": 14,
+   "flapItem": 35
+  },
+  "itemCount": 14,
+  "hangerCount": 40,
+  "flapCount": 35,
+  "baseDollSpriteId": 10,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 72.05,
+   "y": 44.65
+  },
+  "partNames": [
+   "Mc123",
+   "Mc321",
+   "Mc456"
+  ],
+  "partNameCount": 3,
+  "items": [
+   {
+    "cid": 14,
+    "x": 399.75,
+    "y": 295.9,
+    "sub": 1
+   },
+   {
+    "cid": 16,
+    "x": 376.0,
+    "y": 278.4,
+    "sub": 1
+   },
+   {
+    "cid": 18,
+    "x": 290.75,
+    "y": 352.5,
+    "sub": 1
+   },
+   {
+    "cid": 20,
+    "x": 315.45,
+    "y": 353.1,
+    "sub": 1
+   },
+   {
+    "cid": 22,
+    "x": 334.45,
+    "y": 350.45,
+    "sub": 1
+   },
+   {
+    "cid": 124,
+    "x": 325.5,
+    "y": 77.55,
+    "sub": 2
+   },
+   {
+    "cid": 126,
+    "x": 326.95,
+    "y": 68.3,
+    "sub": 1
+   },
+   {
+    "cid": 138,
+    "x": 346.15,
+    "y": 174.45,
+    "sub": 1
+   },
+   {
+    "cid": 140,
+    "x": 341.6,
+    "y": 179.65,
+    "sub": 2
+   },
+   {
+    "cid": 142,
+    "x": 358.0,
+    "y": 187.55,
+    "sub": 1
+   },
+   {
+    "cid": 156,
+    "x": 339.45,
+    "y": 129.4,
+    "sub": 1
+   },
+   {
+    "cid": 158,
+    "x": 319.8,
+    "y": 109.2,
+    "sub": 1
+   },
+   {
+    "cid": 160,
+    "x": 338.95,
+    "y": 180.7,
+    "sub": 1
+   },
+   {
+    "cid": 162,
+    "x": 311.0,
+    "y": 182.55,
+    "sub": 1
+   }
+  ]
+ },
+ "268": {
+  "dollId": "268",
+  "swfBytes": 119737,
+  "rawBytes": 130853,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 51,
+  "spriteCount": 21,
+  "rootPlacements": 110,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 1,
+   "(isimsiz)": 75,
+   "hanger": 16,
+   "flapItem": 13,
+   "item": 4
+  },
+  "itemCount": 4,
+  "hangerCount": 16,
+  "flapCount": 13,
+  "baseDollSpriteId": 14,
+  "baseDollParts": 4,
+  "basePos": {
+   "x": 98.75,
+   "y": 14.15
+  },
+  "partNames": [],
+  "partNameCount": 0,
+  "items": [
+   {
+    "cid": 79,
+    "x": 352.25,
+    "y": 80.7,
+    "sub": 4
+   },
+   {
+    "cid": 81,
+    "x": 309.45,
+    "y": 80.2,
+    "sub": 2
+   },
+   {
+    "cid": 83,
+    "x": 300.05,
+    "y": 88.65,
+    "sub": 1
+   },
+   {
+    "cid": 86,
+    "x": 314.85,
+    "y": 80.0,
+    "sub": 2
+   }
+  ]
+ },
+ "352": {
+  "dollId": "352",
+  "swfBytes": 150654,
+  "rawBytes": 163790,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 50,
+  "spriteCount": 41,
+  "rootPlacements": 67,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 4,
+   "hanger": 27,
+   "item": 7,
+   "flapItem": 26
+  },
+  "itemCount": 7,
+  "hangerCount": 27,
+  "flapCount": 26,
+  "baseDollSpriteId": 9,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 103.65,
+   "y": 8.4
+  },
+  "partNames": [
+   "Mc123",
+   "Mc2",
+   "Mc321"
+  ],
+  "partNameCount": 3,
+  "items": [
+   {
+    "cid": 12,
+    "x": 483.0,
+    "y": 309.25,
+    "sub": 1
+   },
+   {
+    "cid": 14,
+    "x": 412.55,
+    "y": 364.55,
+    "sub": 1
+   },
+   {
+    "cid": 16,
+    "x": 229.1,
+    "y": 343.15,
+    "sub": 1
+   },
+   {
+    "cid": 20,
+    "x": 250.25,
+    "y": 345.7,
+    "sub": 2
+   },
+   {
+    "cid": 76,
+    "x": 350.15,
+    "y": 165.9,
+    "sub": 1
+   },
+   {
+    "cid": 89,
+    "x": 332.9,
+    "y": 128.9,
+    "sub": 1
+   },
+   {
+    "cid": 91,
+    "x": 323.35,
+    "y": 131.05,
+    "sub": 1
+   }
+  ]
+ },
+ "454": {
+  "dollId": "454",
+  "swfBytes": 635591,
+  "rawBytes": 663444,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 42,
+  "spriteCount": 31,
+  "rootPlacements": 56,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 3,
+   "hanger": 24,
+   "item": 2,
+   "flapItem": 24
+  },
+  "itemCount": 2,
+  "hangerCount": 24,
+  "flapCount": 24,
+  "baseDollSpriteId": 11,
+  "baseDollParts": 3,
+  "basePos": {
+   "x": 77.65,
+   "y": 35.85
+  },
+  "partNames": [],
+  "partNameCount": 0,
+  "items": [
+   {
+    "cid": 14,
+    "x": 394.85,
+    "y": 354.6,
+    "sub": 1
+   },
+   {
+    "cid": 16,
+    "x": 372.45,
+    "y": 356.75,
+    "sub": 1
+   }
+  ]
+ },
+ "484": {
+  "dollId": "484",
+  "swfBytes": 313669,
+  "rawBytes": 360839,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 60,
+  "spriteCount": 54,
+  "rootPlacements": 86,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 4,
+   "hanger": 30,
+   "item": 24,
+   "flapItem": 25
+  },
+  "itemCount": 24,
+  "hangerCount": 30,
+  "flapCount": 25,
+  "baseDollSpriteId": 9,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 360.2,
+   "y": 47.95
+  },
+  "partNames": [],
+  "partNameCount": 0,
+  "items": [
+   {
+    "cid": 12,
+    "x": 8.0,
+    "y": 30.3,
+    "sub": 1
+   },
+   {
+    "cid": 14,
+    "x": 10.0,
+    "y": 38.45,
+    "sub": 1
+   },
+   {
+    "cid": 16,
+    "x": 49.3,
+    "y": 346.7,
+    "sub": 1
+   },
+   {
+    "cid": 18,
+    "x": 52.35,
+    "y": 296.9,
+    "sub": 1
+   },
+   {
+    "cid": 20,
+    "x": 0.25,
+    "y": 284.2,
+    "sub": 1
+   },
+   {
+    "cid": 22,
+    "x": 105.4,
+    "y": 338.8,
+    "sub": 1
+   },
+   {
+    "cid": 24,
+    "x": 109.85,
+    "y": 288.8,
+    "sub": 1
+   },
+   {
+    "cid": 26,
+    "x": 160.15,
+    "y": 337.9,
+    "sub": 1
+   },
+   {
+    "cid": 59,
+    "x": 147.55,
+    "y": 72.85,
+    "sub": 1
+   },
+   {
+    "cid": 76,
+    "x": 165.4,
+    "y": 318.9,
+    "sub": 1
+   },
+   {
+    "cid": 78,
+    "x": 168.85,
+    "y": 301.85,
+    "sub": 1
+   },
+   {
+    "cid": 80,
+    "x": 160.15,
+    "y": 278.9,
+    "sub": 1
+   },
+   {
+    "cid": 82,
+    "x": 166.6,
+    "y": 263.3,
+    "sub": 1
+   },
+   {
+    "cid": 94,
+    "x": 227.8,
+    "y": 322.7,
+    "sub": 2
+   },
+   {
+    "cid": 98,
+    "x": 223.6,
+    "y": 348.95,
+    "sub": 3
+   },
+   {
+    "cid": 100,
+    "x": 222.7,
+    "y": 337.65,
+    "sub": 1
+   },
+   {
+    "cid": 105,
+    "x": 87.55,
+    "y": 182.8,
+    "sub": 1
+   },
+   {
+    "cid": 106,
+    "x": 109.85,
+    "y": 181.75,
+    "sub": 1
+   },
+   {
+    "cid": 108,
+    "x": 187.5,
+    "y": 1.15,
+    "sub": 1
+   },
+   {
+    "cid": 110,
+    "x": 226.3,
+    "y": 293.5,
+    "sub": 1
+   },
+   {
+    "cid": 112,
+    "x": 172.15,
+    "y": 187.95,
+    "sub": 1
+   },
+   {
+    "cid": 114,
+    "x": 160.75,
+    "y": 186.55,
+    "sub": 1
+   },
+   {
+    "cid": 116,
+    "x": 146.9,
+    "y": 187.45,
+    "sub": 1
+   },
+   {
+    "cid": 118,
+    "x": 147.85,
+    "y": 168.95,
+    "sub": 1
+   }
+  ]
+ },
+ "497": {
+  "dollId": "497",
+  "swfBytes": 385200,
+  "rawBytes": 401183,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 50,
+  "spriteCount": 47,
+  "rootPlacements": 79,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 4,
+   "hanger": 30,
+   "item": 14,
+   "flapItem": 28
+  },
+  "itemCount": 14,
+  "hangerCount": 30,
+  "flapCount": 28,
+  "baseDollSpriteId": 9,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 368.75,
+   "y": 48.25
+  },
+  "partNames": [],
+  "partNameCount": 0,
+  "items": [
+   {
+    "cid": 12,
+    "x": 120.6,
+    "y": 352.5,
+    "sub": 1
+   },
+   {
+    "cid": 14,
+    "x": 102.45,
+    "y": 353.85,
+    "sub": 1
+   },
+   {
+    "cid": 16,
+    "x": 38.25,
+    "y": 351.8,
+    "sub": 1
+   },
+   {
+    "cid": 18,
+    "x": 22.75,
+    "y": 347.9,
+    "sub": 1
+   },
+   {
+    "cid": 20,
+    "x": 6.15,
+    "y": 259.0,
+    "sub": 1
+   },
+   {
+    "cid": 62,
+    "x": 193.2,
+    "y": 365.85,
+    "sub": 1
+   },
+   {
+    "cid": 64,
+    "x": 198.7,
+    "y": 344.2,
+    "sub": 1
+   },
+   {
+    "cid": 86,
+    "x": 174.15,
+    "y": 133.45,
+    "sub": 2
+   },
+   {
+    "cid": 87,
+    "x": 172.9,
+    "y": 147.8,
+    "sub": 2
+   },
+   {
+    "cid": 94,
+    "x": 106.55,
+    "y": 156.7,
+    "sub": 2
+   },
+   {
+    "cid": 95,
+    "x": 116.55,
+    "y": 157.05,
+    "sub": 2
+   },
+   {
+    "cid": 97,
+    "x": 151.15,
+    "y": 215.05,
+    "sub": 1
+   },
+   {
+    "cid": 100,
+    "x": 161.3,
+    "y": 208.9,
+    "sub": 1
+   },
+   {
+    "cid": 102,
+    "x": 204.95,
+    "y": 323.25,
+    "sub": 1
+   }
+  ]
+ },
+ "544": {
+  "dollId": "544",
+  "swfBytes": 133936,
+  "rawBytes": 142476,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 51,
+  "spriteCount": 43,
+  "rootPlacements": 75,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 4,
+   "hanger": 31,
+   "item": 8,
+   "flapItem": 29
+  },
+  "itemCount": 8,
+  "hangerCount": 31,
+  "flapCount": 29,
+  "baseDollSpriteId": 12,
+  "baseDollParts": 3,
+  "basePos": {
+   "x": 90.0,
+   "y": 51.15
+  },
+  "partNames": [
+   "Mc123"
+  ],
+  "partNameCount": 1,
+  "items": [
+   {
+    "cid": 15,
+    "x": 402.1,
+    "y": 344.75,
+    "sub": 1
+   },
+   {
+    "cid": 18,
+    "x": 421.4,
+    "y": 352.0,
+    "sub": 2
+   },
+   {
+    "cid": 20,
+    "x": 451.35,
+    "y": 355.35,
+    "sub": 1
+   },
+   {
+    "cid": 22,
+    "x": 467.7,
+    "y": 354.7,
+    "sub": 1
+   },
+   {
+    "cid": 24,
+    "x": 484.8,
+    "y": 354.55,
+    "sub": 1
+   },
+   {
+    "cid": 90,
+    "x": 356.05,
+    "y": 183.95,
+    "sub": 1
+   },
+   {
+    "cid": 94,
+    "x": 338.3,
+    "y": 188.1,
+    "sub": 1
+   },
+   {
+    "cid": 96,
+    "x": 318.55,
+    "y": 188.35,
+    "sub": 1
+   }
+  ]
+ },
+ "563": {
+  "dollId": "563",
+  "swfBytes": 158103,
+  "rawBytes": 187781,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 54,
+  "spriteCount": 41,
+  "rootPlacements": 72,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 5,
+   "hanger": 29,
+   "item": 8,
+   "flapItem": 27
+  },
+  "itemCount": 8,
+  "hangerCount": 29,
+  "flapCount": 27,
+  "baseDollSpriteId": 12,
+  "baseDollParts": 3,
+  "basePos": {
+   "x": 375.8,
+   "y": 53.6
+  },
+  "partNames": [
+   "Mc123"
+  ],
+  "partNameCount": 1,
+  "items": [
+   {
+    "cid": 16,
+    "x": 225.65,
+    "y": 338.35,
+    "sub": 1
+   },
+   {
+    "cid": 18,
+    "x": 207.15,
+    "y": 344.25,
+    "sub": 1
+   },
+   {
+    "cid": 20,
+    "x": 188.7,
+    "y": 341.7,
+    "sub": 1
+   },
+   {
+    "cid": 22,
+    "x": 170.05,
+    "y": 297.6,
+    "sub": 1
+   },
+   {
+    "cid": 88,
+    "x": 133.25,
+    "y": 220.7,
+    "sub": 1
+   },
+   {
+    "cid": 90,
+    "x": 126.6,
+    "y": 223.2,
+    "sub": 1
+   },
+   {
+    "cid": 99,
+    "x": 144.8,
+    "y": 210.6,
+    "sub": 1
+   },
+   {
+    "cid": 101,
+    "x": 163.95,
+    "y": 210.9,
+    "sub": 1
+   }
+  ]
+ },
+ "593": {
+  "dollId": "593",
+  "swfBytes": 219073,
+  "rawBytes": 433679,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1410,
+  "spriteCount": 73,
+  "rootPlacements": 66,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 22,
+   "(isimsiz)": 3,
+   "hanger": 20,
+   "item": 18
+  },
+  "itemCount": 18,
+  "hangerCount": 20,
+  "flapCount": 22,
+  "baseDollSpriteId": 70,
+  "baseDollParts": 62,
+  "basePos": {
+   "x": 376.4,
+   "y": 50.25
+  },
+  "partNames": [],
+  "partNameCount": 0,
+  "items": [
+   {
+    "cid": 136,
+    "x": 11.5,
+    "y": 313.3,
+    "sub": 1
+   },
+   {
+    "cid": 138,
+    "x": 2.4,
+    "y": 353.95,
+    "sub": 1
+   },
+   {
+    "cid": 140,
+    "x": 24.65,
+    "y": 355.5,
+    "sub": 1
+   },
+   {
+    "cid": 286,
+    "x": 107.05,
+    "y": 384.4,
+    "sub": 1
+   },
+   {
+    "cid": 288,
+    "x": 124.55,
+    "y": 385.6,
+    "sub": 1
+   },
+   {
+    "cid": 290,
+    "x": 143.05,
+    "y": 384.75,
+    "sub": 1
+   },
+   {
+    "cid": 292,
+    "x": 163.7,
+    "y": 385.3,
+    "sub": 1
+   },
+   {
+    "cid": 413,
+    "x": 217.6,
+    "y": 299.0,
+    "sub": 1
+   },
+   {
+    "cid": 415,
+    "x": 233.7,
+    "y": 297.95,
+    "sub": 1
+   },
+   {
+    "cid": 429,
+    "x": 225.6,
+    "y": 298.85,
+    "sub": 13
+   },
+   {
+    "cid": 464,
+    "x": 188.6,
+    "y": 76.25,
+    "sub": 1
+   },
+   {
+    "cid": 498,
+    "x": 252.45,
+    "y": 333.2,
+    "sub": 33
+   },
+   {
+    "cid": 1387,
+    "x": 412.5,
+    "y": 37.4,
+    "sub": 508
+   },
+   {
+    "cid": 1389,
+    "x": 416.4,
+    "y": 32.4,
+    "sub": 1
+   },
+   {
+    "cid": 1408,
+    "x": 187.45,
+    "y": 2.65,
+    "sub": 18
+   },
+   {
+    "cid": 1443,
+    "x": 405.35,
+    "y": 6.05,
+    "sub": 34
+   },
+   {
+    "cid": 1464,
+    "x": 236.4,
+    "y": 10.2,
+    "sub": 20
+   },
+   {
+    "cid": 1485,
+    "x": 237.0,
+    "y": 58.0,
+    "sub": 20
+   }
+  ]
+ },
+ "601": {
+  "dollId": "601",
+  "swfBytes": 180009,
+  "rawBytes": 252387,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 852,
+  "spriteCount": 48,
+  "rootPlacements": 65,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 4,
+   "hanger": 17,
+   "flapItem": 17,
+   "item": 24
+  },
+  "itemCount": 24,
+  "hangerCount": 17,
+  "flapCount": 17,
+  "baseDollSpriteId": 138,
+  "baseDollParts": 130,
+  "basePos": {
+   "x": 368.15,
+   "y": 23.55
+  },
+  "partNames": [
+   "glasogonlila_mc",
+   "necklacered_mc"
+  ],
+  "partNameCount": 2,
+  "items": [
+   {
+    "cid": 156,
+    "x": -12.35,
+    "y": 272.0,
+    "sub": 3
+   },
+   {
+    "cid": 186,
+    "x": -28.65,
+    "y": 269.4,
+    "sub": 30
+   },
+   {
+    "cid": 272,
+    "x": 108.8,
+    "y": 334.05,
+    "sub": 85
+   },
+   {
+    "cid": 297,
+    "x": 9.85,
+    "y": 294.6,
+    "sub": 24
+   },
+   {
+    "cid": 324,
+    "x": 129.45,
+    "y": 343.95,
+    "sub": 26
+   },
+   {
+    "cid": 337,
+    "x": 145.95,
+    "y": 342.95,
+    "sub": 27
+   },
+   {
+    "cid": 349,
+    "x": 159.4,
+    "y": 344.3,
+    "sub": 18
+   },
+   {
+    "cid": 355,
+    "x": 172.8,
+    "y": 344.5,
+    "sub": 16
+   },
+   {
+    "cid": 732,
+    "x": 150.2,
+    "y": 209.45,
+    "sub": 2
+   },
+   {
+    "cid": 734,
+    "x": 138.35,
+    "y": 295.1,
+    "sub": 2
+   },
+   {
+    "cid": 736,
+    "x": 135.95,
+    "y": 303.2,
+    "sub": 2
+   },
+   {
+    "cid": 783,
+    "x": 403.45,
+    "y": 20.1,
+    "sub": 46
+   },
+   {
+    "cid": 785,
+    "x": 207.85,
+    "y": 234.7,
+    "sub": 1
+   },
+   {
+    "cid": 795,
+    "x": 173.4,
+    "y": 216.25,
+    "sub": 9
+   },
+   {
+    "cid": 811,
+    "x": 136.5,
+    "y": 176.5,
+    "sub": 16
+   },
+   {
+    "cid": 813,
+    "x": 184.45,
+    "y": 275.95,
+    "sub": 1
+   },
+   {
+    "cid": 815,
+    "x": 163.2,
+    "y": 275.75,
+    "sub": 1
+   },
+   {
+    "cid": 817,
+    "x": 118.3,
+    "y": 268.3,
+    "sub": 1
+   },
+   {
+    "cid": 819,
+    "x": 116.35,
+    "y": 279.7,
+    "sub": 1
+   },
+   {
+    "cid": 839,
+    "x": 123.85,
+    "y": 255.9,
+    "sub": 19
+   },
+   {
+    "cid": 841,
+    "x": 112.95,
+    "y": 257.15,
+    "sub": 1
+   },
+   {
+    "cid": 843,
+    "x": 241.25,
+    "y": 289.75,
+    "sub": 1
+   },
+   {
+    "cid": 866,
+    "x": 171.85,
+    "y": 119.15,
+    "sub": 2
+   },
+   {
+    "cid": 885,
+    "x": 123.75,
+    "y": 120.2,
+    "sub": 19
+   }
+  ]
+ },
+ "660": {
+  "dollId": "660",
+  "swfBytes": 211011,
+  "rawBytes": 287598,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1089,
+  "spriteCount": 1144,
+  "rootPlacements": 53,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 3,
+   "hanger": 14,
+   "flapItem": 14,
+   "item": 19
+  },
+  "itemCount": 19,
+  "hangerCount": 14,
+  "flapCount": 14,
+  "baseDollSpriteId": 219,
+  "baseDollParts": 13,
+  "basePos": {
+   "x": 322.1,
+   "y": 57.0
+  },
+  "partNames": [
+   "New_Symbol_1",
+   "New_Symbol_2",
+   "band",
+   "bead",
+   "bow",
+   "broderi",
+   "f1",
+   "f2",
+   "flare",
+   "knapp",
+   "krok",
+   "pearl",
+   "rose",
+   "yellow"
+  ],
+  "partNameCount": 14,
+  "items": [
+   {
+    "cid": 291,
+    "x": 491.05,
+    "y": 325.65,
+    "sub": 1
+   },
+   {
+    "cid": 297,
+    "x": 434.9,
+    "y": 325.75,
+    "sub": 2
+   },
+   {
+    "cid": 303,
+    "x": 435.05,
+    "y": 361.35,
+    "sub": 3
+   },
+   {
+    "cid": 306,
+    "x": 492.95,
+    "y": 360.35,
+    "sub": 2
+   },
+   {
+    "cid": 1066,
+    "x": 36.45,
+    "y": 106.2,
+    "sub": 1
+   },
+   {
+    "cid": 1070,
+    "x": 71.35,
+    "y": 108.3,
+    "sub": 2
+   },
+   {
+    "cid": 1073,
+    "x": 11.5,
+    "y": 104.0,
+    "sub": 1
+   },
+   {
+    "cid": 1353,
+    "x": 166.8,
+    "y": 96.15,
+    "sub": 1
+   },
+   {
+    "cid": 1894,
+    "x": 473.55,
+    "y": 74.65,
+    "sub": 2
+   },
+   {
+    "cid": 1897,
+    "x": 468.35,
+    "y": 39.1,
+    "sub": 2
+   },
+   {
+    "cid": 1937,
+    "x": 482.05,
+    "y": 4.55,
+    "sub": 1
+   },
+   {
+    "cid": 1939,
+    "x": 483.9,
+    "y": 85.45,
+    "sub": 1
+   },
+   {
+    "cid": 1943,
+    "x": 482.0,
+    "y": 276.7,
+    "sub": 1
+   },
+   {
+    "cid": 1958,
+    "x": 465.2,
+    "y": 225.7,
+    "sub": 2
+   },
+   {
+    "cid": 2004,
+    "x": 470.8,
+    "y": 187.15,
+    "sub": 3
+   },
+   {
+    "cid": 2116,
+    "x": 137.85,
+    "y": 90.0,
+    "sub": 1
+   },
+   {
+    "cid": 2226,
+    "x": 104.4,
+    "y": 103.95,
+    "sub": 1
+   },
+   {
+    "cid": 2231,
+    "x": 482.8,
+    "y": 86.7,
+    "sub": 1
+   },
+   {
+    "cid": 2236,
+    "x": 491.85,
+    "y": 9.15,
+    "sub": 1
+   }
+  ]
+ },
+ "731": {
+  "dollId": "731",
+  "swfBytes": 397963,
+  "rawBytes": 485711,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1708,
+  "spriteCount": 2154,
+  "rootPlacements": 72,
+  "placementNames": {
+   "copy_mc": 1,
+   "(isimsiz)": 4,
+   "hanger": 25,
+   "item": 17,
+   "doll": 2,
+   "flapItem": 23
+  },
+  "itemCount": 17,
+  "hangerCount": 25,
+  "flapCount": 23,
+  "baseDollSpriteId": 802,
+  "baseDollParts": 17,
+  "basePos": {
+   "x": 366.7,
+   "y": 57.65
+  },
+  "partNames": [
+   "New_Symbol_2",
+   "New_Symbol_4",
+   "pearl"
+  ],
+  "partNameCount": 3,
+  "items": [
+   {
+    "cid": 614,
+    "x": -71.15,
+    "y": -26.05,
+    "sub": 6
+   },
+   {
+    "cid": 929,
+    "x": 201.5,
+    "y": 279.55,
+    "sub": 2
+   },
+   {
+    "cid": 949,
+    "x": 3.9,
+    "y": 345.45,
+    "sub": 3
+   },
+   {
+    "cid": 960,
+    "x": 6.7,
+    "y": 367.0,
+    "sub": 2
+   },
+   {
+    "cid": 995,
+    "x": 184.35,
+    "y": 276.2,
+    "sub": 2
+   },
+   {
+    "cid": 1291,
+    "x": 195.2,
+    "y": 200.85,
+    "sub": 67
+   },
+   {
+    "cid": 1500,
+    "x": 173.6,
+    "y": 202.3,
+    "sub": 65
+   },
+   {
+    "cid": 1550,
+    "x": 141.9,
+    "y": 201.0,
+    "sub": 5
+   },
+   {
+    "cid": 3413,
+    "x": 268.65,
+    "y": 354.45,
+    "sub": 2
+   },
+   {
+    "cid": 3527,
+    "x": 96.65,
+    "y": 186.85,
+    "sub": 1
+   },
+   {
+    "cid": 3550,
+    "x": 154.9,
+    "y": 170.2,
+    "sub": 2
+   },
+   {
+    "cid": 3562,
+    "x": 170.9,
+    "y": 173.15,
+    "sub": 3
+   },
+   {
+    "cid": 3657,
+    "x": 163.05,
+    "y": 172.2,
+    "sub": 10
+   },
+   {
+    "cid": 3682,
+    "x": 240.55,
+    "y": 193.4,
+    "sub": 4
+   },
+   {
+    "cid": 3826,
+    "x": 233.5,
+    "y": -54.1,
+    "sub": 1
+   },
+   {
+    "cid": 3848,
+    "x": 286.3,
+    "y": 16.4,
+    "sub": 1
+   },
+   {
+    "cid": 3864,
+    "x": 392.45,
+    "y": 3.6,
+    "sub": 3
+   }
+  ]
+ },
+ "734": {
+  "dollId": "734",
+  "swfBytes": 216892,
+  "rawBytes": 231043,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 57,
+  "spriteCount": 48,
+  "rootPlacements": 77,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 4,
+   "hanger": 28,
+   "item": 10,
+   "flapItem": 32
+  },
+  "itemCount": 10,
+  "hangerCount": 28,
+  "flapCount": 32,
+  "baseDollSpriteId": 11,
+  "baseDollParts": 3,
+  "basePos": {
+   "x": 366.6,
+   "y": 46.25
+  },
+  "partNames": [
+   "flapItem"
+  ],
+  "partNameCount": 1,
+  "items": [
+   {
+    "cid": 14,
+    "x": 362.55,
+    "y": 351.3,
+    "sub": 1
+   },
+   {
+    "cid": 16,
+    "x": 38.15,
+    "y": 343.55,
+    "sub": 1
+   },
+   {
+    "cid": 18,
+    "x": 55.95,
+    "y": 353.7,
+    "sub": 1
+   },
+   {
+    "cid": 21,
+    "x": 1.55,
+    "y": 295.55,
+    "sub": 1
+   },
+   {
+    "cid": 97,
+    "x": 163.85,
+    "y": 134.45,
+    "sub": 1
+   },
+   {
+    "cid": 99,
+    "x": 186.25,
+    "y": 136.95,
+    "sub": 1
+   },
+   {
+    "cid": 101,
+    "x": 168.5,
+    "y": 173.0,
+    "sub": 1
+   },
+   {
+    "cid": 104,
+    "x": 152.35,
+    "y": 185.35,
+    "sub": 2
+   },
+   {
+    "cid": 106,
+    "x": 167.7,
+    "y": 182.55,
+    "sub": 2
+   },
+   {
+    "cid": 108,
+    "x": 103.3,
+    "y": 144.9,
+    "sub": 1
+   }
+  ]
+ },
+ "737": {
+  "dollId": "737",
+  "swfBytes": 274974,
+  "rawBytes": 364497,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 575,
+  "spriteCount": 572,
+  "rootPlacements": 71,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 4,
+   "hanger": 26,
+   "flapItem": 26,
+   "item": 12
+  },
+  "itemCount": 12,
+  "hangerCount": 26,
+  "flapCount": 26,
+  "baseDollSpriteId": 17,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 379.85,
+   "y": 49.25
+  },
+  "partNames": [
+   "New_Symbol_10",
+   "New_Symbol_11",
+   "New_Symbol_12",
+   "New_Symbol_13",
+   "New_Symbol_14",
+   "New_Symbol_17",
+   "New_Symbol_5",
+   "New_Symbol_6",
+   "New_Symbol_7",
+   "New_Symbol_8",
+   "New_Symbol_9"
+  ],
+  "partNameCount": 11,
+  "items": [
+   {
+    "cid": 47,
+    "x": 242.25,
+    "y": 152.65,
+    "sub": 1
+   },
+   {
+    "cid": 49,
+    "x": 238.05,
+    "y": 223.5,
+    "sub": 1
+   },
+   {
+    "cid": 51,
+    "x": 226.5,
+    "y": 135.45,
+    "sub": 1
+   },
+   {
+    "cid": 53,
+    "x": 226.1,
+    "y": 197.6,
+    "sub": 1
+   },
+   {
+    "cid": 55,
+    "x": 270.5,
+    "y": 307.1,
+    "sub": 1
+   },
+   {
+    "cid": 102,
+    "x": 235.95,
+    "y": 279.45,
+    "sub": 2
+   },
+   {
+    "cid": 921,
+    "x": 243.5,
+    "y": 106.6,
+    "sub": 2
+   },
+   {
+    "cid": 925,
+    "x": 248.45,
+    "y": 66.1,
+    "sub": 1
+   },
+   {
+    "cid": 929,
+    "x": 245.4,
+    "y": 89.45,
+    "sub": 1
+   },
+   {
+    "cid": 939,
+    "x": 437.4,
+    "y": 65.95,
+    "sub": 1
+   },
+   {
+    "cid": 1147,
+    "x": 199.6,
+    "y": 199.15,
+    "sub": 1
+   },
+   {
+    "cid": 1149,
+    "x": 251.7,
+    "y": 16.8,
+    "sub": 1
+   }
+  ]
+ },
+ "776": {
+  "dollId": "776",
+  "swfBytes": 127002,
+  "rawBytes": 146833,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 223,
+  "spriteCount": 207,
+  "rootPlacements": 75,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 4,
+   "hanger": 28,
+   "flapItem": 28,
+   "item": 12
+  },
+  "itemCount": 12,
+  "hangerCount": 28,
+  "flapCount": 28,
+  "baseDollSpriteId": 10,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 396.8,
+   "y": 51.7
+  },
+  "partNames": [
+   "New_Symbol",
+   "New_Symbol_1",
+   "New_Symbol_2",
+   "New_Symbol_3",
+   "body",
+   "head"
+  ],
+  "partNameCount": 6,
+  "items": [
+   {
+    "cid": 16,
+    "x": -6.2,
+    "y": 352.1,
+    "sub": 1
+   },
+   {
+    "cid": 27,
+    "x": 275.35,
+    "y": 347.45,
+    "sub": 4
+   },
+   {
+    "cid": 33,
+    "x": 275.3,
+    "y": 299.6,
+    "sub": 3
+   },
+   {
+    "cid": 51,
+    "x": 24.95,
+    "y": 352.05,
+    "sub": 3
+   },
+   {
+    "cid": 98,
+    "x": 138.15,
+    "y": 287.1,
+    "sub": 2
+   },
+   {
+    "cid": 100,
+    "x": 168.35,
+    "y": 287.9,
+    "sub": 1
+   },
+   {
+    "cid": 400,
+    "x": 241.35,
+    "y": 234.6,
+    "sub": 2
+   },
+   {
+    "cid": 402,
+    "x": 246.2,
+    "y": 224.4,
+    "sub": 1
+   },
+   {
+    "cid": 404,
+    "x": 274.1,
+    "y": 220.5,
+    "sub": 1
+   },
+   {
+    "cid": 419,
+    "x": 236.95,
+    "y": 145.2,
+    "sub": 1
+   },
+   {
+    "cid": 421,
+    "x": 268.05,
+    "y": 144.15,
+    "sub": 1
+   },
+   {
+    "cid": 427,
+    "x": 168.0,
+    "y": 192.95,
+    "sub": 1
+   }
+  ]
+ },
+ "829": {
+  "dollId": "829",
+  "swfBytes": 181437,
+  "rawBytes": 209564,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 154,
+  "spriteCount": 141,
+  "rootPlacements": 76,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 25,
+   "(isimsiz)": 4,
+   "hanger": 28,
+   "item": 16
+  },
+  "itemCount": 16,
+  "hangerCount": 28,
+  "flapCount": 25,
+  "baseDollSpriteId": 10,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 341.85,
+   "y": 53.0
+  },
+  "partNames": [
+   "New_Symbol_2",
+   "body",
+   "head"
+  ],
+  "partNameCount": 3,
+  "items": [
+   {
+    "cid": 30,
+    "x": 41.1,
+    "y": 312.85,
+    "sub": 1
+   },
+   {
+    "cid": 77,
+    "x": 21.55,
+    "y": 292.05,
+    "sub": 2
+   },
+   {
+    "cid": 79,
+    "x": 145.7,
+    "y": 333.75,
+    "sub": 1
+   },
+   {
+    "cid": 81,
+    "x": 146.5,
+    "y": 307.2,
+    "sub": 1
+   },
+   {
+    "cid": 83,
+    "x": 146.1,
+    "y": 359.2,
+    "sub": 1
+   },
+   {
+    "cid": 85,
+    "x": 143.8,
+    "y": 280.55,
+    "sub": 1
+   },
+   {
+    "cid": 87,
+    "x": 2.5,
+    "y": 273.95,
+    "sub": 1
+   },
+   {
+    "cid": 188,
+    "x": 199.6,
+    "y": 131.95,
+    "sub": 1
+   },
+   {
+    "cid": 271,
+    "x": 80.95,
+    "y": 215.45,
+    "sub": 1
+   },
+   {
+    "cid": 275,
+    "x": 112.1,
+    "y": 214.15,
+    "sub": 1
+   },
+   {
+    "cid": 280,
+    "x": 146.05,
+    "y": 217.65,
+    "sub": 3
+   },
+   {
+    "cid": 283,
+    "x": 145.2,
+    "y": 222.05,
+    "sub": 2
+   },
+   {
+    "cid": 285,
+    "x": 178.35,
+    "y": 218.0,
+    "sub": 2
+   },
+   {
+    "cid": 288,
+    "x": 175.1,
+    "y": 219.7,
+    "sub": 2
+   },
+   {
+    "cid": 295,
+    "x": 196.3,
+    "y": 201.7,
+    "sub": 1
+   },
+   {
+    "cid": 297,
+    "x": 204.65,
+    "y": 203.2,
+    "sub": 1
+   }
+  ]
+ },
+ "871": {
+  "dollId": "871",
+  "swfBytes": 149788,
+  "rawBytes": 194229,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 335,
+  "spriteCount": 344,
+  "rootPlacements": 72,
+  "placementNames": {
+   "copy_mc": 1,
+   "item": 14,
+   "doll": 2,
+   "(isimsiz)": 4,
+   "hanger": 27,
+   "flapItem": 24
+  },
+  "itemCount": 14,
+  "hangerCount": 27,
+  "flapCount": 24,
+  "baseDollSpriteId": 42,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 80.0,
+   "y": 55.65
+  },
+  "partNames": [
+   "girlie_flower2"
+  ],
+  "partNameCount": 1,
+  "items": [
+   {
+    "cid": 9,
+    "x": 74.1,
+    "y": 194.6,
+    "sub": 1
+   },
+   {
+    "cid": 27,
+    "x": 72.05,
+    "y": -4.55,
+    "sub": 3
+   },
+   {
+    "cid": 34,
+    "x": 5.6,
+    "y": 339.7,
+    "sub": 2
+   },
+   {
+    "cid": 71,
+    "x": 405.75,
+    "y": 360.8,
+    "sub": 1
+   },
+   {
+    "cid": 73,
+    "x": 352.8,
+    "y": 330.3,
+    "sub": 1
+   },
+   {
+    "cid": 76,
+    "x": 304.25,
+    "y": 274.95,
+    "sub": 2
+   },
+   {
+    "cid": 78,
+    "x": 409.65,
+    "y": 339.75,
+    "sub": 1
+   },
+   {
+    "cid": 544,
+    "x": 386.15,
+    "y": 223.55,
+    "sub": 1
+   },
+   {
+    "cid": 614,
+    "x": 367.75,
+    "y": 216.2,
+    "sub": 18
+   },
+   {
+    "cid": 624,
+    "x": 338.25,
+    "y": 208.55,
+    "sub": 2
+   },
+   {
+    "cid": 625,
+    "x": 336.15,
+    "y": 199.0,
+    "sub": 1
+   },
+   {
+    "cid": 651,
+    "x": 26.2,
+    "y": 34.05,
+    "sub": 9
+   },
+   {
+    "cid": 653,
+    "x": 331.65,
+    "y": -0.75,
+    "sub": 1
+   },
+   {
+    "cid": 681,
+    "x": 171.45,
+    "y": 9.85,
+    "sub": 7
+   }
+  ]
+ },
+ "939": {
+  "dollId": "939",
+  "swfBytes": 171454,
+  "rawBytes": 232373,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1101,
+  "spriteCount": 1097,
+  "rootPlacements": 77,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 4,
+   "hanger": 22,
+   "flapItem": 22,
+   "item": 26
+  },
+  "itemCount": 26,
+  "hangerCount": 22,
+  "flapCount": 22,
+  "baseDollSpriteId": 31,
+  "baseDollParts": 2,
+  "basePos": {
+   "x": 310.25,
+   "y": 52.0
+  },
+  "partNames": [],
+  "partNameCount": 0,
+  "items": [
+   {
+    "cid": 129,
+    "x": 174.3,
+    "y": 210.5,
+    "sub": 2
+   },
+   {
+    "cid": 161,
+    "x": 148.25,
+    "y": 207.3,
+    "sub": 3
+   },
+   {
+    "cid": 235,
+    "x": 143.65,
+    "y": 324.45,
+    "sub": 1
+   },
+   {
+    "cid": 241,
+    "x": 165.25,
+    "y": 325.5,
+    "sub": 2
+   },
+   {
+    "cid": 284,
+    "x": 185.7,
+    "y": 323.6,
+    "sub": 1
+   },
+   {
+    "cid": 326,
+    "x": 3.05,
+    "y": 279.0,
+    "sub": 7
+   },
+   {
+    "cid": 385,
+    "x": -1.6,
+    "y": 317.65,
+    "sub": 4
+   },
+   {
+    "cid": 408,
+    "x": 51.35,
+    "y": 346.45,
+    "sub": 2
+   },
+   {
+    "cid": 427,
+    "x": 28.65,
+    "y": 346.6,
+    "sub": 2
+   },
+   {
+    "cid": 447,
+    "x": 4.25,
+    "y": 345.5,
+    "sub": 2
+   },
+   {
+    "cid": 489,
+    "x": 31.9,
+    "y": 278.35,
+    "sub": 6
+   },
+   {
+    "cid": 532,
+    "x": 38.9,
+    "y": 307.25,
+    "sub": 4
+   },
+   {
+    "cid": 1372,
+    "x": 157.4,
+    "y": 54.15,
+    "sub": 1
+   },
+   {
+    "cid": 1813,
+    "x": 140.75,
+    "y": 167.85,
+    "sub": 35
+   },
+   {
+    "cid": 1888,
+    "x": 175.65,
+    "y": 167.8,
+    "sub": 3
+   },
+   {
+    "cid": 1912,
+    "x": 61.6,
+    "y": 169.6,
+    "sub": 3
+   },
+   {
+    "cid": 1941,
+    "x": 18.5,
+    "y": 169.6,
+    "sub": 4
+   },
+   {
+    "cid": 1995,
+    "x": 237.8,
+    "y": 11.15,
+    "sub": 3
+   },
+   {
+    "cid": 2008,
+    "x": 463.95,
+    "y": 6.65,
+    "sub": 3
+   },
+   {
+    "cid": 2032,
+    "x": 464.0,
+    "y": 37.6,
+    "sub": 1
+   },
+   {
+    "cid": 2052,
+    "x": 465.1,
+    "y": 69.45,
+    "sub": 1
+   },
+   {
+    "cid": 2074,
+    "x": 467.0,
+    "y": 102.45,
+    "sub": 3
+   },
+   {
+    "cid": 2119,
+    "x": 463.4,
+    "y": 136.25,
+    "sub": 3
+   },
+   {
+    "cid": 2160,
+    "x": 465.65,
+    "y": 173.65,
+    "sub": 3
+   },
+   {
+    "cid": 2200,
+    "x": 446.7,
+    "y": 207.65,
+    "sub": 1
+   },
+   {
+    "cid": 2207,
+    "x": 107.8,
+    "y": 167.55,
+    "sub": 35
+   }
+  ]
+ },
+ "970": {
+  "dollId": "970",
+  "swfBytes": 82032,
+  "rawBytes": 119639,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 169,
+  "spriteCount": 183,
+  "rootPlacements": 61,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 4,
+   "hanger": 20,
+   "item": 14,
+   "flapItem": 20
+  },
+  "itemCount": 14,
+  "hangerCount": 20,
+  "flapCount": 20,
+  "baseDollSpriteId": 34,
+  "baseDollParts": 2,
+  "basePos": {
+   "x": 378.25,
+   "y": 54.2
+  },
+  "partNames": [
+   "New_Symbol_2"
+  ],
+  "partNameCount": 1,
+  "items": [
+   {
+    "cid": 37,
+    "x": 157.4,
+    "y": 358.45,
+    "sub": 1
+   },
+   {
+    "cid": 44,
+    "x": 192.95,
+    "y": 356.4,
+    "sub": 2
+   },
+   {
+    "cid": 46,
+    "x": 44.75,
+    "y": 357.9,
+    "sub": 1
+   },
+   {
+    "cid": 51,
+    "x": -0.2,
+    "y": 356.55,
+    "sub": 2
+   },
+   {
+    "cid": 57,
+    "x": 135.35,
+    "y": 35.15,
+    "sub": 1
+   },
+   {
+    "cid": 61,
+    "x": 135.35,
+    "y": 143.8,
+    "sub": 1
+   },
+   {
+    "cid": 65,
+    "x": 135.35,
+    "y": 90.2,
+    "sub": 1
+   },
+   {
+    "cid": 279,
+    "x": 161.15,
+    "y": 183.95,
+    "sub": 1
+   },
+   {
+    "cid": 302,
+    "x": 243.1,
+    "y": 132.45,
+    "sub": 2
+   },
+   {
+    "cid": 316,
+    "x": 248.5,
+    "y": 79.5,
+    "sub": 1
+   },
+   {
+    "cid": 333,
+    "x": 244.35,
+    "y": 105.6,
+    "sub": 1
+   },
+   {
+    "cid": 335,
+    "x": 248.95,
+    "y": 47.9,
+    "sub": 1
+   },
+   {
+    "cid": 337,
+    "x": 189.65,
+    "y": 4.5,
+    "sub": 1
+   },
+   {
+    "cid": 354,
+    "x": 435.1,
+    "y": 39.5,
+    "sub": 3
+   }
+  ]
+ },
+ "985": {
+  "dollId": "985",
+  "swfBytes": 198766,
+  "rawBytes": 292667,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1033,
+  "spriteCount": 2011,
+  "rootPlacements": 55,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 18,
+   "(isimsiz)": 3,
+   "hanger": 17,
+   "item": 14
+  },
+  "itemCount": 14,
+  "hangerCount": 17,
+  "flapCount": 18,
+  "baseDollSpriteId": 36,
+  "baseDollParts": 6,
+  "basePos": {
+   "x": 360.1,
+   "y": 53.4
+  },
+  "partNames": [
+   "New_Symbol_1",
+   "New_Symbol_30",
+   "New_Symbol_32",
+   "New_Symbol_37",
+   "New_Symbol_5",
+   "New_Symbol_7",
+   "New_Symbol_9"
+  ],
+  "partNameCount": 7,
+  "items": [
+   {
+    "cid": 45,
+    "x": 451.65,
+    "y": 183.1,
+    "sub": 1
+   },
+   {
+    "cid": 57,
+    "x": 103.8,
+    "y": 335.55,
+    "sub": 1
+   },
+   {
+    "cid": 67,
+    "x": 102.25,
+    "y": 342.7,
+    "sub": 1
+   },
+   {
+    "cid": 71,
+    "x": 2.6,
+    "y": 279.4,
+    "sub": 1
+   },
+   {
+    "cid": 78,
+    "x": 59.55,
+    "y": 362.0,
+    "sub": 2
+   },
+   {
+    "cid": 80,
+    "x": 10.75,
+    "y": 364.7,
+    "sub": 1
+   },
+   {
+    "cid": 82,
+    "x": 32.0,
+    "y": 357.6,
+    "sub": 1
+   },
+   {
+    "cid": 2957,
+    "x": 33.4,
+    "y": 160.35,
+    "sub": 1
+   },
+   {
+    "cid": 2969,
+    "x": 152.5,
+    "y": 160.1,
+    "sub": 4
+   },
+   {
+    "cid": 2971,
+    "x": 143.9,
+    "y": 339.2,
+    "sub": 1
+   },
+   {
+    "cid": 2973,
+    "x": 164.05,
+    "y": 338.9,
+    "sub": 1
+   },
+   {
+    "cid": 3042,
+    "x": 230.25,
+    "y": 64.8,
+    "sub": 1
+   },
+   {
+    "cid": 3044,
+    "x": 233.5,
+    "y": 130.65,
+    "sub": 1
+   },
+   {
+    "cid": 3046,
+    "x": 236.1,
+    "y": 9.55,
+    "sub": 1
+   }
+  ]
+ },
+ "1005": {
+  "dollId": "1005",
+  "swfBytes": 192000,
+  "rawBytes": 275796,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1234,
+  "spriteCount": 1260,
+  "rootPlacements": 77,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 4,
+   "hanger": 25,
+   "flapItem": 24,
+   "item": 21
+  },
+  "itemCount": 21,
+  "hangerCount": 25,
+  "flapCount": 24,
+  "baseDollSpriteId": 9,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 361.45,
+   "y": 46.1
+  },
+  "partNames": [],
+  "partNameCount": 0,
+  "items": [
+   {
+    "cid": 75,
+    "x": 143.45,
+    "y": 334.65,
+    "sub": 2
+   },
+   {
+    "cid": 80,
+    "x": 372.55,
+    "y": 347.2,
+    "sub": 4
+   },
+   {
+    "cid": 161,
+    "x": 2.2,
+    "y": 286.05,
+    "sub": 15
+   },
+   {
+    "cid": 214,
+    "x": 85.95,
+    "y": 351.75,
+    "sub": 9
+   },
+   {
+    "cid": 286,
+    "x": 31.1,
+    "y": 289.9,
+    "sub": 8
+   },
+   {
+    "cid": 316,
+    "x": 108.95,
+    "y": 351.85,
+    "sub": 9
+   },
+   {
+    "cid": 348,
+    "x": 64.55,
+    "y": 351.95,
+    "sub": 6
+   },
+   {
+    "cid": 384,
+    "x": 131.1,
+    "y": 353.5,
+    "sub": 9
+   },
+   {
+    "cid": 1604,
+    "x": 162.25,
+    "y": 18.2,
+    "sub": 3
+   },
+   {
+    "cid": 1916,
+    "x": 232.85,
+    "y": 340.0,
+    "sub": 7
+   },
+   {
+    "cid": 1918,
+    "x": 233.85,
+    "y": 280.1,
+    "sub": 5
+   },
+   {
+    "cid": 1923,
+    "x": 231.25,
+    "y": 302.8,
+    "sub": 5
+   },
+   {
+    "cid": 1967,
+    "x": 159.35,
+    "y": 27.3,
+    "sub": 6
+   },
+   {
+    "cid": 2009,
+    "x": 74.45,
+    "y": 225.05,
+    "sub": 1
+   },
+   {
+    "cid": 2056,
+    "x": 153.65,
+    "y": 199.1,
+    "sub": 10
+   },
+   {
+    "cid": 2260,
+    "x": 106.7,
+    "y": 183.05,
+    "sub": 2
+   },
+   {
+    "cid": 2377,
+    "x": 103.65,
+    "y": 190.1,
+    "sub": 4
+   },
+   {
+    "cid": 2388,
+    "x": 232.95,
+    "y": 362.0,
+    "sub": 6
+   },
+   {
+    "cid": 2445,
+    "x": 396.5,
+    "y": 86.6,
+    "sub": 13
+   },
+   {
+    "cid": 2456,
+    "x": 93.45,
+    "y": 169.15,
+    "sub": 8
+   },
+   {
+    "cid": 2496,
+    "x": 123.7,
+    "y": 190.15,
+    "sub": 11
+   }
+  ]
+ },
+ "1014": {
+  "dollId": "1014",
+  "swfBytes": 179631,
+  "rawBytes": 216147,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 385,
+  "spriteCount": 339,
+  "rootPlacements": 60,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 4,
+   "hanger": 19,
+   "item": 15,
+   "flapItem": 19
+  },
+  "itemCount": 15,
+  "hangerCount": 19,
+  "flapCount": 19,
+  "baseDollSpriteId": 35,
+  "baseDollParts": 6,
+  "basePos": {
+   "x": 340.65,
+   "y": 44.15
+  },
+  "partNames": [
+   "New_Symbol_1",
+   "New_Symbol_18",
+   "New_Symbol_33"
+  ],
+  "partNameCount": 3,
+  "items": [
+   {
+    "cid": 38,
+    "x": 84.55,
+    "y": 237.15,
+    "sub": 1
+   },
+   {
+    "cid": 40,
+    "x": 105.2,
+    "y": 233.2,
+    "sub": 1
+   },
+   {
+    "cid": 42,
+    "x": 80.9,
+    "y": 355.85,
+    "sub": 1
+   },
+   {
+    "cid": 142,
+    "x": 2.85,
+    "y": 306.35,
+    "sub": 7
+   },
+   {
+    "cid": 144,
+    "x": 102.55,
+    "y": 353.6,
+    "sub": 1
+   },
+   {
+    "cid": 228,
+    "x": 24.9,
+    "y": 348.3,
+    "sub": 12
+   },
+   {
+    "cid": 306,
+    "x": 45.25,
+    "y": 309.0,
+    "sub": 12
+   },
+   {
+    "cid": 653,
+    "x": 77.5,
+    "y": 185.45,
+    "sub": 3
+   },
+   {
+    "cid": 661,
+    "x": 115.55,
+    "y": 187.9,
+    "sub": 4
+   },
+   {
+    "cid": 673,
+    "x": 123.1,
+    "y": 186.2,
+    "sub": 1
+   },
+   {
+    "cid": 681,
+    "x": 231.1,
+    "y": -72.45,
+    "sub": 1
+   },
+   {
+    "cid": 689,
+    "x": 232.3,
+    "y": -70.9,
+    "sub": 1
+   },
+   {
+    "cid": 697,
+    "x": 230.6,
+    "y": -72.4,
+    "sub": 1
+   },
+   {
+    "cid": 713,
+    "x": 233.9,
+    "y": 66.15,
+    "sub": 1
+   },
+   {
+    "cid": 726,
+    "x": 234.3,
+    "y": 66.15,
+    "sub": 1
+   }
+  ]
+ },
+ "1036": {
+  "dollId": "1036",
+  "swfBytes": 172758,
+  "rawBytes": 207358,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 172,
+  "spriteCount": 101,
+  "rootPlacements": 77,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 4,
+   "hanger": 29,
+   "flapItem": 32,
+   "item": 9
+  },
+  "itemCount": 9,
+  "hangerCount": 29,
+  "flapCount": 32,
+  "baseDollSpriteId": 30,
+  "baseDollParts": 4,
+  "basePos": {
+   "x": 362.85,
+   "y": 54.65
+  },
+  "partNames": [],
+  "partNameCount": 0,
+  "items": [
+   {
+    "cid": 35,
+    "x": 195.25,
+    "y": 346.95,
+    "sub": 1
+   },
+   {
+    "cid": 37,
+    "x": 169.4,
+    "y": 347.4,
+    "sub": 1
+   },
+   {
+    "cid": 39,
+    "x": 142.2,
+    "y": 347.75,
+    "sub": 1
+   },
+   {
+    "cid": 41,
+    "x": 43.0,
+    "y": 346.95,
+    "sub": 1
+   },
+   {
+    "cid": 43,
+    "x": 19.25,
+    "y": 341.65,
+    "sub": 1
+   },
+   {
+    "cid": 45,
+    "x": -7.35,
+    "y": 297.85,
+    "sub": 1
+   },
+   {
+    "cid": 258,
+    "x": 276.35,
+    "y": 19.8,
+    "sub": 3
+   },
+   {
+    "cid": 260,
+    "x": 240.8,
+    "y": 34.3,
+    "sub": 1
+   },
+   {
+    "cid": 279,
+    "x": 197.95,
+    "y": 3.0,
+    "sub": 1
+   }
+  ]
+ },
+ "1039": {
+  "dollId": "1039",
+  "swfBytes": 185887,
+  "rawBytes": 220062,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 350,
+  "spriteCount": 302,
+  "rootPlacements": 64,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 19,
+   "(isimsiz)": 3,
+   "hanger": 19,
+   "item": 20
+  },
+  "itemCount": 20,
+  "hangerCount": 19,
+  "flapCount": 19,
+  "baseDollSpriteId": 15,
+  "baseDollParts": 3,
+  "basePos": {
+   "x": 361.1,
+   "y": 46.9
+  },
+  "partNames": [
+   "New_Symbol_19"
+  ],
+  "partNameCount": 1,
+  "items": [
+   {
+    "cid": 40,
+    "x": -1.55,
+    "y": 280.5,
+    "sub": 1
+   },
+   {
+    "cid": 42,
+    "x": 20.85,
+    "y": 344.6,
+    "sub": 1
+   },
+   {
+    "cid": 44,
+    "x": 44.6,
+    "y": 342.95,
+    "sub": 1
+   },
+   {
+    "cid": 46,
+    "x": 100.1,
+    "y": 297.15,
+    "sub": 1
+   },
+   {
+    "cid": 48,
+    "x": 123.35,
+    "y": 299.65,
+    "sub": 1
+   },
+   {
+    "cid": 64,
+    "x": 147.95,
+    "y": 299.45,
+    "sub": 3
+   },
+   {
+    "cid": 68,
+    "x": 144.55,
+    "y": 344.35,
+    "sub": 3
+   },
+   {
+    "cid": 405,
+    "x": 257.7,
+    "y": 271.15,
+    "sub": 2
+   },
+   {
+    "cid": 407,
+    "x": 256.4,
+    "y": 297.8,
+    "sub": 1
+   },
+   {
+    "cid": 428,
+    "x": 166.0,
+    "y": 153.55,
+    "sub": 2
+   },
+   {
+    "cid": 440,
+    "x": 169.85,
+    "y": 153.75,
+    "sub": 9
+   },
+   {
+    "cid": 454,
+    "x": 250.5,
+    "y": 203.15,
+    "sub": 2
+   },
+   {
+    "cid": 458,
+    "x": 252.1,
+    "y": 230.25,
+    "sub": 1
+   },
+   {
+    "cid": 460,
+    "x": 251.4,
+    "y": 249.35,
+    "sub": 1
+   },
+   {
+    "cid": 636,
+    "x": 195.75,
+    "y": 135.1,
+    "sub": 5
+   },
+   {
+    "cid": 640,
+    "x": 254.85,
+    "y": 328.05,
+    "sub": 1
+   },
+   {
+    "cid": 645,
+    "x": 195.65,
+    "y": 129.9,
+    "sub": 4
+   },
+   {
+    "cid": 647,
+    "x": 245.6,
+    "y": 45.3,
+    "sub": 1
+   },
+   {
+    "cid": 649,
+    "x": 245.7,
+    "y": 21.25,
+    "sub": 1
+   },
+   {
+    "cid": 670,
+    "x": 256.1,
+    "y": 77.95,
+    "sub": 1
+   }
+  ]
+ },
+ "1045": {
+  "dollId": "1045",
+  "swfBytes": 193407,
+  "rawBytes": 228828,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 628,
+  "spriteCount": 577,
+  "rootPlacements": 75,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 26,
+   "(isimsiz)": 4,
+   "hanger": 25,
+   "item": 17
+  },
+  "itemCount": 17,
+  "hangerCount": 25,
+  "flapCount": 26,
+  "baseDollSpriteId": 177,
+  "baseDollParts": 8,
+  "basePos": {
+   "x": 355.7,
+   "y": 54.15
+  },
+  "partNames": [
+   "band",
+   "bead",
+   "broderi",
+   "flare",
+   "pearl"
+  ],
+  "partNameCount": 5,
+  "items": [
+   {
+    "cid": 192,
+    "x": 37.5,
+    "y": 354.95,
+    "sub": 1
+   },
+   {
+    "cid": 285,
+    "x": -2.4,
+    "y": 346.85,
+    "sub": 12
+   },
+   {
+    "cid": 287,
+    "x": 147.6,
+    "y": 357.25,
+    "sub": 1
+   },
+   {
+    "cid": 289,
+    "x": 182.75,
+    "y": 354.95,
+    "sub": 1
+   },
+   {
+    "cid": 538,
+    "x": 219.1,
+    "y": 338.0,
+    "sub": 1
+   },
+   {
+    "cid": 543,
+    "x": 213.35,
+    "y": 320.45,
+    "sub": 2
+   },
+   {
+    "cid": 764,
+    "x": 12.1,
+    "y": 201.1,
+    "sub": 1
+   },
+   {
+    "cid": 867,
+    "x": 262.05,
+    "y": 94.55,
+    "sub": 4
+   },
+   {
+    "cid": 1042,
+    "x": 231.8,
+    "y": 237.95,
+    "sub": 2
+   },
+   {
+    "cid": 1140,
+    "x": 241.7,
+    "y": -76.4,
+    "sub": 3
+   },
+   {
+    "cid": 1196,
+    "x": 403.3,
+    "y": 14.65,
+    "sub": 3
+   },
+   {
+    "cid": 1198,
+    "x": 258.05,
+    "y": 3.2,
+    "sub": 1
+   },
+   {
+    "cid": 1200,
+    "x": 176.25,
+    "y": 194.1,
+    "sub": 1
+   },
+   {
+    "cid": 1202,
+    "x": 196.75,
+    "y": -4.25,
+    "sub": 1
+   },
+   {
+    "cid": 1204,
+    "x": 198.3,
+    "y": 193.7,
+    "sub": 1
+   },
+   {
+    "cid": 1206,
+    "x": 198.0,
+    "y": 57.95,
+    "sub": 1
+   },
+   {
+    "cid": 1207,
+    "x": 37.45,
+    "y": 194.05,
+    "sub": 1
+   }
+  ]
+ },
+ "1047": {
+  "dollId": "1047",
+  "swfBytes": 204922,
+  "rawBytes": 269157,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 902,
+  "spriteCount": 832,
+  "rootPlacements": 68,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 4,
+   "hanger": 22,
+   "flapItem": 25,
+   "item": 14
+  },
+  "itemCount": 14,
+  "hangerCount": 22,
+  "flapCount": 25,
+  "baseDollSpriteId": 231,
+  "baseDollParts": 3,
+  "basePos": {
+   "x": 375.55,
+   "y": 51.1
+  },
+  "partNames": [],
+  "partNameCount": 0,
+  "items": [
+   {
+    "cid": 329,
+    "x": 210.95,
+    "y": 351.05,
+    "sub": 1
+   },
+   {
+    "cid": 477,
+    "x": 24.9,
+    "y": 311.6,
+    "sub": 8
+   },
+   {
+    "cid": 479,
+    "x": 7.3,
+    "y": 308.55,
+    "sub": 1
+   },
+   {
+    "cid": 606,
+    "x": 185.0,
+    "y": 309.95,
+    "sub": 10
+   },
+   {
+    "cid": 929,
+    "x": 147.7,
+    "y": 235.2,
+    "sub": 1
+   },
+   {
+    "cid": 981,
+    "x": 170.0,
+    "y": 205.75,
+    "sub": 3
+   },
+   {
+    "cid": 1034,
+    "x": 154.35,
+    "y": 4.0,
+    "sub": 3
+   },
+   {
+    "cid": 1263,
+    "x": 190.3,
+    "y": 134.6,
+    "sub": 1
+   },
+   {
+    "cid": 1265,
+    "x": 208.5,
+    "y": 134.6,
+    "sub": 1
+   },
+   {
+    "cid": 1545,
+    "x": 203.25,
+    "y": 195.75,
+    "sub": 2
+   },
+   {
+    "cid": 1549,
+    "x": 284.35,
+    "y": 205.05,
+    "sub": 1
+   },
+   {
+    "cid": 1615,
+    "x": 160.2,
+    "y": 225.95,
+    "sub": 7
+   },
+   {
+    "cid": 1685,
+    "x": 244.85,
+    "y": 52.9,
+    "sub": 3
+   },
+   {
+    "cid": 1736,
+    "x": 222.8,
+    "y": 18.65,
+    "sub": 2
+   }
+  ]
+ },
+ "1084": {
+  "dollId": "1084",
+  "swfBytes": 147093,
+  "rawBytes": 206513,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1103,
+  "spriteCount": 1123,
+  "rootPlacements": 61,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 3,
+   "hanger": 15,
+   "item": 25,
+   "flapItem": 15
+  },
+  "itemCount": 25,
+  "hangerCount": 15,
+  "flapCount": 15,
+  "baseDollSpriteId": 9,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 363.45,
+   "y": 51.1
+  },
+  "partNames": [
+   "New_Symbol_20",
+   "New_Symbol_9",
+   "shine"
+  ],
+  "partNameCount": 3,
+  "items": [
+   {
+    "cid": 47,
+    "x": 161.15,
+    "y": 290.35,
+    "sub": 3
+   },
+   {
+    "cid": 72,
+    "x": 134.7,
+    "y": 265.6,
+    "sub": 4
+   },
+   {
+    "cid": 155,
+    "x": 1.85,
+    "y": 286.15,
+    "sub": 8
+   },
+   {
+    "cid": 249,
+    "x": 30.3,
+    "y": 332.15,
+    "sub": 5
+   },
+   {
+    "cid": 272,
+    "x": 132.0,
+    "y": 349.6,
+    "sub": 6
+   },
+   {
+    "cid": 307,
+    "x": 161.15,
+    "y": 355.35,
+    "sub": 3
+   },
+   {
+    "cid": 1028,
+    "x": 63.35,
+    "y": 324.2,
+    "sub": 2
+   },
+   {
+    "cid": 1039,
+    "x": 63.25,
+    "y": 315.2,
+    "sub": 5
+   },
+   {
+    "cid": 1069,
+    "x": 115.95,
+    "y": 275.6,
+    "sub": 2
+   },
+   {
+    "cid": 1207,
+    "x": 74.25,
+    "y": 240.3,
+    "sub": 3
+   },
+   {
+    "cid": 1384,
+    "x": 247.3,
+    "y": 116.2,
+    "sub": 10
+   },
+   {
+    "cid": 1417,
+    "x": 246.0,
+    "y": 89.1,
+    "sub": 8
+   },
+   {
+    "cid": 1529,
+    "x": 410.15,
+    "y": 7.2,
+    "sub": 1
+   },
+   {
+    "cid": 1559,
+    "x": 397.1,
+    "y": 9.3,
+    "sub": 1
+   },
+   {
+    "cid": 1585,
+    "x": 451.3,
+    "y": 5.6,
+    "sub": 1
+   },
+   {
+    "cid": 1680,
+    "x": 268.3,
+    "y": 266.8,
+    "sub": 4
+   },
+   {
+    "cid": 1746,
+    "x": 242.35,
+    "y": 6.15,
+    "sub": 3
+   },
+   {
+    "cid": 1833,
+    "x": 226.25,
+    "y": 18.65,
+    "sub": 6
+   },
+   {
+    "cid": 1980,
+    "x": 239.05,
+    "y": 12.35,
+    "sub": 4
+   },
+   {
+    "cid": 2033,
+    "x": 233.25,
+    "y": 155.15,
+    "sub": 6
+   },
+   {
+    "cid": 2063,
+    "x": 160.65,
+    "y": 66.6,
+    "sub": 3
+   },
+   {
+    "cid": 2070,
+    "x": 166.5,
+    "y": 1.15,
+    "sub": 1
+   },
+   {
+    "cid": 2142,
+    "x": 190.6,
+    "y": -4.15,
+    "sub": 3
+   },
+   {
+    "cid": 2185,
+    "x": 194.45,
+    "y": 72.05,
+    "sub": 3
+   },
+   {
+    "cid": 2228,
+    "x": 91.1,
+    "y": 169.15,
+    "sub": 12
+   }
+  ]
+ },
+ "1150": {
+  "dollId": "1150",
+  "swfBytes": 131591,
+  "rawBytes": 177108,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 835,
+  "spriteCount": 801,
+  "rootPlacements": 71,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 5,
+   "hanger": 25,
+   "flapItem": 27,
+   "item": 10,
+   "__id0_": 1
+  },
+  "itemCount": 10,
+  "hangerCount": 25,
+  "flapCount": 27,
+  "baseDollSpriteId": 171,
+  "baseDollParts": 5,
+  "basePos": {
+   "x": 403.1,
+   "y": 52.05
+  },
+  "partNames": [
+   "New_Symbol"
+  ],
+  "partNameCount": 1,
+  "items": [
+   {
+    "cid": 197,
+    "x": 30.45,
+    "y": 334.2,
+    "sub": 1
+   },
+   {
+    "cid": 235,
+    "x": 51.75,
+    "y": 326.75,
+    "sub": 3
+   },
+   {
+    "cid": 272,
+    "x": 49.7,
+    "y": 355.55,
+    "sub": 3
+   },
+   {
+    "cid": 467,
+    "x": -0.6,
+    "y": 245.45,
+    "sub": 5
+   },
+   {
+    "cid": 579,
+    "x": 139.5,
+    "y": 218.0,
+    "sub": 2
+   },
+   {
+    "cid": 622,
+    "x": 223.5,
+    "y": 182.35,
+    "sub": 6
+   },
+   {
+    "cid": 1200,
+    "x": 161.8,
+    "y": 93.25,
+    "sub": 1
+   },
+   {
+    "cid": 1317,
+    "x": 228.55,
+    "y": 250.9,
+    "sub": 1
+   },
+   {
+    "cid": 1318,
+    "x": 173.15,
+    "y": 222.75,
+    "sub": 2
+   },
+   {
+    "cid": 1635,
+    "x": 457.6,
+    "y": 45.35,
+    "sub": 3
+   }
+  ]
+ },
+ "1168": {
+  "dollId": "1168",
+  "swfBytes": 191124,
+  "rawBytes": 233898,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 531,
+  "spriteCount": 455,
+  "rootPlacements": 83,
+  "placementNames": {
+   "doll": 2,
+   "(isimsiz)": 4,
+   "flapItem": 37,
+   "hanger": 28,
+   "item": 12
+  },
+  "itemCount": 12,
+  "hangerCount": 28,
+  "flapCount": 37,
+  "baseDollSpriteId": 6,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 394.1,
+   "y": 55.2
+  },
+  "partNames": [
+   "Mc123",
+   "Mc321",
+   "blänk",
+   "pearl"
+  ],
+  "partNameCount": 4,
+  "items": [
+   {
+    "cid": 859,
+    "x": 265.6,
+    "y": 159.3,
+    "sub": 11
+   },
+   {
+    "cid": 869,
+    "x": 159.35,
+    "y": 218.0,
+    "sub": 3
+   },
+   {
+    "cid": 883,
+    "x": 451.55,
+    "y": 71.55,
+    "sub": 3
+   },
+   {
+    "cid": 899,
+    "x": 150.0,
+    "y": 218.0,
+    "sub": 7
+   },
+   {
+    "cid": 908,
+    "x": 254.15,
+    "y": 123.7,
+    "sub": 3
+   },
+   {
+    "cid": 913,
+    "x": 266.75,
+    "y": 116.1,
+    "sub": 2
+   },
+   {
+    "cid": 927,
+    "x": 267.7,
+    "y": 142.8,
+    "sub": 10
+   },
+   {
+    "cid": 953,
+    "x": 246.25,
+    "y": 276.6,
+    "sub": 5
+   },
+   {
+    "cid": 980,
+    "x": 227.6,
+    "y": 230.95,
+    "sub": 6
+   },
+   {
+    "cid": 982,
+    "x": 227.05,
+    "y": 194.05,
+    "sub": 1
+   },
+   {
+    "cid": 984,
+    "x": 239.2,
+    "y": 138.4,
+    "sub": 1
+   },
+   {
+    "cid": 986,
+    "x": 472.3,
+    "y": 47.25,
+    "sub": 1
+   }
+  ]
+ },
+ "1182": {
+  "dollId": "1182",
+  "swfBytes": 278198,
+  "rawBytes": 429908,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1539,
+  "spriteCount": 1627,
+  "rootPlacements": 123,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 4,
+   "(isimsiz)": 6,
+   "hanger": 39,
+   "item": 24,
+   "flapItem": 49
+  },
+  "itemCount": 24,
+  "hangerCount": 39,
+  "flapCount": 49,
+  "baseDollSpriteId": 201,
+  "baseDollParts": 7,
+  "basePos": {
+   "x": 422.25,
+   "y": 46.8
+  },
+  "partNames": [
+   "New_Symbol_20",
+   "New_Symbol_30",
+   "New_Symbol_40",
+   "New_Symbol_46"
+  ],
+  "partNameCount": 4,
+  "items": [
+   {
+    "cid": 354,
+    "x": 170.95,
+    "y": 248.55,
+    "sub": 3
+   },
+   {
+    "cid": 357,
+    "x": 203.25,
+    "y": 245.75,
+    "sub": 4
+   },
+   {
+    "cid": 393,
+    "x": 71.0,
+    "y": 277.2,
+    "sub": 2
+   },
+   {
+    "cid": 426,
+    "x": 92.05,
+    "y": 278.4,
+    "sub": 2
+   },
+   {
+    "cid": 428,
+    "x": 202.75,
+    "y": 272.15,
+    "sub": 1
+   },
+   {
+    "cid": 430,
+    "x": 171.3,
+    "y": 272.6,
+    "sub": 1
+   },
+   {
+    "cid": 1869,
+    "x": 271.8,
+    "y": 108.95,
+    "sub": 2
+   },
+   {
+    "cid": 1872,
+    "x": 288.25,
+    "y": 119.7,
+    "sub": 2
+   },
+   {
+    "cid": 2701,
+    "x": 278.4,
+    "y": 189.8,
+    "sub": 6
+   },
+   {
+    "cid": 2706,
+    "x": 266.5,
+    "y": 189.45,
+    "sub": 7
+   },
+   {
+    "cid": 2718,
+    "x": 271.6,
+    "y": 140.3,
+    "sub": 4
+   },
+   {
+    "cid": 2724,
+    "x": 268.6,
+    "y": 163.3,
+    "sub": 4
+   },
+   {
+    "cid": 2850,
+    "x": 408.95,
+    "y": 306.9,
+    "sub": 11
+   },
+   {
+    "cid": 2871,
+    "x": 428.95,
+    "y": 326.25,
+    "sub": 6
+   },
+   {
+    "cid": 2928,
+    "x": 360.45,
+    "y": 321.6,
+    "sub": 11
+   },
+   {
+    "cid": 2934,
+    "x": 385.95,
+    "y": 342.75,
+    "sub": 3
+   },
+   {
+    "cid": 2963,
+    "x": 218.95,
+    "y": 98.75,
+    "sub": 2
+   },
+   {
+    "cid": 2983,
+    "x": 226.0,
+    "y": 130.75,
+    "sub": 1
+   },
+   {
+    "cid": 2995,
+    "x": 277.05,
+    "y": 231.35,
+    "sub": 3
+   },
+   {
+    "cid": 3007,
+    "x": 244.95,
+    "y": 232.25,
+    "sub": 3
+   },
+   {
+    "cid": 3057,
+    "x": 226.6,
+    "y": 200.7,
+    "sub": 2
+   },
+   {
+    "cid": 3099,
+    "x": 226.65,
+    "y": 161.85,
+    "sub": 2
+   },
+   {
+    "cid": 3137,
+    "x": 125.75,
+    "y": 250.0,
+    "sub": 7
+   },
+   {
+    "cid": 3171,
+    "x": 81.15,
+    "y": 240.3,
+    "sub": 7
+   }
+  ]
+ },
+ "1216": {
+  "dollId": "1216",
+  "swfBytes": 152166,
+  "rawBytes": 156924,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 42,
+  "spriteCount": 35,
+  "rootPlacements": 57,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 27,
+   "(isimsiz)": 3,
+   "hanger": 21,
+   "item": 3
+  },
+  "itemCount": 3,
+  "hangerCount": 21,
+  "flapCount": 27,
+  "baseDollSpriteId": 9,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 73.9,
+   "y": 35.4
+  },
+  "partNames": [],
+  "partNameCount": 0,
+  "items": [
+   {
+    "cid": 72,
+    "x": 332.8,
+    "y": 155.8,
+    "sub": 1
+   },
+   {
+    "cid": 77,
+    "x": 341.0,
+    "y": 178.9,
+    "sub": 1
+   },
+   {
+    "cid": 79,
+    "x": 344.3,
+    "y": 208.1,
+    "sub": 1
+   }
+  ]
+ },
+ "1279": {
+  "dollId": "1279",
+  "swfBytes": 137223,
+  "rawBytes": 182434,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1172,
+  "spriteCount": 1155,
+  "rootPlacements": 58,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 3,
+   "flapItem": 17,
+   "hanger": 16,
+   "item": 19
+  },
+  "itemCount": 19,
+  "hangerCount": 16,
+  "flapCount": 17,
+  "baseDollSpriteId": 179,
+  "baseDollParts": 5,
+  "basePos": {
+   "x": 359.25,
+   "y": 54.45
+  },
+  "partNames": [],
+  "partNameCount": 0,
+  "items": [
+   {
+    "cid": 248,
+    "x": 122.6,
+    "y": 334.9,
+    "sub": 4
+   },
+   {
+    "cid": 286,
+    "x": 106.25,
+    "y": 336.95,
+    "sub": 4
+   },
+   {
+    "cid": 319,
+    "x": 89.95,
+    "y": 339.9,
+    "sub": 3
+   },
+   {
+    "cid": 352,
+    "x": 143.05,
+    "y": 351.0,
+    "sub": 4
+   },
+   {
+    "cid": 716,
+    "x": 171.0,
+    "y": 191.7,
+    "sub": 3
+   },
+   {
+    "cid": 739,
+    "x": 189.6,
+    "y": 153.85,
+    "sub": 3
+   },
+   {
+    "cid": 741,
+    "x": 150.55,
+    "y": 191.4,
+    "sub": 1
+   },
+   {
+    "cid": 1133,
+    "x": 399.5,
+    "y": 69.8,
+    "sub": 2
+   },
+   {
+    "cid": 1665,
+    "x": 35.0,
+    "y": 257.2,
+    "sub": 2
+   },
+   {
+    "cid": 1723,
+    "x": -0.5,
+    "y": 255.55,
+    "sub": 2
+   },
+   {
+    "cid": 1754,
+    "x": 144.1,
+    "y": 138.0,
+    "sub": 2
+   },
+   {
+    "cid": 1772,
+    "x": 149.4,
+    "y": 125.85,
+    "sub": 1
+   },
+   {
+    "cid": 1872,
+    "x": 250.4,
+    "y": 240.55,
+    "sub": 1
+   },
+   {
+    "cid": 1877,
+    "x": 41.4,
+    "y": 123.8,
+    "sub": 2
+   },
+   {
+    "cid": 2178,
+    "x": 46.9,
+    "y": 264.8,
+    "sub": 4
+   },
+   {
+    "cid": 2209,
+    "x": 221.35,
+    "y": 300.35,
+    "sub": 2
+   },
+   {
+    "cid": 2255,
+    "x": 90.2,
+    "y": 268.25,
+    "sub": 4
+   },
+   {
+    "cid": 2293,
+    "x": 1.85,
+    "y": 265.6,
+    "sub": 4
+   },
+   {
+    "cid": 2329,
+    "x": 384.95,
+    "y": 13.7,
+    "sub": 3
+   }
+  ]
+ },
+ "1286": {
+  "dollId": "1286",
+  "swfBytes": 132021,
+  "rawBytes": 193380,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 729,
+  "spriteCount": 1215,
+  "rootPlacements": 45,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 16,
+   "(isimsiz)": 3,
+   "hanger": 15,
+   "item": 8
+  },
+  "itemCount": 8,
+  "hangerCount": 15,
+  "flapCount": 16,
+  "baseDollSpriteId": 92,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 379.9,
+   "y": 44.15
+  },
+  "partNames": [
+   "New_Symbol_4",
+   "New_Symbol_87",
+   "New_Symbol_9",
+   "doll"
+  ],
+  "partNameCount": 4,
+  "items": [
+   {
+    "cid": 139,
+    "x": 19.7,
+    "y": 347.05,
+    "sub": 5
+   },
+   {
+    "cid": 156,
+    "x": 73.4,
+    "y": 349.65,
+    "sub": 2
+   },
+   {
+    "cid": 166,
+    "x": 46.35,
+    "y": 346.4,
+    "sub": 1
+   },
+   {
+    "cid": 223,
+    "x": 178.4,
+    "y": 355.4,
+    "sub": 1
+   },
+   {
+    "cid": 486,
+    "x": 140.85,
+    "y": 319.15,
+    "sub": 3
+   },
+   {
+    "cid": 786,
+    "x": 61.55,
+    "y": 254.55,
+    "sub": 4
+   },
+   {
+    "cid": 790,
+    "x": 90.4,
+    "y": 238.75,
+    "sub": 1
+   },
+   {
+    "cid": 827,
+    "x": 22.1,
+    "y": 240.1,
+    "sub": 6
+   }
+  ]
+ },
+ "1294": {
+  "dollId": "1294",
+  "swfBytes": 203160,
+  "rawBytes": 303043,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 473,
+  "spriteCount": 1108,
+  "rootPlacements": 66,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 5,
+   "item": 8,
+   "hanger": 24,
+   "flapItem": 26
+  },
+  "itemCount": 8,
+  "hangerCount": 24,
+  "flapCount": 26,
+  "baseDollSpriteId": 179,
+  "baseDollParts": 5,
+  "basePos": {
+   "x": 351.35,
+   "y": 48.65
+  },
+  "partNames": [
+   "New_Symbol_2",
+   "New_Symbol_3",
+   "New_Symbol_4"
+  ],
+  "partNameCount": 3,
+  "items": [
+   {
+    "cid": 185,
+    "x": 4.35,
+    "y": 213.75,
+    "sub": 0
+   },
+   {
+    "cid": 272,
+    "x": 3.65,
+    "y": 347.45,
+    "sub": 4
+   },
+   {
+    "cid": 318,
+    "x": 21.3,
+    "y": 347.5,
+    "sub": 3
+   },
+   {
+    "cid": 320,
+    "x": 36.95,
+    "y": 351.3,
+    "sub": 1
+   },
+   {
+    "cid": 322,
+    "x": 54.8,
+    "y": 350.65,
+    "sub": 1
+   },
+   {
+    "cid": 473,
+    "x": 139.55,
+    "y": 223.95,
+    "sub": 0
+   },
+   {
+    "cid": 1318,
+    "x": 138.2,
+    "y": 279.05,
+    "sub": 6
+   },
+   {
+    "cid": 1345,
+    "x": 210.3,
+    "y": 314.0,
+    "sub": 3
+   }
+  ]
+ },
+ "1303": {
+  "dollId": "1303",
+  "swfBytes": 192560,
+  "rawBytes": 264594,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1191,
+  "spriteCount": 1195,
+  "rootPlacements": 68,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 28,
+   "(isimsiz)": 4,
+   "hanger": 26,
+   "item": 7
+  },
+  "itemCount": 7,
+  "hangerCount": 26,
+  "flapCount": 28,
+  "baseDollSpriteId": 55,
+  "baseDollParts": 5,
+  "basePos": {
+   "x": 363.55,
+   "y": 52.3
+  },
+  "partNames": [
+   "vit_knapp",
+   "新符号_3",
+   "新符号_5",
+   "新符号_6"
+  ],
+  "partNameCount": 4,
+  "items": [
+   {
+    "cid": 144,
+    "x": -2.9,
+    "y": 310.55,
+    "sub": 2
+   },
+   {
+    "cid": 171,
+    "x": 15.1,
+    "y": 350.6,
+    "sub": 2
+   },
+   {
+    "cid": 226,
+    "x": 37.75,
+    "y": 358.1,
+    "sub": 8
+   },
+   {
+    "cid": 242,
+    "x": 54.85,
+    "y": 353.25,
+    "sub": 3
+   },
+   {
+    "cid": 749,
+    "x": 75.25,
+    "y": 354.2,
+    "sub": 3
+   },
+   {
+    "cid": 1098,
+    "x": 151.5,
+    "y": 27.95,
+    "sub": 2
+   },
+   {
+    "cid": 1741,
+    "x": 100.1,
+    "y": 361.4,
+    "sub": 2
+   }
+  ]
+ },
+ "1318": {
+  "dollId": "1318",
+  "swfBytes": 126375,
+  "rawBytes": 134932,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 41,
+  "spriteCount": 41,
+  "rootPlacements": 63,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 36,
+   "(isimsiz)": 3,
+   "hanger": 21
+  },
+  "itemCount": 0,
+  "hangerCount": 21,
+  "flapCount": 36,
+  "baseDollSpriteId": 9,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 363.5,
+   "y": 41.9
+  },
+  "partNames": [],
+  "partNameCount": 0,
+  "items": []
+ },
+ "1331": {
+  "dollId": "1331",
+  "swfBytes": 359602,
+  "rawBytes": 471543,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1914,
+  "spriteCount": 1906,
+  "rootPlacements": 121,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 4,
+   "item": 36,
+   "(isimsiz)": 4,
+   "hanger": 36,
+   "flapItem": 40
+  },
+  "itemCount": 36,
+  "hangerCount": 36,
+  "flapCount": 40,
+  "baseDollSpriteId": 144,
+  "baseDollParts": 5,
+  "basePos": {
+   "x": 432.05,
+   "y": 46.4
+  },
+  "partNames": [
+   "New_Symbol",
+   "New_Symbol_4",
+   "New_Symbol_9",
+   "blänk",
+   "新符号_44"
+  ],
+  "partNameCount": 5,
+  "items": [
+   {
+    "cid": 146,
+    "x": 448.2,
+    "y": 346.4,
+    "sub": 1
+   },
+   {
+    "cid": 183,
+    "x": 478.55,
+    "y": 68.8,
+    "sub": 1
+   },
+   {
+    "cid": 512,
+    "x": 3.6,
+    "y": 352.8,
+    "sub": 3
+   },
+   {
+    "cid": 563,
+    "x": 22.45,
+    "y": 353.65,
+    "sub": 11
+   },
+   {
+    "cid": 592,
+    "x": 325.45,
+    "y": 351.55,
+    "sub": 5
+   },
+   {
+    "cid": 594,
+    "x": 56.15,
+    "y": 359.75,
+    "sub": 1
+   },
+   {
+    "cid": 664,
+    "x": 73.85,
+    "y": 347.55,
+    "sub": 7
+   },
+   {
+    "cid": 1260,
+    "x": 223.9,
+    "y": 373.85,
+    "sub": 2
+   },
+   {
+    "cid": 2603,
+    "x": 128.85,
+    "y": 220.75,
+    "sub": 10
+   },
+   {
+    "cid": 2605,
+    "x": 202.25,
+    "y": 275.1,
+    "sub": 1
+   },
+   {
+    "cid": 2608,
+    "x": 161.85,
+    "y": 80.7,
+    "sub": 0
+   },
+   {
+    "cid": 2657,
+    "x": 492.25,
+    "y": 86.15,
+    "sub": 1
+   },
+   {
+    "cid": 2668,
+    "x": 259.45,
+    "y": 327.25,
+    "sub": 2
+   },
+   {
+    "cid": 2717,
+    "x": 367.85,
+    "y": 88.5,
+    "sub": 2
+   },
+   {
+    "cid": 2747,
+    "x": 167.15,
+    "y": 354.3,
+    "sub": 1
+   },
+   {
+    "cid": 2823,
+    "x": 342.35,
+    "y": 203.7,
+    "sub": 3
+   },
+   {
+    "cid": 2842,
+    "x": 216.8,
+    "y": 255.35,
+    "sub": 6
+   },
+   {
+    "cid": 2857,
+    "x": 213.95,
+    "y": 274.1,
+    "sub": 11
+   },
+   {
+    "cid": 2871,
+    "x": 254.2,
+    "y": 336.45,
+    "sub": 3
+   },
+   {
+    "cid": 3162,
+    "x": 379.15,
+    "y": 50.45,
+    "sub": 6
+   },
+   {
+    "cid": 3164,
+    "x": 254.1,
+    "y": 294.5,
+    "sub": 1
+   },
+   {
+    "cid": 3169,
+    "x": 255.55,
+    "y": 309.25,
+    "sub": 5
+   },
+   {
+    "cid": 3236,
+    "x": 148.9,
+    "y": 189.1,
+    "sub": 2
+   },
+   {
+    "cid": 3309,
+    "x": 130.65,
+    "y": 206.6,
+    "sub": 3
+   },
+   {
+    "cid": 3315,
+    "x": 157.1,
+    "y": 194.4,
+    "sub": 1
+   },
+   {
+    "cid": 3341,
+    "x": 127.8,
+    "y": 189.2,
+    "sub": 5
+   },
+   {
+    "cid": 3383,
+    "x": 82.9,
+    "y": 115.5,
+    "sub": 8
+   },
+   {
+    "cid": 3391,
+    "x": 268.95,
+    "y": 265.55,
+    "sub": 4
+   },
+   {
+    "cid": 3395,
+    "x": 251.6,
+    "y": 249.6,
+    "sub": 3
+   },
+   {
+    "cid": 3397,
+    "x": 247.95,
+    "y": 232.0,
+    "sub": 1
+   },
+   {
+    "cid": 3399,
+    "x": 164.85,
+    "y": 129.2,
+    "sub": 1
+   },
+   {
+    "cid": 3413,
+    "x": 382.85,
+    "y": 21.35,
+    "sub": 10
+   },
+   {
+    "cid": 3475,
+    "x": 209.4,
+    "y": 346.65,
+    "sub": 3
+   },
+   {
+    "cid": 3480,
+    "x": 215.85,
+    "y": 327.95,
+    "sub": 2
+   },
+   {
+    "cid": 3482,
+    "x": 210.15,
+    "y": 302.15,
+    "sub": 1
+   },
+   {
+    "cid": 3826,
+    "x": 233.2,
+    "y": 136.65,
+    "sub": 2
+   }
+  ]
+ },
+ "1357": {
+  "dollId": "1357",
+  "swfBytes": 187256,
+  "rawBytes": 245795,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1141,
+  "spriteCount": 1142,
+  "rootPlacements": 73,
+  "placementNames": {
+   "copy_mc": 1,
+   "item": 13,
+   "doll": 2,
+   "flapItem": 27,
+   "(isimsiz)": 4,
+   "hanger": 26
+  },
+  "itemCount": 13,
+  "hangerCount": 26,
+  "flapCount": 27,
+  "baseDollSpriteId": 322,
+  "baseDollParts": 13,
+  "basePos": {
+   "x": 370.0,
+   "y": 48.6
+  },
+  "partNames": [
+   "New_Symbol",
+   "New_Symbol_",
+   "New_Symbol_1",
+   "New_Symbol_13",
+   "New_Symbol_2",
+   "New_Symbol_22",
+   "New_Symbol_3",
+   "New_Symbol_4",
+   "New_Symbol_7",
+   "gräs",
+   "plupp"
+  ],
+  "partNameCount": 11,
+  "items": [
+   {
+    "cid": 13,
+    "x": -64.0,
+    "y": 287.65,
+    "sub": 1
+   },
+   {
+    "cid": 164,
+    "x": 271.25,
+    "y": 190.7,
+    "sub": 4
+   },
+   {
+    "cid": 452,
+    "x": 6.3,
+    "y": 348.45,
+    "sub": 10
+   },
+   {
+    "cid": 516,
+    "x": 80.35,
+    "y": 342.0,
+    "sub": 5
+   },
+   {
+    "cid": 592,
+    "x": 52.8,
+    "y": 356.8,
+    "sub": 5
+   },
+   {
+    "cid": 674,
+    "x": 31.1,
+    "y": 356.1,
+    "sub": 3
+   },
+   {
+    "cid": 714,
+    "x": 104.2,
+    "y": 340.6,
+    "sub": 5
+   },
+   {
+    "cid": 2027,
+    "x": 171.05,
+    "y": 218.8,
+    "sub": 6
+   },
+   {
+    "cid": 2075,
+    "x": 165.95,
+    "y": 221.85,
+    "sub": 9
+   },
+   {
+    "cid": 2077,
+    "x": 203.05,
+    "y": 133.65,
+    "sub": 1
+   },
+   {
+    "cid": 2088,
+    "x": 186.4,
+    "y": 135.6,
+    "sub": 2
+   },
+   {
+    "cid": 2096,
+    "x": 239.3,
+    "y": 156.3,
+    "sub": 1
+   },
+   {
+    "cid": 2287,
+    "x": 225.7,
+    "y": 110.75,
+    "sub": 6
+   }
+  ]
+ },
+ "1391": {
+  "dollId": "1391",
+  "swfBytes": 206963,
+  "rawBytes": 306223,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1038,
+  "spriteCount": 1147,
+  "rootPlacements": 70,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 29,
+   "(isimsiz)": 4,
+   "hanger": 28,
+   "item": 5,
+   "__id0_": 1
+  },
+  "itemCount": 5,
+  "hangerCount": 28,
+  "flapCount": 29,
+  "baseDollSpriteId": 9,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 407.4,
+   "y": 52.25
+  },
+  "partNames": [
+   "新符号_29",
+   "新符号_36",
+   "新符号_39",
+   "新符号_40",
+   "新符号_47",
+   "新符号_48",
+   "新符号_54",
+   "新符号_55"
+  ],
+  "partNameCount": 8,
+  "items": [
+   {
+    "cid": 29,
+    "x": 47.65,
+    "y": 327.1,
+    "sub": 3
+   },
+   {
+    "cid": 112,
+    "x": 10.5,
+    "y": 213.95,
+    "sub": 2
+   },
+   {
+    "cid": 264,
+    "x": 59.55,
+    "y": 349.25,
+    "sub": 41
+   },
+   {
+    "cid": 1891,
+    "x": 191.8,
+    "y": 341.5,
+    "sub": 2
+   },
+   {
+    "cid": 1926,
+    "x": 230.0,
+    "y": 340.6,
+    "sub": 2
+   }
+  ]
+ },
+ "1408": {
+  "dollId": "1408",
+  "swfBytes": 233945,
+  "rawBytes": 359264,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1024,
+  "spriteCount": 899,
+  "rootPlacements": 74,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 4,
+   "hanger": 29,
+   "flapItem": 30,
+   "item": 8
+  },
+  "itemCount": 8,
+  "hangerCount": 29,
+  "flapCount": 30,
+  "baseDollSpriteId": 9,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 371.8,
+   "y": 55.0
+  },
+  "partNames": [
+   "新符号_119",
+   "新符号_123",
+   "新符号_42",
+   "新符号_53",
+   "新符号_90"
+  ],
+  "partNameCount": 5,
+  "items": [
+   {
+    "cid": 93,
+    "x": 55.15,
+    "y": 339.9,
+    "sub": 2
+   },
+   {
+    "cid": 174,
+    "x": 12.35,
+    "y": 277.0,
+    "sub": 4
+   },
+   {
+    "cid": 234,
+    "x": 39.75,
+    "y": 291.45,
+    "sub": 7
+   },
+   {
+    "cid": 291,
+    "x": 8.0,
+    "y": 347.6,
+    "sub": 12
+   },
+   {
+    "cid": 363,
+    "x": 29.05,
+    "y": 344.15,
+    "sub": 8
+   },
+   {
+    "cid": 654,
+    "x": 479.8,
+    "y": 177.15,
+    "sub": 1
+   },
+   {
+    "cid": 1785,
+    "x": 191.4,
+    "y": 271.85,
+    "sub": 3
+   },
+   {
+    "cid": 1951,
+    "x": 230.95,
+    "y": 301.05,
+    "sub": 5
+   }
+  ]
+ },
+ "1412": {
+  "dollId": "1412",
+  "swfBytes": 115403,
+  "rawBytes": 129684,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 35,
+  "spriteCount": 32,
+  "rootPlacements": 54,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 1,
+   "flapItem": 27,
+   "(isimsiz)": 3,
+   "hanger": 21,
+   "item": 1
+  },
+  "itemCount": 1,
+  "hangerCount": 21,
+  "flapCount": 27,
+  "baseDollSpriteId": 11,
+  "baseDollParts": 3,
+  "basePos": {
+   "x": 364.2,
+   "y": 14.25
+  },
+  "partNames": [],
+  "partNameCount": 0,
+  "items": [
+   {
+    "cid": 69,
+    "x": 158.45,
+    "y": 156.5,
+    "sub": 1
+   }
+  ]
+ },
+ "1432": {
+  "dollId": "1432",
+  "swfBytes": 241858,
+  "rawBytes": 388429,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1429,
+  "spriteCount": 1401,
+  "rootPlacements": 74,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 28,
+   "(isimsiz)": 4,
+   "hanger": 27,
+   "item": 11,
+   "__id0_": 1
+  },
+  "itemCount": 11,
+  "hangerCount": 27,
+  "flapCount": 28,
+  "baseDollSpriteId": 183,
+  "baseDollParts": 13,
+  "basePos": {
+   "x": 393.45,
+   "y": 56.75
+  },
+  "partNames": [
+   "新符号_119",
+   "新符号_120",
+   "新符号_121",
+   "新符号_122",
+   "新符号_123",
+   "新符号_124",
+   "新符号_125",
+   "新符号_126",
+   "新符号_127",
+   "新符号_128",
+   "新符号_129",
+   "新符号_130",
+   "新符号_131",
+   "新符号_132",
+   "新符号_133",
+   "新符号_134",
+   "新符号_135",
+   "新符号_136",
+   "新符号_137",
+   "新符号_138",
+   "新符号_139",
+   "新符号_140",
+   "新符号_141",
+   "新符号_142",
+   "新符号_143",
+   "新符号_144",
+   "新符号_145",
+   "新符号_146",
+   "新符号_147",
+   "新符号_148",
+   "新符号_149",
+   "新符号_150",
+   "新符号_151",
+   "新符号_152",
+   "新符号_153",
+   "新符号_154",
+   "新符号_155",
+   "新符号_156",
+   "新符号_157",
+   "新符号_158",
+   "新符号_159",
+   "新符号_160",
+   "新符号_161",
+   "新符号_162",
+   "新符号_163",
+   "新符号_164",
+   "新符号_165",
+   "新符号_166",
+   "新符号_167",
+   "新符号_168",
+   "新符号_169",
+   "新符号_170",
+   "新符号_171",
+   "新符号_172",
+   "新符号_173",
+   "新符号_174",
+   "新符号_175",
+   "新符号_176",
+   "新符号_177",
+   "新符号_178",
+   "新符号_179",
+   "新符号_180",
+   "新符号_181",
+   "新符号_182",
+   "新符号_183",
+   "新符号_184",
+   "新符号_185",
+   "新符号_186",
+   "新符号_187",
+   "新符号_188",
+   "新符号_189",
+   "新符号_196",
+   "新符号_197",
+   "新符号_199",
+   "新符号_200",
+   "新符号_201",
+   "新符号_202",
+   "新符号_203",
+   "新符号_204",
+   "新符号_205",
+   "新符号_206",
+   "新符号_207",
+   "新符号_208",
+   "新符号_209",
+   "新符号_210",
+   "新符号_211",
+   "新符号_212",
+   "新符号_213",
+   "新符号_214",
+   "新符号_215",
+   "新符号_216",
+   "新符号_217",
+   "新符号_218",
+   "新符号_219",
+   "新符号_220",
+   "新符号_221",
+   "新符号_222",
+   "新符号_223",
+   "新符号_224",
+   "新符号_225",
+   "新符号_226",
+   "新符号_227",
+   "新符号_228",
+   "新符号_229",
+   "新符号_230",
+   "新符号_231",
+   "新符号_232",
+   "新符号_233",
+   "新符号_234",
+   "新符号_235",
+   "新符号_236",
+   "新符号_237",
+   "新符号_238",
+   "新符号_239",
+   "新符号_240",
+   "新符号_241",
+   "新符号_242",
+   "新符号_243",
+   "新符号_244",
+   "新符号_245",
+   "新符号_246",
+   "新符号_247",
+   "新符号_248",
+   "新符号_3",
+   "新符号_36",
+   "新符号_49",
+   "新符号_66"
+  ],
+  "partNameCount": 127,
+  "items": [
+   {
+    "cid": 233,
+    "x": 70.05,
+    "y": 345.35,
+    "sub": 3
+   },
+   {
+    "cid": 286,
+    "x": 51.4,
+    "y": 332.1,
+    "sub": 2
+   },
+   {
+    "cid": 315,
+    "x": 24.55,
+    "y": 333.85,
+    "sub": 6
+   },
+   {
+    "cid": 558,
+    "x": 501.25,
+    "y": 183.35,
+    "sub": 1
+   },
+   {
+    "cid": 2698,
+    "x": 162.5,
+    "y": 295.3,
+    "sub": 1
+   },
+   {
+    "cid": 2719,
+    "x": 148.35,
+    "y": 293.35,
+    "sub": 1
+   },
+   {
+    "cid": 2750,
+    "x": 241.05,
+    "y": 194.95,
+    "sub": 1
+   },
+   {
+    "cid": 2784,
+    "x": 244.8,
+    "y": 300.9,
+    "sub": 3
+   },
+   {
+    "cid": 2786,
+    "x": 245.0,
+    "y": 322.95,
+    "sub": 1
+   },
+   {
+    "cid": 2828,
+    "x": 236.85,
+    "y": 203.35,
+    "sub": 8
+   },
+   {
+    "cid": 2830,
+    "x": 417.05,
+    "y": 9.35,
+    "sub": 1
+   }
+  ]
+ },
+ "1443": {
+  "dollId": "1443",
+  "swfBytes": 139426,
+  "rawBytes": 149979,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 56,
+  "spriteCount": 48,
+  "rootPlacements": 78,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 39,
+   "(isimsiz)": 4,
+   "hanger": 28,
+   "item": 4
+  },
+  "itemCount": 4,
+  "hangerCount": 28,
+  "flapCount": 39,
+  "baseDollSpriteId": 9,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 399.2,
+   "y": 57.0
+  },
+  "partNames": [],
+  "partNameCount": 0,
+  "items": [
+   {
+    "cid": 99,
+    "x": 131.1,
+    "y": 221.85,
+    "sub": 2
+   },
+   {
+    "cid": 100,
+    "x": 136.2,
+    "y": 239.65,
+    "sub": 2
+   },
+   {
+    "cid": 104,
+    "x": 172.3,
+    "y": 238.5,
+    "sub": 1
+   },
+   {
+    "cid": 106,
+    "x": 178.55,
+    "y": 218.3,
+    "sub": 1
+   }
+  ]
+ },
+ "1450": {
+  "dollId": "1450",
+  "swfBytes": 183086,
+  "rawBytes": 214442,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 52,
+  "spriteCount": 45,
+  "rootPlacements": 75,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 36,
+   "(isimsiz)": 4,
+   "hanger": 28,
+   "item": 4
+  },
+  "itemCount": 4,
+  "hangerCount": 28,
+  "flapCount": 36,
+  "baseDollSpriteId": 9,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 368.1,
+   "y": 2.6
+  },
+  "partNames": [],
+  "partNameCount": 0,
+  "items": [
+   {
+    "cid": 90,
+    "x": 121.05,
+    "y": 218.85,
+    "sub": 1
+   },
+   {
+    "cid": 92,
+    "x": 153.2,
+    "y": 235.7,
+    "sub": 1
+   },
+   {
+    "cid": 94,
+    "x": 183.7,
+    "y": 254.2,
+    "sub": 1
+   },
+   {
+    "cid": 97,
+    "x": 172.95,
+    "y": 280.2,
+    "sub": 2
+   }
+  ]
+ },
+ "1459": {
+  "dollId": "1459",
+  "swfBytes": 203960,
+  "rawBytes": 297113,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 986,
+  "spriteCount": 948,
+  "rootPlacements": 62,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 22,
+   "(isimsiz)": 4,
+   "hanger": 21,
+   "item": 12
+  },
+  "itemCount": 12,
+  "hangerCount": 21,
+  "flapCount": 22,
+  "baseDollSpriteId": 70,
+  "baseDollParts": 4,
+  "basePos": {
+   "x": 375.35,
+   "y": 56.6
+  },
+  "partNames": [
+   "新符号_13",
+   "新符号_2",
+   "新符号_21",
+   "新符号_22",
+   "新符号_23",
+   "新符号_24",
+   "新符号_26",
+   "新符号_27",
+   "新符号_28",
+   "新符号_29",
+   "新符号_3"
+  ],
+  "partNameCount": 11,
+  "items": [
+   {
+    "cid": 137,
+    "x": 8.9,
+    "y": 317.3,
+    "sub": 5
+   },
+   {
+    "cid": 187,
+    "x": 76.45,
+    "y": 339.75,
+    "sub": 13
+   },
+   {
+    "cid": 300,
+    "x": 36.0,
+    "y": 281.2,
+    "sub": 8
+   },
+   {
+    "cid": 353,
+    "x": 57.7,
+    "y": 312.7,
+    "sub": 5
+   },
+   {
+    "cid": 405,
+    "x": 98.0,
+    "y": 346.05,
+    "sub": 8
+   },
+   {
+    "cid": 439,
+    "x": 121.9,
+    "y": 347.75,
+    "sub": 4
+   },
+   {
+    "cid": 469,
+    "x": 52.5,
+    "y": 354.7,
+    "sub": 6
+   },
+   {
+    "cid": 499,
+    "x": 31.1,
+    "y": 353.45,
+    "sub": 9
+   },
+   {
+    "cid": 584,
+    "x": 4.35,
+    "y": 336.9,
+    "sub": 15
+   },
+   {
+    "cid": 1932,
+    "x": 222.2,
+    "y": 361.95,
+    "sub": 3
+   },
+   {
+    "cid": 1946,
+    "x": 218.15,
+    "y": 337.65,
+    "sub": 3
+   },
+   {
+    "cid": 1948,
+    "x": 220.85,
+    "y": 352.15,
+    "sub": 1
+   }
+  ]
+ },
+ "1511": {
+  "dollId": "1511",
+  "swfBytes": 242911,
+  "rawBytes": 313933,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1009,
+  "spriteCount": 937,
+  "rootPlacements": 77,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 28,
+   "(isimsiz)": 4,
+   "hanger": 27,
+   "item": 15
+  },
+  "itemCount": 15,
+  "hangerCount": 27,
+  "flapCount": 28,
+  "baseDollSpriteId": 9,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 368.6,
+   "y": 50.65
+  },
+  "partNames": [
+   "新符号_11",
+   "新符号_13",
+   "新符号_26",
+   "新符号_34",
+   "新符号_6"
+  ],
+  "partNameCount": 5,
+  "items": [
+   {
+    "cid": 41,
+    "x": 8.05,
+    "y": 337.2,
+    "sub": 7
+   },
+   {
+    "cid": 66,
+    "x": 25.45,
+    "y": 340.95,
+    "sub": 6
+   },
+   {
+    "cid": 138,
+    "x": 42.1,
+    "y": 337.9,
+    "sub": 5
+   },
+   {
+    "cid": 171,
+    "x": 62.2,
+    "y": 345.35,
+    "sub": 8
+   },
+   {
+    "cid": 639,
+    "x": 268.5,
+    "y": 372.45,
+    "sub": 3
+   },
+   {
+    "cid": 1677,
+    "x": 155.6,
+    "y": 83.45,
+    "sub": 2
+   },
+   {
+    "cid": 1705,
+    "x": 137.4,
+    "y": 302.5,
+    "sub": 3
+   },
+   {
+    "cid": 1777,
+    "x": 145.4,
+    "y": 199.6,
+    "sub": 8
+   },
+   {
+    "cid": 1814,
+    "x": 230.25,
+    "y": 305.75,
+    "sub": 4
+   },
+   {
+    "cid": 1844,
+    "x": 260.6,
+    "y": 148.25,
+    "sub": 3
+   },
+   {
+    "cid": 1878,
+    "x": 259.05,
+    "y": 122.65,
+    "sub": 3
+   },
+   {
+    "cid": 1902,
+    "x": 261.2,
+    "y": 136.0,
+    "sub": 3
+   },
+   {
+    "cid": 1912,
+    "x": 253.15,
+    "y": 165.65,
+    "sub": 1
+   },
+   {
+    "cid": 1930,
+    "x": 249.45,
+    "y": 197.6,
+    "sub": 4
+   },
+   {
+    "cid": 1952,
+    "x": 254.0,
+    "y": 232.85,
+    "sub": 3
+   }
+  ]
+ },
+ "1545": {
+  "dollId": "1545",
+  "swfBytes": 243507,
+  "rawBytes": 370647,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1244,
+  "spriteCount": 1221,
+  "rootPlacements": 78,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 29,
+   "(isimsiz)": 4,
+   "hanger": 28,
+   "item": 13,
+   "__id0_": 1
+  },
+  "itemCount": 13,
+  "hangerCount": 28,
+  "flapCount": 29,
+  "baseDollSpriteId": 26,
+  "baseDollParts": 7,
+  "basePos": {
+   "x": 409.35,
+   "y": 54.4
+  },
+  "partNames": [
+   "glitter",
+   "新符号_17",
+   "新符号_18",
+   "新符号_22",
+   "新符号_28",
+   "新符号_31"
+  ],
+  "partNameCount": 6,
+  "items": [
+   {
+    "cid": 65,
+    "x": 33.85,
+    "y": 334.5,
+    "sub": 8
+   },
+   {
+    "cid": 132,
+    "x": 55.5,
+    "y": 263.25,
+    "sub": 20
+   },
+   {
+    "cid": 195,
+    "x": 78.0,
+    "y": 256.8,
+    "sub": 12
+   },
+   {
+    "cid": 264,
+    "x": 102.45,
+    "y": 237.4,
+    "sub": 12
+   },
+   {
+    "cid": 283,
+    "x": 155.95,
+    "y": 225.7,
+    "sub": 2
+   },
+   {
+    "cid": 285,
+    "x": 173.6,
+    "y": 285.8,
+    "sub": 1
+   },
+   {
+    "cid": 2313,
+    "x": 171.35,
+    "y": 217.4,
+    "sub": 3
+   },
+   {
+    "cid": 2322,
+    "x": 244.15,
+    "y": 341.25,
+    "sub": 2
+   },
+   {
+    "cid": 2340,
+    "x": 245.05,
+    "y": 339.9,
+    "sub": 0
+   },
+   {
+    "cid": 2355,
+    "x": 241.65,
+    "y": 323.8,
+    "sub": 2
+   },
+   {
+    "cid": 2408,
+    "x": 279.45,
+    "y": 268.65,
+    "sub": 2
+   },
+   {
+    "cid": 2457,
+    "x": 260.85,
+    "y": 225.95,
+    "sub": 1
+   },
+   {
+    "cid": 2465,
+    "x": 255.65,
+    "y": 187.75,
+    "sub": 1
+   }
+  ]
+ },
+ "1597": {
+  "dollId": "1597",
+  "swfBytes": 223642,
+  "rawBytes": 361557,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 827,
+  "spriteCount": 739,
+  "rootPlacements": 71,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 28,
+   "(isimsiz)": 4,
+   "hanger": 27,
+   "item": 8,
+   "__id0_": 1
+  },
+  "itemCount": 8,
+  "hangerCount": 27,
+  "flapCount": 28,
+  "baseDollSpriteId": 188,
+  "baseDollParts": 11,
+  "basePos": {
+   "x": 414.3,
+   "y": 54.15
+  },
+  "partNames": [
+   "新建符号_17",
+   "新建符号_18",
+   "新建符号_19",
+   "新建符号_20",
+   "新建符号_21",
+   "新建符号_22",
+   "新建符号_23",
+   "新建符号_24",
+   "新建符号_25",
+   "新建符号_26",
+   "新建符号_27",
+   "新建符号_29",
+   "新建符号_4"
+  ],
+  "partNameCount": 13,
+  "items": [
+   {
+    "cid": 229,
+    "x": 11.2,
+    "y": 283.8,
+    "sub": 1
+   },
+   {
+    "cid": 252,
+    "x": 30.85,
+    "y": 351.45,
+    "sub": 2
+   },
+   {
+    "cid": 263,
+    "x": 46.65,
+    "y": 338.35,
+    "sub": 4
+   },
+   {
+    "cid": 305,
+    "x": 61.65,
+    "y": 329.05,
+    "sub": 3
+   },
+   {
+    "cid": 344,
+    "x": 78.75,
+    "y": 337.45,
+    "sub": 6
+   },
+   {
+    "cid": 364,
+    "x": 95.45,
+    "y": 313.9,
+    "sub": 3
+   },
+   {
+    "cid": 1522,
+    "x": 208.35,
+    "y": 317.85,
+    "sub": 3
+   },
+   {
+    "cid": 1543,
+    "x": 210.2,
+    "y": 341.55,
+    "sub": 6
+   }
+  ]
+ },
+ "1606": {
+  "dollId": "1606",
+  "swfBytes": 209927,
+  "rawBytes": 272583,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 817,
+  "spriteCount": 810,
+  "rootPlacements": 79,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 29,
+   "(isimsiz)": 4,
+   "hanger": 28,
+   "item": 15
+  },
+  "itemCount": 15,
+  "hangerCount": 28,
+  "flapCount": 29,
+  "baseDollSpriteId": 22,
+  "baseDollParts": 5,
+  "basePos": {
+   "x": 390.35,
+   "y": 53.55
+  },
+  "partNames": [
+   "New_Symbol_17",
+   "New_Symbol_83",
+   "New_Symbol_85",
+   "New_Symbol_9",
+   "New_Symbol_97",
+   "link",
+   "pearl_1"
+  ],
+  "partNameCount": 7,
+  "items": [
+   {
+    "cid": 65,
+    "x": 6.35,
+    "y": 220.75,
+    "sub": 1
+   },
+   {
+    "cid": 192,
+    "x": 23.2,
+    "y": 345.65,
+    "sub": 5
+   },
+   {
+    "cid": 221,
+    "x": 41.6,
+    "y": 351.8,
+    "sub": 5
+   },
+   {
+    "cid": 223,
+    "x": 3.5,
+    "y": 352.35,
+    "sub": 1
+   },
+   {
+    "cid": 382,
+    "x": 59.55,
+    "y": 343.05,
+    "sub": 4
+   },
+   {
+    "cid": 388,
+    "x": 80.9,
+    "y": 357.25,
+    "sub": 1
+   },
+   {
+    "cid": 582,
+    "x": 410.75,
+    "y": 183.15,
+    "sub": 1
+   },
+   {
+    "cid": 586,
+    "x": 410.1,
+    "y": 190.1,
+    "sub": 2
+   },
+   {
+    "cid": 1526,
+    "x": 448.0,
+    "y": 66.45,
+    "sub": 2
+   },
+   {
+    "cid": 1530,
+    "x": 446.5,
+    "y": 67.05,
+    "sub": 1
+   },
+   {
+    "cid": 1564,
+    "x": 257.6,
+    "y": 271.95,
+    "sub": 10
+   },
+   {
+    "cid": 1570,
+    "x": 249.0,
+    "y": 349.65,
+    "sub": 1
+   },
+   {
+    "cid": 1581,
+    "x": 250.15,
+    "y": 340.3,
+    "sub": 4
+   },
+   {
+    "cid": 1612,
+    "x": 157.6,
+    "y": 200.9,
+    "sub": 5
+   },
+   {
+    "cid": 1627,
+    "x": 177.45,
+    "y": 199.7,
+    "sub": 7
+   }
+  ]
+ },
+ "1635": {
+  "dollId": "1635",
+  "swfBytes": 156077,
+  "rawBytes": 203911,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 363,
+  "spriteCount": 304,
+  "rootPlacements": 59,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 21,
+   "(isimsiz)": 4,
+   "hanger": 20,
+   "item": 11
+  },
+  "itemCount": 11,
+  "hangerCount": 20,
+  "flapCount": 21,
+  "baseDollSpriteId": 22,
+  "baseDollParts": 5,
+  "basePos": {
+   "x": 382.85,
+   "y": 56.6
+  },
+  "partNames": [
+   "New_Symbol_133",
+   "New_Symbol_23"
+  ],
+  "partNameCount": 2,
+  "items": [
+   {
+    "cid": 60,
+    "x": 14.8,
+    "y": 344.25,
+    "sub": 8
+   },
+   {
+    "cid": 62,
+    "x": 30.6,
+    "y": 329.25,
+    "sub": 1
+   },
+   {
+    "cid": 70,
+    "x": 45.05,
+    "y": 349.7,
+    "sub": 3
+   },
+   {
+    "cid": 72,
+    "x": 64.75,
+    "y": 349.65,
+    "sub": 1
+   },
+   {
+    "cid": 217,
+    "x": 404.3,
+    "y": 181.05,
+    "sub": 1
+   },
+   {
+    "cid": 588,
+    "x": 112.55,
+    "y": 309.6,
+    "sub": 1
+   },
+   {
+    "cid": 635,
+    "x": 166.4,
+    "y": 291.25,
+    "sub": 5
+   },
+   {
+    "cid": 639,
+    "x": 197.85,
+    "y": 362.05,
+    "sub": 1
+   },
+   {
+    "cid": 644,
+    "x": 172.65,
+    "y": 223.15,
+    "sub": 4
+   },
+   {
+    "cid": 649,
+    "x": 201.35,
+    "y": 330.1,
+    "sub": 4
+   },
+   {
+    "cid": 669,
+    "x": 229.15,
+    "y": 356.7,
+    "sub": 5
+   }
+  ]
+ },
+ "1642": {
+  "dollId": "1642",
+  "swfBytes": 269942,
+  "rawBytes": 361572,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1782,
+  "spriteCount": 1750,
+  "rootPlacements": 65,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 22,
+   "(isimsiz)": 5,
+   "hanger": 21,
+   "item": 14
+  },
+  "itemCount": 14,
+  "hangerCount": 21,
+  "flapCount": 22,
+  "baseDollSpriteId": 26,
+  "baseDollParts": 7,
+  "basePos": {
+   "x": 361.35,
+   "y": 53.65
+  },
+  "partNames": [
+   "arm",
+   "bling_rad_front",
+   "blå_bit",
+   "blå_skära",
+   "fjärilskropp",
+   "fjärilsvinge",
+   "flor_kryss",
+   "front_ros_mörk",
+   "front_ros_röd",
+   "färg_bringa",
+   "grå_beige_arm",
+   "grå_vit_brilliant",
+   "grön_dekor",
+   "kjol_puff",
+   "krino_under",
+   "krino_vågrät",
+   "krono_över",
+   "mönster_snirkel_e",
+   "pälspuff",
+   "rosa_bananform",
+   "rosa_dekor",
+   "rosa_rak",
+   "röd_tårform",
+   "sido_ros_mörk",
+   "sidoros_ros",
+   "star_3",
+   "teese_arm",
+   "undre_bling_rad",
+   "övre_bling_rad"
+  ],
+  "partNameCount": 29,
+  "items": [
+   {
+    "cid": 39,
+    "x": 8.75,
+    "y": 350.65,
+    "sub": 3
+   },
+   {
+    "cid": 59,
+    "x": 28.0,
+    "y": 348.9,
+    "sub": 5
+   },
+   {
+    "cid": 98,
+    "x": 84.9,
+    "y": 344.15,
+    "sub": 4
+   },
+   {
+    "cid": 104,
+    "x": 56.5,
+    "y": 352.95,
+    "sub": 1
+   },
+   {
+    "cid": 106,
+    "x": 110.25,
+    "y": 355.15,
+    "sub": 1
+   },
+   {
+    "cid": 199,
+    "x": 133.05,
+    "y": 355.05,
+    "sub": 7
+   },
+   {
+    "cid": 383,
+    "x": 185.55,
+    "y": 256.65,
+    "sub": 1
+   },
+   {
+    "cid": 3128,
+    "x": 168.3,
+    "y": 269.5,
+    "sub": 1
+   },
+   {
+    "cid": 3387,
+    "x": 188.05,
+    "y": 273.7,
+    "sub": 5
+   },
+   {
+    "cid": 3436,
+    "x": 240.45,
+    "y": 211.9,
+    "sub": 4
+   },
+   {
+    "cid": 3472,
+    "x": 147.95,
+    "y": 216.95,
+    "sub": 7
+   },
+   {
+    "cid": 3482,
+    "x": 249.85,
+    "y": 176.5,
+    "sub": 2
+   },
+   {
+    "cid": 3496,
+    "x": 243.35,
+    "y": 166.25,
+    "sub": 1
+   },
+   {
+    "cid": 3534,
+    "x": 232.55,
+    "y": 177.35,
+    "sub": 15
+   }
+  ]
+ },
+ "1695": {
+  "dollId": "1695",
+  "swfBytes": 267853,
+  "rawBytes": 416528,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1153,
+  "spriteCount": 1066,
+  "rootPlacements": 77,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 6,
+   "hanger": 28,
+   "flapItem": 29,
+   "item": 11
+  },
+  "itemCount": 11,
+  "hangerCount": 28,
+  "flapCount": 29,
+  "baseDollSpriteId": 26,
+  "baseDollParts": 7,
+  "basePos": {
+   "x": 383.5,
+   "y": 55.8
+  },
+  "partNames": [
+   "Ai_flash0_ai2_Illustrator_Symbols_New_Symbol_50",
+   "Btn_B_co3",
+   "New_Symbol_58",
+   "新建符号_103",
+   "新建符号_104",
+   "新建符号_112",
+   "新建符号_42",
+   "新建符号_85",
+   "新建符号_86",
+   "新建符号_87",
+   "新建符号_88",
+   "新建符号_89",
+   "新建符号_90",
+   "新建符号_91",
+   "新建符号_92",
+   "新建符号_93",
+   "新建符号_94",
+   "新建符号_97",
+   "新符号_29",
+   "新符号_56",
+   "新符号_57",
+   "新符号_77",
+   "新符号_78"
+  ],
+  "partNameCount": 23,
+  "items": [
+   {
+    "cid": 98,
+    "x": 29.15,
+    "y": 343.95,
+    "sub": 9
+   },
+   {
+    "cid": 118,
+    "x": 10.45,
+    "y": 345.15,
+    "sub": 3
+   },
+   {
+    "cid": 168,
+    "x": 50.05,
+    "y": 341.55,
+    "sub": 9
+   },
+   {
+    "cid": 194,
+    "x": 67.1,
+    "y": 342.6,
+    "sub": 4
+   },
+   {
+    "cid": 2050,
+    "x": 230.8,
+    "y": 363.15,
+    "sub": 3
+   },
+   {
+    "cid": 2070,
+    "x": 230.05,
+    "y": 352.5,
+    "sub": 3
+   },
+   {
+    "cid": 2105,
+    "x": 155.35,
+    "y": 29.75,
+    "sub": 4
+   },
+   {
+    "cid": 2121,
+    "x": 75.05,
+    "y": 281.6,
+    "sub": 1
+   },
+   {
+    "cid": 2173,
+    "x": 127.2,
+    "y": 267.4,
+    "sub": 5
+   },
+   {
+    "cid": 2206,
+    "x": 156.85,
+    "y": 290.65,
+    "sub": 1
+   },
+   {
+    "cid": 2219,
+    "x": 167.45,
+    "y": 209.7,
+    "sub": 5
+   }
+  ]
+ },
+ "2071": {
+  "dollId": "2071",
+  "swfBytes": 318609,
+  "rawBytes": 318609,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1558,
+  "spriteCount": 1572,
+  "rootPlacements": 61,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 25,
+   "item": 5,
+   "(isimsiz)": 4,
+   "hanger": 24
+  },
+  "itemCount": 5,
+  "hangerCount": 24,
+  "flapCount": 25,
+  "baseDollSpriteId": 27,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 363.35,
+   "y": 50.15
+  },
+  "partNames": [
+   "New_Symbol_4",
+   "New_Symbol_5",
+   "doll",
+   "flor_delsvart10",
+   "florbit_grå1",
+   "florbit_grå2",
+   "grå_hälla1",
+   "knapp",
+   "ljus_prick_slitning",
+   "mörkskuggcirkel",
+   "rosa_hälla",
+   "slitning1",
+   "svart_vit_slitning",
+   "svartaktig_hälla",
+   "svartflordel1",
+   "vitmönstersymbol1",
+   "vitmönstersymbol2",
+   "vitmönstersymbol3",
+   "överdel_rosa_volang",
+   "新建符号_107",
+   "新建符号_24",
+   "新建符号_25",
+   "新建符号_26",
+   "新建符号_43",
+   "新建符号_44",
+   "新建符号_51",
+   "新建符号_52",
+   "新建符号_53",
+   "新建符号_54",
+   "新建符号_64"
+  ],
+  "partNameCount": 30,
+  "items": [
+   {
+    "cid": 40,
+    "x": 250.65,
+    "y": 334.65,
+    "sub": 3
+   },
+   {
+    "cid": 45,
+    "x": 259.55,
+    "y": 215.0,
+    "sub": 2
+   },
+   {
+    "cid": 388,
+    "x": 258.7,
+    "y": 267.9,
+    "sub": 11
+   },
+   {
+    "cid": 3043,
+    "x": 306.15,
+    "y": 141.8,
+    "sub": 1
+   },
+   {
+    "cid": 3130,
+    "x": 262.05,
+    "y": 77.0,
+    "sub": 1
+   }
+  ]
+ },
+ "2112": {
+  "dollId": "2112",
+  "swfBytes": 444303,
+  "rawBytes": 444303,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1149,
+  "spriteCount": 3981,
+  "rootPlacements": 64,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 4,
+   "hanger": 24,
+   "flapItem": 25,
+   "item": 8
+  },
+  "itemCount": 8,
+  "hangerCount": 24,
+  "flapCount": 25,
+  "baseDollSpriteId": 26,
+  "baseDollParts": 7,
+  "basePos": {
+   "x": 345.35,
+   "y": 46.9
+  },
+  "partNames": [
+   "New_Symbol_100",
+   "New_Symbol_103",
+   "New_Symbol_139",
+   "New_Symbol_52",
+   "New_Symbol_53",
+   "New_Symbol_56",
+   "New_Symbol_57",
+   "New_Symbol_58",
+   "New_Symbol_59",
+   "New_Symbol_60",
+   "New_Symbol_61",
+   "New_Symbol_62",
+   "New_Symbol_63",
+   "New_Symbol_64",
+   "New_Symbol_65",
+   "New_Symbol_69",
+   "New_Symbol_70",
+   "New_Symbol_71",
+   "New_Symbol_72",
+   "New_Symbol_85",
+   "New_Symbol_98",
+   "New_Symbol_99"
+  ],
+  "partNameCount": 22,
+  "items": [
+   {
+    "cid": 141,
+    "x": 20.45,
+    "y": 349.6,
+    "sub": 10
+   },
+   {
+    "cid": 160,
+    "x": 53.25,
+    "y": 350.35,
+    "sub": 5
+   },
+   {
+    "cid": 208,
+    "x": 217.0,
+    "y": 334.75,
+    "sub": 9
+   },
+   {
+    "cid": 262,
+    "x": 177.05,
+    "y": 349.3,
+    "sub": 6
+   },
+   {
+    "cid": 5085,
+    "x": 261.75,
+    "y": 241.95,
+    "sub": 1
+   },
+   {
+    "cid": 5112,
+    "x": 269.65,
+    "y": 206.75,
+    "sub": 8
+   },
+   {
+    "cid": 5120,
+    "x": 247.35,
+    "y": 147.9,
+    "sub": 5
+   },
+   {
+    "cid": 5132,
+    "x": 309.9,
+    "y": 159.35,
+    "sub": 2
+   }
+  ]
+ },
+ "2124": {
+  "dollId": "2124",
+  "swfBytes": 305151,
+  "rawBytes": 305151,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1327,
+  "spriteCount": 1265,
+  "rootPlacements": 62,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 25,
+   "item": 6,
+   "(isimsiz)": 4,
+   "hanger": 24
+  },
+  "itemCount": 6,
+  "hangerCount": 24,
+  "flapCount": 25,
+  "baseDollSpriteId": 26,
+  "baseDollParts": 7,
+  "basePos": {
+   "x": 345.35,
+   "y": 51.9
+  },
+  "partNames": [
+   "New_Symbol_10",
+   "New_Symbol_11",
+   "New_Symbol_12",
+   "New_Symbol_13",
+   "New_Symbol_14",
+   "New_Symbol_15",
+   "New_Symbol_16",
+   "New_Symbol_17",
+   "New_Symbol_18",
+   "New_Symbol_19",
+   "New_Symbol_20",
+   "New_Symbol_23",
+   "New_Symbol_24",
+   "New_Symbol_25",
+   "New_Symbol_26",
+   "New_Symbol_27",
+   "New_Symbol_28",
+   "New_Symbol_29",
+   "New_Symbol_31",
+   "New_Symbol_4",
+   "New_Symbol_43",
+   "New_Symbol_44",
+   "New_Symbol_45",
+   "New_Symbol_46",
+   "New_Symbol_47",
+   "New_Symbol_5",
+   "New_Symbol_50",
+   "New_Symbol_53",
+   "New_Symbol_54",
+   "New_Symbol_55",
+   "New_Symbol_56",
+   "New_Symbol_6",
+   "New_Symbol_7",
+   "New_Symbol_8",
+   "New_Symbol_9",
+   "新建符号",
+   "新建符号_51"
+  ],
+  "partNameCount": 37,
+  "items": [
+   {
+    "cid": 166,
+    "x": 258.35,
+    "y": 222.1,
+    "sub": 13
+   },
+   {
+    "cid": 222,
+    "x": 254.65,
+    "y": 267.2,
+    "sub": 6
+   },
+   {
+    "cid": 264,
+    "x": 248.05,
+    "y": 324.55,
+    "sub": 8
+   },
+   {
+    "cid": 2344,
+    "x": 262.05,
+    "y": 90.55,
+    "sub": 1
+   },
+   {
+    "cid": 2370,
+    "x": 242.95,
+    "y": 149.05,
+    "sub": 1
+   },
+   {
+    "cid": 2590,
+    "x": 297.3,
+    "y": 104.6,
+    "sub": 1
+   }
+  ]
+ },
+ "2125": {
+  "dollId": "2125",
+  "swfBytes": 242624,
+  "rawBytes": 242624,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 490,
+  "spriteCount": 432,
+  "rootPlacements": 61,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 25,
+   "(isimsiz)": 4,
+   "hanger": 24,
+   "item": 5
+  },
+  "itemCount": 5,
+  "hangerCount": 24,
+  "flapCount": 25,
+  "baseDollSpriteId": 26,
+  "baseDollParts": 7,
+  "basePos": {
+   "x": 348.35,
+   "y": 53.9
+  },
+  "partNames": [
+   "New_Symbol",
+   "New_Symbol_100",
+   "New_Symbol_11",
+   "New_Symbol_18",
+   "New_Symbol_2",
+   "New_Symbol_3",
+   "New_Symbol_36",
+   "New_Symbol_37",
+   "New_Symbol_4",
+   "New_Symbol_40",
+   "New_Symbol_42",
+   "New_Symbol_43",
+   "New_Symbol_47",
+   "New_Symbol_5",
+   "New_Symbol_7",
+   "New_Symbol_8",
+   "New_Symbol_98",
+   "New_Symbol_99",
+   "flash0_ai_3_Illustrator_Symbols_New_Symbol_26",
+   "新建符号"
+  ],
+  "partNameCount": 20,
+  "items": [
+   {
+    "cid": 120,
+    "x": 238.15,
+    "y": 341.7,
+    "sub": 7
+   },
+   {
+    "cid": 162,
+    "x": 250.95,
+    "y": 284.05,
+    "sub": 8
+   },
+   {
+    "cid": 893,
+    "x": 286.55,
+    "y": 146.2,
+    "sub": 16
+   },
+   {
+    "cid": 897,
+    "x": 305.2,
+    "y": 48.6,
+    "sub": 1
+   },
+   {
+    "cid": 920,
+    "x": 249.3,
+    "y": 166.4,
+    "sub": 1
+   }
+  ]
+ },
+ "2127": {
+  "dollId": "2127",
+  "swfBytes": 344266,
+  "rawBytes": 344266,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1430,
+  "spriteCount": 1350,
+  "rootPlacements": 61,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 25,
+   "(isimsiz)": 4,
+   "hanger": 24,
+   "item": 5
+  },
+  "itemCount": 5,
+  "hangerCount": 24,
+  "flapCount": 25,
+  "baseDollSpriteId": 26,
+  "baseDollParts": 7,
+  "basePos": {
+   "x": 338.35,
+   "y": 54.9
+  },
+  "partNames": [
+   "New_Symbol_1",
+   "New_Symbol_15",
+   "New_Symbol_19",
+   "New_Symbol_42",
+   "New_Symbol_73",
+   "New_Symbol_77",
+   "New_Symbol_78",
+   "New_Symbol_79",
+   "axelnit",
+   "band_rosett_svart",
+   "beige_gradientskugga_v2",
+   "beigesidogradientskugga",
+   "beigespetsarm",
+   "blänk_v3",
+   "blå_gradientskugga",
+   "brun_mönsterdel_v1_",
+   "bälteshål",
+   "dragkedje_huvud",
+   "grön_symbol_v1",
+   "guldnit_sida_v1",
+   "guldnit_sida_v2",
+   "guldnit_sida_v3",
+   "guldrosett_del_v1",
+   "jeans_nit_guld",
+   "jeansblå_ficka_ljus_1",
+   "jeansblåhälla_ljus",
+   "kvagdel_spets",
+   "lila_mönsterdel_v1",
+   "lila_mönsterdel_v2",
+   "lila_volangdel3",
+   "lila_volangdel_1",
+   "lila_volangdel_2",
+   "ljus_gradient",
+   "ljusskinnjackav1",
+   "läderarm_svart",
+   "mörker_cirkel",
+   "mörkröd_gradientskugga",
+   "mörksilverhalva",
+   "nit2",
+   "nit_1",
+   "nit_svart",
+   "nitbälte_beiget",
+   "ny_nit_väska",
+   "rot_system_vit2_enklare2",
+   "rot_system_vit3_enklare2",
+   "rundpaljettspets",
+   "skinnjacka_halv",
+   "spetsblad2_v1",
+   "spetsblad3_v1",
+   "spetskrumelur",
+   "studded_shoulderpad",
+   "svart_blazer_arm_v1",
+   "svart_blazerdel_v1",
+   "svart_flygchiffon",
+   "svartrosettdel1",
+   "svartrosettdel2",
+   "svartrosettdelknut",
+   "新符号_24",
+   "新符号_28",
+   "新符号_29",
+   "新符号_30"
+  ],
+  "partNameCount": 61,
+  "items": [
+   {
+    "cid": 2483,
+    "x": 239.1,
+    "y": 148.65,
+    "sub": 3
+   },
+   {
+    "cid": 2519,
+    "x": 258.4,
+    "y": 243.25,
+    "sub": 9
+   },
+   {
+    "cid": 2569,
+    "x": 229.55,
+    "y": 321.45,
+    "sub": 9
+   },
+   {
+    "cid": 2758,
+    "x": 235.55,
+    "y": 43.45,
+    "sub": 4
+   },
+   {
+    "cid": 2782,
+    "x": 294.8,
+    "y": 86.05,
+    "sub": 3
+   }
+  ]
+ },
+ "2141": {
+  "dollId": "2141",
+  "swfBytes": 291831,
+  "rawBytes": 456065,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 2270,
+  "spriteCount": 2204,
+  "rootPlacements": 84,
+  "placementNames": {
+   "copy_mc": 1,
+   "(isimsiz)": 5,
+   "doll": 2,
+   "hanger": 29,
+   "flapItem": 29,
+   "item": 18
+  },
+  "itemCount": 18,
+  "hangerCount": 29,
+  "flapCount": 29,
+  "baseDollSpriteId": 416,
+  "baseDollParts": 8,
+  "basePos": {
+   "x": 378.75,
+   "y": 52.15
+  },
+  "partNames": [
+   "New_Symbol_109",
+   "New_Symbol_110",
+   "New_Symbol_116",
+   "New_Symbol_122",
+   "New_Symbol_167",
+   "New_Symbol_184",
+   "New_Symbol_185",
+   "New_Symbol_2",
+   "New_Symbol_284",
+   "New_Symbol_286",
+   "New_Symbol_287",
+   "New_Symbol_309",
+   "New_Symbol_317",
+   "New_Symbol_318",
+   "New_Symbol_409",
+   "New_Symbol_410",
+   "New_Symbol_411",
+   "New_Symbol_463",
+   "New_Symbol_6",
+   "New_Symbol_68",
+   "New_Symbol_92",
+   "New_Symbol_93",
+   "guld_rosa_paljett",
+   "guldpaljett_ljusare",
+   "guldpaljett_mellan",
+   "paljett_vit",
+   "sheer_purple_arm",
+   "silver_kula1",
+   "silverknapp_sida",
+   "新建符号_18"
+  ],
+  "partNameCount": 30,
+  "items": [
+   {
+    "cid": 815,
+    "x": 8.2,
+    "y": 338.3,
+    "sub": 6
+   },
+   {
+    "cid": 864,
+    "x": 47.55,
+    "y": 342.15,
+    "sub": 2
+   },
+   {
+    "cid": 901,
+    "x": 377.6,
+    "y": 348.95,
+    "sub": 8
+   },
+   {
+    "cid": 920,
+    "x": 250.85,
+    "y": 311.65,
+    "sub": 2
+   },
+   {
+    "cid": 948,
+    "x": 232.45,
+    "y": 308.85,
+    "sub": 3
+   },
+   {
+    "cid": 995,
+    "x": 190.15,
+    "y": 341.55,
+    "sub": 8
+   },
+   {
+    "cid": 1037,
+    "x": 151.8,
+    "y": 341.3,
+    "sub": 4
+   },
+   {
+    "cid": 3634,
+    "x": 182.0,
+    "y": 87.1,
+    "sub": 3
+   },
+   {
+    "cid": 3749,
+    "x": 168.35,
+    "y": 223.45,
+    "sub": 5
+   },
+   {
+    "cid": 3964,
+    "x": 159.85,
+    "y": 144.85,
+    "sub": 2
+   },
+   {
+    "cid": 3998,
+    "x": 76.7,
+    "y": 144.95,
+    "sub": 1
+   },
+   {
+    "cid": 4063,
+    "x": 221.75,
+    "y": 90.15,
+    "sub": 3
+   },
+   {
+    "cid": 4106,
+    "x": 73.75,
+    "y": 213.65,
+    "sub": 1
+   },
+   {
+    "cid": 4211,
+    "x": 255.45,
+    "y": 222.55,
+    "sub": 4
+   },
+   {
+    "cid": 4291,
+    "x": 177.55,
+    "y": 224.4,
+    "sub": 4
+   },
+   {
+    "cid": 4432,
+    "x": 432.0,
+    "y": 2.65,
+    "sub": 2
+   },
+   {
+    "cid": 4463,
+    "x": 170.55,
+    "y": 15.15,
+    "sub": 2
+   },
+   {
+    "cid": 4476,
+    "x": 431.2,
+    "y": 43.2,
+    "sub": 2
+   }
+  ]
+ },
+ "2142": {
+  "dollId": "2142",
+  "swfBytes": 376999,
+  "rawBytes": 376999,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 2008,
+  "spriteCount": 1944,
+  "rootPlacements": 62,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 25,
+   "(isimsiz)": 4,
+   "hanger": 24,
+   "item": 6
+  },
+  "itemCount": 6,
+  "hangerCount": 24,
+  "flapCount": 25,
+  "baseDollSpriteId": 26,
+  "baseDollParts": 7,
+  "basePos": {
+   "x": 348.35,
+   "y": 60.4
+  },
+  "partNames": [
+   "New_Symbol_1",
+   "New_Symbol_100",
+   "New_Symbol_11",
+   "New_Symbol_14",
+   "New_Symbol_15",
+   "New_Symbol_16",
+   "New_Symbol_17",
+   "New_Symbol_2",
+   "New_Symbol_21",
+   "New_Symbol_3",
+   "New_Symbol_32",
+   "New_Symbol_34",
+   "New_Symbol_4",
+   "New_Symbol_5",
+   "New_Symbol_55",
+   "New_Symbol_69",
+   "New_Symbol_7",
+   "New_Symbol_97"
+  ],
+  "partNameCount": 18,
+  "items": [
+   {
+    "cid": 3661,
+    "x": 249.9,
+    "y": 150.45,
+    "sub": 10
+   },
+   {
+    "cid": 3809,
+    "x": 448.1,
+    "y": 256.55,
+    "sub": 1
+   },
+   {
+    "cid": 3880,
+    "x": 256.65,
+    "y": 278.5,
+    "sub": 10
+   },
+   {
+    "cid": 3900,
+    "x": 246.0,
+    "y": 339.45,
+    "sub": 3
+   },
+   {
+    "cid": 3919,
+    "x": 250.65,
+    "y": 86.7,
+    "sub": 4
+   },
+   {
+    "cid": 3955,
+    "x": 261.15,
+    "y": 36.9,
+    "sub": 3
+   }
+  ]
+ },
+ "2150": {
+  "dollId": "2150",
+  "swfBytes": 209472,
+  "rawBytes": 399404,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1368,
+  "spriteCount": 1354,
+  "rootPlacements": 61,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 24,
+   "(isimsiz)": 4,
+   "hanger": 23,
+   "item": 7
+  },
+  "itemCount": 7,
+  "hangerCount": 23,
+  "flapCount": 24,
+  "baseDollSpriteId": 26,
+  "baseDollParts": 7,
+  "basePos": {
+   "x": 366.35,
+   "y": 60.9
+  },
+  "partNames": [
+   "New_Symbol_10",
+   "New_Symbol_11",
+   "New_Symbol_12",
+   "New_Symbol_13",
+   "New_Symbol_14",
+   "New_Symbol_15",
+   "New_Symbol_16",
+   "New_Symbol_17",
+   "New_Symbol_18",
+   "New_Symbol_21",
+   "New_Symbol_22",
+   "New_Symbol_23",
+   "New_Symbol_24",
+   "New_Symbol_25",
+   "New_Symbol_26",
+   "New_Symbol_27",
+   "New_Symbol_28",
+   "New_Symbol_29",
+   "New_Symbol_3",
+   "New_Symbol_30",
+   "New_Symbol_31",
+   "New_Symbol_32",
+   "New_Symbol_33",
+   "New_Symbol_34",
+   "New_Symbol_35",
+   "New_Symbol_37",
+   "New_Symbol_38",
+   "New_Symbol_4",
+   "New_Symbol_40",
+   "New_Symbol_41",
+   "New_Symbol_42",
+   "New_Symbol_43",
+   "New_Symbol_44",
+   "New_Symbol_48",
+   "New_Symbol_52",
+   "New_Symbol_53",
+   "New_Symbol_54",
+   "New_Symbol_55",
+   "New_Symbol_56",
+   "New_Symbol_62",
+   "New_Symbol_63",
+   "New_Symbol_8"
+  ],
+  "partNameCount": 42,
+  "items": [
+   {
+    "cid": 2497,
+    "x": 212.15,
+    "y": 330.15,
+    "sub": 5
+   },
+   {
+    "cid": 2535,
+    "x": 30.4,
+    "y": 347.55,
+    "sub": 3
+   },
+   {
+    "cid": 2537,
+    "x": 248.9,
+    "y": 273.7,
+    "sub": 1
+   },
+   {
+    "cid": 2568,
+    "x": 60.65,
+    "y": 352.1,
+    "sub": 8
+   },
+   {
+    "cid": 2589,
+    "x": 195.35,
+    "y": 4.4,
+    "sub": 4
+   },
+   {
+    "cid": 2661,
+    "x": 171.35,
+    "y": 204.1,
+    "sub": 7
+   },
+   {
+    "cid": 2724,
+    "x": 169.1,
+    "y": 136.45,
+    "sub": 6
+   }
+  ]
+ },
+ "2153": {
+  "dollId": "2153",
+  "swfBytes": 178817,
+  "rawBytes": 215128,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 687,
+  "spriteCount": 740,
+  "rootPlacements": 63,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 26,
+   "(isimsiz)": 4,
+   "hanger": 24,
+   "item": 6
+  },
+  "itemCount": 6,
+  "hangerCount": 24,
+  "flapCount": 26,
+  "baseDollSpriteId": 10,
+  "baseDollParts": 1,
+  "basePos": {
+   "x": 395.55,
+   "y": 56.15
+  },
+  "partNames": [
+   "doll",
+   "flapItem",
+   "新符号_5"
+  ],
+  "partNameCount": 3,
+  "items": [
+   {
+    "cid": 1266,
+    "x": 182.55,
+    "y": 200.95,
+    "sub": 1
+   },
+   {
+    "cid": 1291,
+    "x": 311.7,
+    "y": 275.95,
+    "sub": 5
+   },
+   {
+    "cid": 1315,
+    "x": 235.3,
+    "y": 285.35,
+    "sub": 5
+   },
+   {
+    "cid": 1376,
+    "x": 219.45,
+    "y": 335.1,
+    "sub": 16
+   },
+   {
+    "cid": 1402,
+    "x": 308.2,
+    "y": 328.25,
+    "sub": 7
+   },
+   {
+    "cid": 1429,
+    "x": 256.5,
+    "y": 175.45,
+    "sub": 4
+   }
+  ]
+ },
+ "2160": {
+  "dollId": "2160",
+  "swfBytes": 306067,
+  "rawBytes": 306067,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1387,
+  "spriteCount": 1330,
+  "rootPlacements": 61,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 25,
+   "(isimsiz)": 4,
+   "hanger": 24,
+   "item": 5
+  },
+  "itemCount": 5,
+  "hangerCount": 24,
+  "flapCount": 25,
+  "baseDollSpriteId": 26,
+  "baseDollParts": 7,
+  "basePos": {
+   "x": 375.35,
+   "y": 53.9
+  },
+  "partNames": [
+   "New_Symbol_16",
+   "New_Symbol_17",
+   "New_Symbol_18",
+   "New_Symbol_189",
+   "New_Symbol_19",
+   "New_Symbol_2",
+   "New_Symbol_20",
+   "New_Symbol_25",
+   "New_Symbol_3",
+   "New_Symbol_32",
+   "New_Symbol_322",
+   "New_Symbol_327",
+   "New_Symbol_339",
+   "New_Symbol_34",
+   "New_Symbol_35",
+   "New_Symbol_36",
+   "New_Symbol_364",
+   "New_Symbol_365",
+   "New_Symbol_369",
+   "New_Symbol_37",
+   "New_Symbol_371",
+   "New_Symbol_4",
+   "New_Symbol_407",
+   "New_Symbol_41",
+   "New_Symbol_42",
+   "New_Symbol_430",
+   "New_Symbol_45",
+   "New_Symbol_6",
+   "New_Symbol_7",
+   "New_Symbol_8",
+   "New_Symbol_9",
+   "新建符号"
+  ],
+  "partNameCount": 32,
+  "items": [
+   {
+    "cid": 2470,
+    "x": 306.05,
+    "y": 39.7,
+    "sub": 5
+   },
+   {
+    "cid": 2540,
+    "x": 270.65,
+    "y": 325.2,
+    "sub": 10
+   },
+   {
+    "cid": 2545,
+    "x": 314.85,
+    "y": 174.9,
+    "sub": 4
+   },
+   {
+    "cid": 2664,
+    "x": 247.75,
+    "y": 127.6,
+    "sub": 8
+   },
+   {
+    "cid": 2717,
+    "x": 259.9,
+    "y": 269.0,
+    "sub": 10
+   }
+  ]
+ },
+ "2161": {
+  "dollId": "2161",
+  "swfBytes": 239379,
+  "rawBytes": 329542,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1534,
+  "spriteCount": 1468,
+  "rootPlacements": 60,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 23,
+   "(isimsiz)": 4,
+   "hanger": 22,
+   "item": 8
+  },
+  "itemCount": 8,
+  "hangerCount": 22,
+  "flapCount": 23,
+  "baseDollSpriteId": 26,
+  "baseDollParts": 7,
+  "basePos": {
+   "x": 360.35,
+   "y": 56.9
+  },
+  "partNames": [
+   "New_Symbol_1",
+   "New_Symbol_12",
+   "New_Symbol_13",
+   "New_Symbol_30",
+   "New_Symbol_4",
+   "New_Symbol_443",
+   "New_Symbol_464",
+   "New_Symbol_468",
+   "New_Symbol_497",
+   "New_Symbol_508",
+   "New_Symbol_509",
+   "New_Symbol_510",
+   "New_Symbol_516",
+   "New_Symbol_517",
+   "New_Symbol_519",
+   "New_Symbol_520",
+   "New_Symbol_6",
+   "New_Symbol_62",
+   "New_Symbol_93",
+   "textur_stickat_mörk"
+  ],
+  "partNameCount": 20,
+  "items": [
+   {
+    "cid": 2420,
+    "x": 178.75,
+    "y": 331.8,
+    "sub": 10
+   },
+   {
+    "cid": 2487,
+    "x": 212.8,
+    "y": 322.1,
+    "sub": 17
+   },
+   {
+    "cid": 2623,
+    "x": 209.55,
+    "y": 265.75,
+    "sub": 18
+   },
+   {
+    "cid": 2643,
+    "x": 232.0,
+    "y": 251.5,
+    "sub": 2
+   },
+   {
+    "cid": 2690,
+    "x": 187.3,
+    "y": 196.6,
+    "sub": 4
+   },
+   {
+    "cid": 2712,
+    "x": 240.15,
+    "y": 283.1,
+    "sub": 7
+   },
+   {
+    "cid": 2796,
+    "x": 248.2,
+    "y": 130.15,
+    "sub": 7
+   },
+   {
+    "cid": 3004,
+    "x": 186.9,
+    "y": 64.9,
+    "sub": 1
+   }
+  ]
+ },
+ "2162": {
+  "dollId": "2162",
+  "swfBytes": 254158,
+  "rawBytes": 342921,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1764,
+  "spriteCount": 1660,
+  "rootPlacements": 61,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "flapItem": 24,
+   "(isimsiz)": 4,
+   "hanger": 23,
+   "item": 7
+  },
+  "itemCount": 7,
+  "hangerCount": 23,
+  "flapCount": 24,
+  "baseDollSpriteId": 26,
+  "baseDollParts": 7,
+  "basePos": {
+   "x": 396.4,
+   "y": 53.9
+  },
+  "partNames": [
+   "New_Symbol",
+   "New_Symbol_1",
+   "New_Symbol_10",
+   "New_Symbol_100",
+   "New_Symbol_11",
+   "New_Symbol_12",
+   "New_Symbol_13",
+   "New_Symbol_14",
+   "New_Symbol_15",
+   "New_Symbol_16",
+   "New_Symbol_17",
+   "New_Symbol_18",
+   "New_Symbol_19",
+   "New_Symbol_2",
+   "New_Symbol_20",
+   "New_Symbol_21",
+   "New_Symbol_22",
+   "New_Symbol_23",
+   "New_Symbol_24",
+   "New_Symbol_25",
+   "New_Symbol_26",
+   "New_Symbol_27",
+   "New_Symbol_28",
+   "New_Symbol_29",
+   "New_Symbol_3",
+   "New_Symbol_30",
+   "New_Symbol_31",
+   "New_Symbol_32",
+   "New_Symbol_33",
+   "New_Symbol_34",
+   "New_Symbol_35",
+   "New_Symbol_36",
+   "New_Symbol_37",
+   "New_Symbol_38",
+   "New_Symbol_39",
+   "New_Symbol_4",
+   "New_Symbol_40",
+   "New_Symbol_41",
+   "New_Symbol_42",
+   "New_Symbol_43",
+   "New_Symbol_44",
+   "New_Symbol_45",
+   "New_Symbol_46",
+   "New_Symbol_47",
+   "New_Symbol_5",
+   "New_Symbol_50",
+   "New_Symbol_51",
+   "New_Symbol_52",
+   "New_Symbol_53",
+   "New_Symbol_54",
+   "New_Symbol_55",
+   "New_Symbol_56",
+   "New_Symbol_57",
+   "New_Symbol_69",
+   "New_Symbol_7",
+   "New_Symbol_70",
+   "New_Symbol_71",
+   "New_Symbol_72",
+   "New_Symbol_8",
+   "New_Symbol_9",
+   "New_Symbol_90",
+   "axelband",
+   "star_1",
+   "svartbrun_dutt1",
+   "svartbrun_dutt2",
+   "svartbrun_dutt3",
+   "svartbrun_dutt4",
+   "svartbrun_dutt5",
+   "svartbrun_dutt6",
+   "svartbrun_dutt7"
+  ],
+  "partNameCount": 70,
+  "items": [
+   {
+    "cid": 3103,
+    "x": 283.75,
+    "y": 286.9,
+    "sub": 29
+   },
+   {
+    "cid": 3140,
+    "x": 247.05,
+    "y": 285.05,
+    "sub": 5
+   },
+   {
+    "cid": 3170,
+    "x": 202.8,
+    "y": 339.0,
+    "sub": 5
+   },
+   {
+    "cid": 3186,
+    "x": 136.7,
+    "y": 358.0,
+    "sub": 4
+   },
+   {
+    "cid": 3262,
+    "x": 189.8,
+    "y": 125.1,
+    "sub": 6
+   },
+   {
+    "cid": 3264,
+    "x": 127.2,
+    "y": 380.2,
+    "sub": 1
+   },
+   {
+    "cid": 3426,
+    "x": 236.5,
+    "y": 335.75,
+    "sub": 9
+   }
+  ]
+ },
+ "2180": {
+  "dollId": "2180",
+  "swfBytes": 366355,
+  "rawBytes": 366355,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1312,
+  "spriteCount": 1412,
+  "rootPlacements": 27,
+  "placementNames": {
+   "copy_mc": 1,
+   "(isimsiz)": 1,
+   "doll": 1,
+   "item": 24
+  },
+  "itemCount": 24,
+  "hangerCount": 0,
+  "flapCount": 0,
+  "baseDollSpriteId": 590,
+  "baseDollParts": 28,
+  "basePos": {
+   "x": 265.0,
+   "y": 18.55
+  },
+  "partNames": [
+   "New_Symbol_1",
+   "New_Symbol_10",
+   "New_Symbol_109",
+   "New_Symbol_11",
+   "New_Symbol_115",
+   "New_Symbol_117",
+   "New_Symbol_13",
+   "New_Symbol_131",
+   "New_Symbol_132",
+   "New_Symbol_133",
+   "New_Symbol_136",
+   "New_Symbol_139",
+   "New_Symbol_14",
+   "New_Symbol_141",
+   "New_Symbol_146",
+   "New_Symbol_147",
+   "New_Symbol_148",
+   "New_Symbol_149",
+   "New_Symbol_15",
+   "New_Symbol_150",
+   "New_Symbol_151",
+   "New_Symbol_152",
+   "New_Symbol_153",
+   "New_Symbol_154",
+   "New_Symbol_155",
+   "New_Symbol_156",
+   "New_Symbol_157",
+   "New_Symbol_158",
+   "New_Symbol_159",
+   "New_Symbol_16",
+   "New_Symbol_160",
+   "New_Symbol_161",
+   "New_Symbol_162",
+   "New_Symbol_163",
+   "New_Symbol_17",
+   "New_Symbol_172",
+   "New_Symbol_173",
+   "New_Symbol_174",
+   "New_Symbol_178",
+   "New_Symbol_179",
+   "New_Symbol_18",
+   "New_Symbol_180",
+   "New_Symbol_181",
+   "New_Symbol_182",
+   "New_Symbol_183",
+   "New_Symbol_184",
+   "New_Symbol_185",
+   "New_Symbol_186",
+   "New_Symbol_187",
+   "New_Symbol_188",
+   "New_Symbol_190",
+   "New_Symbol_191",
+   "New_Symbol_192",
+   "New_Symbol_193",
+   "New_Symbol_194",
+   "New_Symbol_195",
+   "New_Symbol_196",
+   "New_Symbol_197",
+   "New_Symbol_198",
+   "New_Symbol_199",
+   "New_Symbol_2",
+   "New_Symbol_200",
+   "New_Symbol_201",
+   "New_Symbol_202",
+   "New_Symbol_203",
+   "New_Symbol_204",
+   "New_Symbol_205",
+   "New_Symbol_206",
+   "New_Symbol_207",
+   "New_Symbol_208",
+   "New_Symbol_209",
+   "New_Symbol_210",
+   "New_Symbol_211",
+   "New_Symbol_212",
+   "New_Symbol_213",
+   "New_Symbol_214",
+   "New_Symbol_215",
+   "New_Symbol_216",
+   "New_Symbol_217",
+   "New_Symbol_218",
+   "New_Symbol_240",
+   "New_Symbol_241",
+   "New_Symbol_242",
+   "New_Symbol_243",
+   "New_Symbol_244",
+   "New_Symbol_245",
+   "New_Symbol_246",
+   "New_Symbol_247",
+   "New_Symbol_248",
+   "New_Symbol_249",
+   "New_Symbol_250",
+   "New_Symbol_251",
+   "New_Symbol_272",
+   "New_Symbol_3",
+   "New_Symbol_302",
+   "New_Symbol_303",
+   "New_Symbol_304",
+   "New_Symbol_305",
+   "New_Symbol_306",
+   "New_Symbol_307",
+   "New_Symbol_308",
+   "New_Symbol_309",
+   "New_Symbol_310",
+   "New_Symbol_311",
+   "New_Symbol_313",
+   "New_Symbol_314",
+   "New_Symbol_315",
+   "New_Symbol_316",
+   "New_Symbol_317",
+   "New_Symbol_318",
+   "New_Symbol_319",
+   "New_Symbol_320",
+   "New_Symbol_321",
+   "New_Symbol_322",
+   "New_Symbol_323",
+   "New_Symbol_324",
+   "New_Symbol_325",
+   "New_Symbol_326",
+   "New_Symbol_327",
+   "New_Symbol_328",
+   "New_Symbol_329",
+   "New_Symbol_331",
+   "New_Symbol_332",
+   "New_Symbol_333",
+   "New_Symbol_334",
+   "New_Symbol_335",
+   "New_Symbol_336",
+   "New_Symbol_337",
+   "New_Symbol_338",
+   "New_Symbol_339",
+   "New_Symbol_34",
+   "New_Symbol_340",
+   "New_Symbol_341",
+   "New_Symbol_342",
+   "New_Symbol_343",
+   "New_Symbol_344",
+   "New_Symbol_345",
+   "New_Symbol_346",
+   "New_Symbol_347",
+   "New_Symbol_348",
+   "New_Symbol_349",
+   "New_Symbol_35",
+   "New_Symbol_350",
+   "New_Symbol_351",
+   "New_Symbol_352",
+   "New_Symbol_353",
+   "New_Symbol_354",
+   "New_Symbol_356",
+   "New_Symbol_357",
+   "New_Symbol_358",
+   "New_Symbol_359",
+   "New_Symbol_360",
+   "New_Symbol_361",
+   "New_Symbol_364",
+   "New_Symbol_365",
+   "New_Symbol_366",
+   "New_Symbol_367",
+   "New_Symbol_368",
+   "New_Symbol_369",
+   "New_Symbol_37",
+   "New_Symbol_370",
+   "New_Symbol_371",
+   "New_Symbol_372",
+   "New_Symbol_373",
+   "New_Symbol_374",
+   "New_Symbol_375",
+   "New_Symbol_376",
+   "New_Symbol_377",
+   "New_Symbol_378",
+   "New_Symbol_379",
+   "New_Symbol_38",
+   "New_Symbol_380",
+   "New_Symbol_381",
+   "New_Symbol_382",
+   "New_Symbol_383",
+   "New_Symbol_384",
+   "New_Symbol_385",
+   "New_Symbol_386",
+   "New_Symbol_387",
+   "New_Symbol_388",
+   "New_Symbol_389",
+   "New_Symbol_39",
+   "New_Symbol_390",
+   "New_Symbol_391",
+   "New_Symbol_392",
+   "New_Symbol_393",
+   "New_Symbol_394",
+   "New_Symbol_395",
+   "New_Symbol_396",
+   "New_Symbol_397",
+   "New_Symbol_398",
+   "New_Symbol_399",
+   "New_Symbol_4",
+   "New_Symbol_40",
+   "New_Symbol_400",
+   "New_Symbol_401",
+   "New_Symbol_402",
+   "New_Symbol_409",
+   "New_Symbol_41",
+   "New_Symbol_410",
+   "New_Symbol_411",
+   "New_Symbol_412",
+   "New_Symbol_413",
+   "New_Symbol_414",
+   "New_Symbol_415",
+   "New_Symbol_416",
+   "New_Symbol_417",
+   "New_Symbol_418",
+   "New_Symbol_419",
+   "New_Symbol_42",
+   "New_Symbol_420",
+   "New_Symbol_421",
+   "New_Symbol_422",
+   "New_Symbol_423",
+   "New_Symbol_424",
+   "New_Symbol_425",
+   "New_Symbol_426",
+   "New_Symbol_427",
+   "New_Symbol_428",
+   "New_Symbol_429",
+   "New_Symbol_435",
+   "New_Symbol_436",
+   "New_Symbol_437",
+   "New_Symbol_438",
+   "New_Symbol_439",
+   "New_Symbol_440",
+   "New_Symbol_441",
+   "New_Symbol_442",
+   "New_Symbol_443",
+   "New_Symbol_444",
+   "New_Symbol_445",
+   "New_Symbol_446",
+   "New_Symbol_447",
+   "New_Symbol_448",
+   "New_Symbol_449",
+   "New_Symbol_450",
+   "New_Symbol_451",
+   "New_Symbol_452",
+   "New_Symbol_453",
+   "New_Symbol_454",
+   "New_Symbol_455",
+   "New_Symbol_456",
+   "New_Symbol_457",
+   "New_Symbol_458",
+   "New_Symbol_459",
+   "New_Symbol_460",
+   "New_Symbol_461",
+   "New_Symbol_462",
+   "New_Symbol_463",
+   "New_Symbol_464",
+   "New_Symbol_465",
+   "New_Symbol_466",
+   "New_Symbol_467",
+   "New_Symbol_468",
+   "New_Symbol_469",
+   "New_Symbol_470",
+   "New_Symbol_471",
+   "New_Symbol_472",
+   "New_Symbol_473",
+   "New_Symbol_474",
+   "New_Symbol_475",
+   "New_Symbol_477",
+   "New_Symbol_478",
+   "New_Symbol_479",
+   "New_Symbol_480",
+   "New_Symbol_481",
+   "New_Symbol_482",
+   "New_Symbol_483",
+   "New_Symbol_484",
+   "New_Symbol_485",
+   "New_Symbol_486",
+   "New_Symbol_488",
+   "New_Symbol_489",
+   "New_Symbol_490",
+   "New_Symbol_491",
+   "New_Symbol_492",
+   "New_Symbol_494",
+   "New_Symbol_495",
+   "New_Symbol_497",
+   "New_Symbol_498",
+   "New_Symbol_499",
+   "New_Symbol_5",
+   "New_Symbol_500",
+   "New_Symbol_501",
+   "New_Symbol_503",
+   "New_Symbol_504",
+   "New_Symbol_506",
+   "New_Symbol_507",
+   "New_Symbol_508",
+   "New_Symbol_509",
+   "New_Symbol_510",
+   "New_Symbol_511",
+   "New_Symbol_512",
+   "New_Symbol_513",
+   "New_Symbol_514",
+   "New_Symbol_515",
+   "New_Symbol_516",
+   "New_Symbol_53",
+   "New_Symbol_54",
+   "New_Symbol_55",
+   "New_Symbol_551",
+   "New_Symbol_552",
+   "New_Symbol_553",
+   "New_Symbol_554",
+   "New_Symbol_555",
+   "New_Symbol_556",
+   "New_Symbol_557",
+   "New_Symbol_558",
+   "New_Symbol_559",
+   "New_Symbol_56",
+   "New_Symbol_560",
+   "New_Symbol_561",
+   "New_Symbol_562",
+   "New_Symbol_563",
+   "New_Symbol_564",
+   "New_Symbol_57",
+   "New_Symbol_58",
+   "New_Symbol_59",
+   "New_Symbol_593",
+   "New_Symbol_594",
+   "New_Symbol_595",
+   "New_Symbol_596",
+   "New_Symbol_597",
+   "New_Symbol_598",
+   "New_Symbol_599",
+   "New_Symbol_6",
+   "New_Symbol_60",
+   "New_Symbol_600",
+   "New_Symbol_601",
+   "New_Symbol_602",
+   "New_Symbol_603",
+   "New_Symbol_604",
+   "New_Symbol_605",
+   "New_Symbol_606",
+   "New_Symbol_607",
+   "New_Symbol_608",
+   "New_Symbol_609",
+   "New_Symbol_61",
+   "New_Symbol_63",
+   "New_Symbol_64",
+   "New_Symbol_65",
+   "New_Symbol_66",
+   "New_Symbol_67",
+   "New_Symbol_68",
+   "New_Symbol_7",
+   "New_Symbol_70",
+   "New_Symbol_71",
+   "New_Symbol_72",
+   "New_Symbol_73",
+   "New_Symbol_74",
+   "New_Symbol_75",
+   "New_Symbol_76",
+   "New_Symbol_77",
+   "New_Symbol_78",
+   "New_Symbol_79",
+   "New_Symbol_8",
+   "New_Symbol_80",
+   "New_Symbol_81",
+   "New_Symbol_82",
+   "New_Symbol_84",
+   "New_Symbol_87",
+   "New_Symbol_88",
+   "New_Symbol_89",
+   "New_Symbol_9",
+   "New_Symbol_90",
+   "New_Symbol_92",
+   "New_Symbol_93"
+  ],
+  "partNameCount": 367,
+  "items": [
+   {
+    "cid": 681,
+    "x": 114.7,
+    "y": 111.65,
+    "sub": 13
+   },
+   {
+    "cid": 863,
+    "x": 16.05,
+    "y": 22.85,
+    "sub": 23
+   },
+   {
+    "cid": 920,
+    "x": 4.45,
+    "y": 250.85,
+    "sub": 8
+   },
+   {
+    "cid": 1022,
+    "x": 101.55,
+    "y": 191.7,
+    "sub": 7
+   },
+   {
+    "cid": 1165,
+    "x": 90.65,
+    "y": 28.8,
+    "sub": 16
+   },
+   {
+    "cid": 1300,
+    "x": 4.85,
+    "y": 305.75,
+    "sub": 36
+   },
+   {
+    "cid": 1407,
+    "x": 1.95,
+    "y": 116.75,
+    "sub": 8
+   },
+   {
+    "cid": 1483,
+    "x": 92.85,
+    "y": 259.7,
+    "sub": 16
+   },
+   {
+    "cid": 1496,
+    "x": 7.8,
+    "y": 189.6,
+    "sub": 8
+   },
+   {
+    "cid": 1531,
+    "x": 4.15,
+    "y": 339.0,
+    "sub": 6
+   },
+   {
+    "cid": 1577,
+    "x": 113.2,
+    "y": 342.05,
+    "sub": 5
+   },
+   {
+    "cid": 1724,
+    "x": 261.1,
+    "y": 106.6,
+    "sub": 1
+   },
+   {
+    "cid": 1758,
+    "x": 226.1,
+    "y": 62.6,
+    "sub": 1
+   },
+   {
+    "cid": 1895,
+    "x": 214.2,
+    "y": 110.7,
+    "sub": 1
+   },
+   {
+    "cid": 1946,
+    "x": 264.4,
+    "y": 59.4,
+    "sub": 1
+   },
+   {
+    "cid": 2009,
+    "x": 237.0,
+    "y": 201.2,
+    "sub": 13
+   },
+   {
+    "cid": 2110,
+    "x": 282.8,
+    "y": 58.55,
+    "sub": 1
+   },
+   {
+    "cid": 2135,
+    "x": 234.0,
+    "y": 114.95,
+    "sub": 1
+   },
+   {
+    "cid": 2213,
+    "x": 251.95,
+    "y": 110.0,
+    "sub": 1
+   },
+   {
+    "cid": 2248,
+    "x": 242.7,
+    "y": 58.1,
+    "sub": 1
+   },
+   {
+    "cid": 2281,
+    "x": 208.95,
+    "y": 156.05,
+    "sub": 1
+   },
+   {
+    "cid": 2297,
+    "x": 237.2,
+    "y": 245.7,
+    "sub": 7
+   },
+   {
+    "cid": 2314,
+    "x": 204.25,
+    "y": 243.0,
+    "sub": 7
+   },
+   {
+    "cid": 2740,
+    "x": 230.95,
+    "y": 154.2,
+    "sub": 1
+   }
+  ]
+ },
+ "2190": {
+  "dollId": "2190",
+  "swfBytes": 276800,
+  "rawBytes": 481603,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1743,
+  "spriteCount": 1791,
+  "rootPlacements": 65,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 4,
+   "item": 9,
+   "hanger": 24,
+   "flapItem": 25
+  },
+  "itemCount": 9,
+  "hangerCount": 24,
+  "flapCount": 25,
+  "baseDollSpriteId": 480,
+  "baseDollParts": 11,
+  "basePos": {
+   "x": 369.55,
+   "y": 35.9
+  },
+  "partNames": [
+   "Deleted_Symbol",
+   "New_Symbol_1",
+   "New_Symbol_10",
+   "New_Symbol_108",
+   "New_Symbol_11",
+   "New_Symbol_12",
+   "New_Symbol_13",
+   "New_Symbol_14",
+   "New_Symbol_15",
+   "New_Symbol_16",
+   "New_Symbol_17",
+   "New_Symbol_18",
+   "New_Symbol_19",
+   "New_Symbol_190",
+   "New_Symbol_2",
+   "New_Symbol_206",
+   "New_Symbol_247",
+   "New_Symbol_256",
+   "New_Symbol_265",
+   "New_Symbol_268",
+   "New_Symbol_269",
+   "New_Symbol_270",
+   "New_Symbol_271",
+   "New_Symbol_272",
+   "New_Symbol_273",
+   "New_Symbol_274",
+   "New_Symbol_275",
+   "New_Symbol_296",
+   "New_Symbol_297",
+   "New_Symbol_298",
+   "New_Symbol_299",
+   "New_Symbol_3",
+   "New_Symbol_300",
+   "New_Symbol_301",
+   "New_Symbol_302",
+   "New_Symbol_33",
+   "New_Symbol_347",
+   "New_Symbol_348",
+   "New_Symbol_349",
+   "New_Symbol_350",
+   "New_Symbol_351",
+   "New_Symbol_352",
+   "New_Symbol_353",
+   "New_Symbol_354",
+   "New_Symbol_355",
+   "New_Symbol_374",
+   "New_Symbol_375",
+   "New_Symbol_376",
+   "New_Symbol_378",
+   "New_Symbol_379",
+   "New_Symbol_38",
+   "New_Symbol_385",
+   "New_Symbol_386",
+   "New_Symbol_39",
+   "New_Symbol_391",
+   "New_Symbol_392",
+   "New_Symbol_393",
+   "New_Symbol_394",
+   "New_Symbol_4",
+   "New_Symbol_43",
+   "New_Symbol_47",
+   "New_Symbol_49",
+   "New_Symbol_5",
+   "New_Symbol_50",
+   "New_Symbol_51",
+   "New_Symbol_52",
+   "New_Symbol_53",
+   "New_Symbol_54",
+   "New_Symbol_59",
+   "New_Symbol_63",
+   "New_Symbol_66",
+   "New_Symbol_67",
+   "New_Symbol_68",
+   "New_Symbol_7",
+   "dragkedjedel1_2",
+   "dragkedjedel2_4",
+   "dragkedjedel3_2",
+   "dragkedjedel3_4"
+  ],
+  "partNameCount": 78,
+  "items": [
+   {
+    "cid": 532,
+    "x": 117.05,
+    "y": 346.5,
+    "sub": 9
+   },
+   {
+    "cid": 675,
+    "x": 148.6,
+    "y": 339.65,
+    "sub": 22
+   },
+   {
+    "cid": 813,
+    "x": 245.8,
+    "y": 334.55,
+    "sub": 13
+   },
+   {
+    "cid": 920,
+    "x": 264.25,
+    "y": 339.25,
+    "sub": 8
+   },
+   {
+    "cid": 2620,
+    "x": 123.2,
+    "y": 300.25,
+    "sub": 4
+   },
+   {
+    "cid": 3041,
+    "x": 242.7,
+    "y": 237.55,
+    "sub": 5
+   },
+   {
+    "cid": 3100,
+    "x": 291.05,
+    "y": 275.0,
+    "sub": 1
+   },
+   {
+    "cid": 3195,
+    "x": 48.2,
+    "y": 215.2,
+    "sub": 2
+   },
+   {
+    "cid": 3536,
+    "x": 178.9,
+    "y": 304.9,
+    "sub": 4
+   }
+  ]
+ },
+ "2191": {
+  "dollId": "2191",
+  "swfBytes": 260616,
+  "rawBytes": 377260,
+  "swfVersion": 9,
+  "stageW": 550.0,
+  "stageH": 400.0,
+  "fps": 12.0,
+  "shapeCount": 1644,
+  "spriteCount": 1576,
+  "rootPlacements": 63,
+  "placementNames": {
+   "copy_mc": 1,
+   "doll": 2,
+   "(isimsiz)": 4,
+   "hanger": 23,
+   "flapItem": 24,
+   "item": 9
+  },
+  "itemCount": 9,
+  "hangerCount": 23,
+  "flapCount": 24,
+  "baseDollSpriteId": 470,
+  "baseDollParts": 11,
+  "basePos": {
+   "x": 371.7,
+   "y": 56.15
+  },
+  "partNames": [
+   "New_Symbol",
+   "New_Symbol_1",
+   "New_Symbol_101",
+   "New_Symbol_102",
+   "New_Symbol_103",
+   "New_Symbol_104",
+   "New_Symbol_105",
+   "New_Symbol_106",
+   "New_Symbol_107",
+   "New_Symbol_15",
+   "New_Symbol_157",
+   "New_Symbol_182",
+   "New_Symbol_32",
+   "New_Symbol_33",
+   "New_Symbol_35",
+   "New_Symbol_36",
+   "New_Symbol_37",
+   "New_Symbol_38",
+   "New_Symbol_39",
+   "New_Symbol_40",
+   "New_Symbol_41",
+   "New_Symbol_42",
+   "New_Symbol_44",
+   "New_Symbol_45",
+   "New_Symbol_47",
+   "New_Symbol_48",
+   "New_Symbol_5",
+   "New_Symbol_50",
+   "New_Symbol_51",
+   "New_Symbol_52",
+   "New_Symbol_53",
+   "New_Symbol_54",
+   "New_Symbol_55",
+   "New_Symbol_56",
+   "New_Symbol_57",
+   "New_Symbol_68",
+   "New_Symbol_79",
+   "New_Symbol_85",
+   "New_Symbol_91",
+   "New_Symbol_93",
+   "blå_grön_plastblomma",
+   "detaljer_bustier",
+   "djurtextur3",
+   "djurtextur4",
+   "flapItem",
+   "item",
+   "lila_plastblomma",
+   "ljuspunkt",
+   "metallring_handtag",
+   "mindre_stygn_halva",
+   "pärldetalj2",
+   "pärlradda",
+   "rosa_knapp_L",
+   "rosa_stygn1",
+   "snörningsdel_mcqueen_2",
+   "stygn_från_sidan",
+   "svart_metall_ring",
+   "texturfält_djurmönster1",
+   "vit",
+   "vit_mjuk_triangel"
+  ],
+  "partNameCount": 60,
+  "items": [
+   {
+    "cid": 2582,
+    "x": 178.15,
+    "y": 312.65,
+    "sub": 1
+   },
+   {
+    "cid": 2599,
+    "x": 222.5,
+    "y": 289.15,
+    "sub": 1
+   },
+   {
+    "cid": 2698,
+    "x": 278.15,
+    "y": 232.85,
+    "sub": 1
+   },
+   {
+    "cid": 2755,
+    "x": 10.6,
+    "y": 312.2,
+    "sub": 1
+   },
+   {
+    "cid": 2879,
+    "x": 49.95,
+    "y": 281.5,
+    "sub": 1
+   },
+   {
+    "cid": 2981,
+    "x": 279.4,
+    "y": 321.65,
+    "sub": 1
+   },
+   {
+    "cid": 3113,
+    "x": 147.5,
+    "y": 337.95,
+    "sub": 1
+   },
+   {
+    "cid": 3180,
+    "x": 231.9,
+    "y": 267.35,
+    "sub": 1
+   },
+   {
+    "cid": 3222,
+    "x": 223.25,
+    "y": 206.9,
+    "sub": 1
+   }
+  ]
+ }
+}
